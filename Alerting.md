@@ -1,25 +1,25 @@
 The stack langauge provides some basic techniques to convert an input line into a set of signals that can be used to trigger and visualize alert conditions. This section assumes a familiariaty with the stack language.
 
-# Guidelines
+## Guidelines
 
-# Threshold Alerts
+## Threshold Alerts
 
 A simple alert consists of comparing an input signal with a threshold and in some cases checking for a certain number of occurrences before triggering.
 
-## Signal and Visualization
+### Signal and Visualization
 
-## Single line
+### Single line
 
-## Multiple line
+### Multiple line
 
-## Number of Occurrences
+### Number of Occurrences
 
-# Trend Deviation Alerts
+## Trend Deviation Alerts
 
-## Trend
+### Trend
 
-## DES
+### DES
 
-## Week over Week
+### Week over Week
 
-# Outlier Alerts
+## Outlier Alerts
