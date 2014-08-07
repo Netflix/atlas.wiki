@@ -23,6 +23,12 @@ A simple alert consists of comparing an input signal with a threshold and in som
 
 ### DES
 
+The values of alpha and beta that i have settled on are categorized by "smoothed signal response time", from fast to slow. fast response will adapt to changing levels in the underlying signal quickly, slow will adapt ... slowly. 
+fast:  alpha=0.1, beta=0.02
+slower: alpha=0.05, beta=0.03
+slow: alpha=0.03, beta=0.04
+These values for alpha and beta reduce the oscillations in the smoothed signal.
+
 ### Week over Week
 
 ## Outlier Alerts
