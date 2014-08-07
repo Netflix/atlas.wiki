@@ -1,6 +1,7 @@
 API
 * [[Data Queries]]
 * [[Image Queries]]
+* [[Tag Queries]]
 
 Query Expressions
 * [[Stack Language]]
@@ -10,3 +11,4 @@ Query Expressions
 Backends
 * [[Memory]]
 * [[CloudWatch]]
+
