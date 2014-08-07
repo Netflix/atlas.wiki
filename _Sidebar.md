@@ -1,1 +1,1 @@
-[Alerting](Alerting)
+[[Alerting]]
