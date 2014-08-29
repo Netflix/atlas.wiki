@@ -30,7 +30,7 @@ errors,:swap,:set
 
 TODO: sample chart
 
-This query creates a line showing the number of errors, 4xx or 5xx status code, per second across all instances of cluster `www`. To convert this into a signal line that indicates a problem has occurred we can use one of the comparison operators like `:gt` (TODO: link).
+This query creates a line showing the number of errors, 4xx or 5xx status code, per second across all instances of cluster `www`. To convert this into a signal line that indicates a problem has occurred we can use one of the comparison operators like [[:gt|Stack-Language-Reference#gt-1]] (TODO: link).
 
 ```
 errors,:get,4,:gt
