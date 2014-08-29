@@ -7,7 +7,17 @@ The stack langauge provides some basic techniques to convert an input line into 
 
 ## Threshold Alerts
 
-A simple alert consists of comparing an input signal with a threshold and in some cases checking for a certain number of occurrences before triggering.
+A simple alert consists of comparing an input signal with a threshold and in some cases checking for a certain number of occurrences before triggering. Suppose that our base query is:
+
+```
+nf.cluster,foo,:eq,
+name,server.requests,:eq,:and,
+status,(,4xx,5xx,),:in,:and,
+:sum,
+serverErrors,:legend
+```
+
+For this example, `server.requests` is the number of requests per second hitting the server. It has a `status` dimension which can be used to break down the requests by the HTTP status code. So the example query above creates a line showing the number of errors, 4xx or 5xx status code, per second across all instances of cluster `foo`. 
 
 ### Signal and Visualization
 
