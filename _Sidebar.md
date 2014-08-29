@@ -8,6 +8,9 @@ Query Expressions
 * [[Stack Language Reference]]
 * [[Alerting]]
 
+Use-cases
+* [[Stateless web server]]
+
 Backends
 * [[Memory]]
 * [[CloudWatch]]
