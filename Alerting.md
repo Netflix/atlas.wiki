@@ -12,7 +12,7 @@ All of the sample alerts in this document will be based off a simple example app
 1. `www`: a stateless web server cluster that processes HTTP requests.
 2. `database`: a stateful cluster used by the `www` cluster.
 
-For this example, `server.requests` is the number of requests per second hitting the `www` server. It has a `status` dimension which can be used to break down the requests by the HTTP status code. So the example query above creates a line showing the number of errors, 4xx or 5xx status code, per second across all instances of cluster `foo`. 
+For this example, `server.requests` is the number of requests per second hitting the `www` server. It has a `status` dimension which can be used to break down the requests by the HTTP status code.
 
 ## Threshold Alerts
 
