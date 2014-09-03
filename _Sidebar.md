@@ -20,3 +20,4 @@ Misc
 
 * [[Blocks]]
 * [[Consolidation]]
+* [[FAQ]]
