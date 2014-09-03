@@ -1,12 +1,12 @@
-## What are the recommended naming conventions?
+### What are the recommended naming conventions?
 
 See [naming conventions](https://github.com/Netflix/spectator/wiki/Conventions).
 
-## What aggregate functions are supported?
+### What aggregate functions are supported?
 
-## What is the difference between aggregation and consolidation?
+### What is the difference between aggregation and consolidation?
 
-## How can I see the actual count?
+### How can I see the actual count?
 
 All counters show a rate per second. Multiplication can be used to convert this to an averaged rate for some larger interval. For example:
 
