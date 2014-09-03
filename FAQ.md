@@ -1,3 +1,10 @@
+## What are the recommended naming conventions?
+
+See [naming conventions](https://github.com/Netflix/spectator/wiki/Conventions).
+
+## What aggregate functions are supported?
+
+## What is the difference between aggregation and consolidation?
 
 ## How can I see the actual count?
 
