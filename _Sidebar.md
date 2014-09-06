@@ -20,4 +20,5 @@ Misc
 
 * [[Blocks]]
 * [[Consolidation]]
+* [[Glossary]]
 * [[FAQ]]
