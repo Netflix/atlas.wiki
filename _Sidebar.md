@@ -18,6 +18,7 @@ Backends
 
 Misc
 
+* [[Color Palettes]]
 * [[Blocks]]
 * [[Consolidation]]
 * [[Glossary]]
