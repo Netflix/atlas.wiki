@@ -40,7 +40,7 @@ At Netflix alert expressions for Atlas can be checked in three places:
 * Client side: alerts are checked by the plugin running on the instance.
 * Poller: alerts are checked by a poller service that collects data about instances.
 
-It is recommended to check alerts as close to where the data is initially measured and collected. In other words it is better to check the alerts on the client or poller rather than against the server. The advantages:
+It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the client or poller rather than against the server. The advantages:
 
 * Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally on the client or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
 * More robust to failure. If there are problems with the monitoring backends server side alerts won't work or won't work correctly. Alerts checked locally on the client are immune to all problems off the instance other than being able to forward to the alert server. If the client or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. High level instance health can be verified by an alert checked on the poller.
