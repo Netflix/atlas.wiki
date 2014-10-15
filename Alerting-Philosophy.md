@@ -10,7 +10,7 @@ The more complicated an alert condition is the harder it is to understand why it
 
 ## Actionable alerts
 
-If an alert fires, someone should be motivated to investigate the problem. Alerts that are noisy or tend to be ignored are bad and train people to ignore or filter out alerts. If the response to an alert can be automated, for example terminating a bad instance, shouldn't send out a notification unless there is a failure to perform the action. Use dashboards or reporting tools if you are looking for a summary of how a cluster is behaving, don't try to do it via alert notifications.
+If an alert fires and sends a notification to users, someone should be motivated to investigate the problem. Alerts that are noisy train people to ignore or filter out alerts making them actively harmful. For cases where the response to an alert can be automated, such as terminating a bad instance, it shouldn't send out a notification unless there is a failure to perform the action. Use dashboards or reporting tools if you are looking for a summary of how a cluster is behaving, don't try to do it via alert notifications.
 
 ## Check for measured failure
 
