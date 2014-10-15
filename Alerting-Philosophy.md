@@ -32,7 +32,9 @@ Lets say we have a server that is taking traffic and we want to know if users ar
 
 However, alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, you should expect to spend a lot of time on tuning for these to be effective, i.e., not too noisy but actually catches real issues. Further, these schemes cannot differentiate between problems for the service and unrelated drops such as a client having problems and failing to make the request in the first place.
 
-Be honest with yourself and if you're not going to actually investigate when the alerts fire and invest in the tuning and maintenance, just avoid this type of alert altogether.
+Be honest with yourself and if you're not going to actually investigate when the alerts fire and invest in the tuning and maintenance, just avoid this type of alert altogether. 
+
+A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view.
 
 ## Avoid special cases
 
@@ -47,7 +49,7 @@ At Netflix alert expressions for Atlas can be checked in three places:
 It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the client or poller rather than against the server. The advantages:
 
 * Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally on the client or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
-* More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the client are immune to all problems off the instance other than being able to forward to the alert server. If the client or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. High level instance health can be verified by an alert checked on the poller.
+* More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the client are immune to all problems off the instance other than being able to forward to the alert server. If the client or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle tier services the alert can be checked on the instances that call the service and thus can still fire if the instance is hosed. High level instance health can be verified by an alert checked on the poller.
 * Scales better as the amount of data and number of alerts increases. Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert on the clients, the computation is spread out so each node is checking the alerts for that instance. 
 
 So why not check all alerts on the client or poller? The primary disadvantages:
