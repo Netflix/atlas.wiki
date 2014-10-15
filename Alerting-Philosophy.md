@@ -26,9 +26,11 @@ In our example this can easily be done with a gauge that reports the loading tim
 
 ### Reduction in success
 
-Lets say we have a simple server that is taking traffic and we want to know if users are seeing problems, how should we go about it? It is often tempting to look for things like a drop in the number of requests. However:
+Lets say we have a server that is taking traffic and we want to know if users are seeing problems, how should we go about it? It is often tempting to look for things like a drop in the number of successful requests as this can be a generic catch all for any sort of problem.
 
-* Alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, these schemes will often pick up issues that are completely unrelated to the specific application.
+However, alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, you should expect to spend a lot of time on tuning for these to be effective, i.e., not too noisy but actually catches real issues. Further, these schemes cannot differentiate between problems for the service and unrelated drops such as a client having problems and failing to make the request in the first place.
+
+Be honest with yourself and if you're not going to actually investigate when the alerts fire and invest in the tuning and maintenance, just avoid this type of alert altogether.
 
 ## Avoid special cases
 
