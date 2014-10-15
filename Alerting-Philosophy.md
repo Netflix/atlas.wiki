@@ -1,6 +1,6 @@
 1. Keep conditions simple.
 2. Alerts should be actionable.
-3. Check for failure on critical paths rather than a lack of success.
+3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
 5. Check the alert as close to the measurement site as possible.
 
@@ -12,13 +12,15 @@ The more complicated an alert condition is the harder it is to understand why it
 
 If an alert fires, someone should be motivated to investigate the problem. Alerts that are noisy or tend to be ignored are bad and train people to ignore or filter out alerts. If the response to an alert can be automated, for example terminating a bad instance, shouldn't send out a notification unless there is a failure to perform the action. Use dashboards or reporting tools if you are looking for a summary of how a cluster is behaving, don't try to do it via alert notifications.
 
-## Check for failure
+## Check for measured failure
 
 It is better to check for failures rather than to try and trigger based on an absence of information or a reduction in the amount of success.
 
 ### Absence of information
 
-A typical example of this is some process that happens over a longer time period. For example, suppose we have an app that updates a cache of metadata information once a day and it takes about an hour to refresh the data. 
+A typical example of this is some process that happens over a longer time period. For example, suppose we have an app that updates a cache of metadata information once a day and it takes about an hour to refresh the data. It is not recommended to send some event on success and configure alerts based on an absence of such an event for some amount of time. Design the signals so you have a clear way to understand what is going on and alert if there is a problem.
+
+In our example this can easily be done with a gauge that reports the loading time and a gauge that reports the age of the cache.
 
 ### Reduction in success
 
@@ -26,3 +28,18 @@ Lets say we have a simple server that is taking traffic and we want to know if u
 
 * Alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, these schemes will often pick up issues that are completely unrelated to the specific application.
 
+## Avoid special cases
+
+## Check alerts early
+
+At Netflix alert expressions for Atlas can be checked in three places:
+
+* Server side: alerts checked against the main backend server.
+* Client side: alerts are checked by the plugin running on the instance.
+* Poller: alerts are checked by a poller service that collects data about instances.
+
+It is recommended to check alerts as close to where the data is initially measured and collected. In other words it is better to check the alerts on the client or poller rather than against the server. The advantages:
+
+* Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally on the client or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
+* More robust to failure. If there are problems with the monitoring backends server side alerts won't work or won't work correctly. Alerts checked locally on the client are immune to all problems off the instance other than being able to forward to the alert server. If the client or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. High level instance health can be verified by an alert checked on the poller.
+* Scales better as the amount of data and number of alerts increases. Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert on the clients, the computation is spread out so each node is checking the alerts for that instance. 
