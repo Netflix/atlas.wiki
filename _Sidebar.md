@@ -18,6 +18,7 @@ Backends
 
 Misc
 
+* [[Alerting Philosophy]]
 * [[Color Palettes]]
 * [[Blocks]]
 * [[Consolidation]]
