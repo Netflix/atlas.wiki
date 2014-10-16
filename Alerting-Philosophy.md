@@ -5,10 +5,24 @@ It is recommended for all alerts to adhere to the follow guidelines:
 3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
 5. Check the alert as close to the measurement site as possible.
-
+ 
 ## Keep it simple
 
-The more complicated an alert condition is the harder it is to understand why it fired.  
+When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire it should be easy to check and see what happened. The more complicated an alert condition is the harder it becomes to understand and debug. 
+
+It is recommended to try and keep alert rules as a simple expression with a threshold and number of occurrences. So a sample rule would be something like:
+
+```
+CPU Usage > 80% for at least 5 minutes
+``` 
+
+Combining multiple signals should be done sparingly to improve the effectiveness. For example, what is an appropriate threshold for the number of requests that have error responses? It can be more effective to define the threshold as a percentage of overall requests:
+
+```
+(Num Errors / Num Total) > 0.01 for at least 5 minutes
+```
+
+
 
 ## Actionable alerts
 
