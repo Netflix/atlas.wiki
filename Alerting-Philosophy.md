@@ -82,17 +82,17 @@ For the CPU example, first reconsider whether general system check alerts are ac
 
 At Netflix alert expressions for Atlas can be checked in three places:
 
-* Server side: alerts checked against the main backend server.
-* Client side: alerts are checked by the plugin running on the instance.
+* Backend: alerts checked against the main backend server.
+* Plugin: alerts are checked by the plugin running on the instance.
 * Poller: alerts are checked by a poller service that collects data about instances.
 
-It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the client or poller rather than against the server. The advantages:
+It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the plugin or poller rather than against the backend. The advantages:
 
-* Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally on the client or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
-* More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the client are immune to all problems off the instance other than being able to forward to the alert server. If the client or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle tier services the alert can be checked on the instances that call the service and thus can still fire if the instance is hosed. High level instance health can be verified by an alert checked on the poller.
-* Scales better as the amount of data and number of alerts increases. Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert on the clients, the computation is spread out so each node is checking the alerts for that instance. 
+* Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally using the plugin or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
+* More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the plugin are immune to all problems off the instance other than being able to forward to the alert server. If the plugin or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle tier services the alert can be checked on the instances that call the service and thus can still fire if the instance is hosed. High level instance health can be verified by an alert checked on the poller.
+* Scales better as the amount of data and number of alerts increases. Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert using the plugin, the computation is spread out so each node is checking the alerts for that instance. 
 
 So why not check all alerts on the client or poller? The primary disadvantages:
 
 * Client and poller scopes can only use data that is available at that location. For a client that means only the data that is reported by the plugin on that instance. For the poller it means only data about health checks, discovery, and system stats from SNMP. 
-* Data cannot be aggregated across nodes for the cluster. This can make it harder to do things like outlier detection using a cluster level aggregate as a baseline.
+* Data cannot be aggregated across nodes for the cluster. This can make it harder to do things like outlier detection using a cluster level aggregate as a baseline. However, keep in mind that for middle-tier services there is often an option to check on the plugin for the client.
