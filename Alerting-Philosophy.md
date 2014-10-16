@@ -22,7 +22,7 @@ Combining multiple signals should be done only if necessary to improve the effec
 (Num Errors / Num Total) > 0.01 for at least 5 minutes
 ```
 
-As a general rule bias towards simplicity. If you find yourself creating more and more complex expressions it is likely worthwhile rethinking the application and how it is reporting so it can be more easily diagnosed. 
+As a general rule bias towards simplicity. If you find yourself creating more and more complex expressions stop and think about why that complexity is needed. Are there other signals that are would be easier to use? Can the application and how it is reporting be changed so it is easier to diagnose? 
 
 ## Actionable alerts
 
