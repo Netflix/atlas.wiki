@@ -1,7 +1,7 @@
 It is recommended for all alerts to adhere to the follow guidelines:
 
 1. [Keep conditions simple](# Keep It Simple).
-2. Alerts should be actionable.
+2. ['Alerts should be actionable](# Actionable Alerts).
 3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
 5. Consider how the alert check can fail.
@@ -24,7 +24,7 @@ Combining multiple signals should be done only if necessary to improve the effec
 
 As a general rule bias towards simplicity. If you find yourself creating more and more complex expressions stop and think about why that complexity is needed. Are there other signals that are would be easier to use? Can the application and how it is reporting be changed so it is easier to diagnose? 
 
-## Actionable alerts
+## Actionable Alerts
 
 If an alert fires and sends a notification to users, someone should be motivated to investigate the problem. Alerts that are noisy or not actionable train people to ignore or filter out alert notifications. 
 
