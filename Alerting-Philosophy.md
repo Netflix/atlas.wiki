@@ -4,7 +4,7 @@ It is recommended for all alerts to adhere to the follow guidelines:
 2. Alerts should be actionable.
 3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
-5. Check the alert as close to the measurement site as possible.
+5. Consider how the alert check can fail.
  
 ## Keep it simple
 
@@ -78,7 +78,7 @@ Note, unless you really need to do this it is probably better to just look at th
 
 For the CPU example, first reconsider whether general system check alerts are actually useful. Is it going to help you catch a real problem and be investigated when it triggers? If not, don't setup an alert on CPU and rely on alerts that check for failures on the critical path.
 
-## Check alerts early
+## Think about failure
 
 At Netflix alert expressions for Atlas can be checked in three places:
 
