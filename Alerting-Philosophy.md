@@ -58,10 +58,17 @@ Alerts shouldn't have to be tuned or suppressed during regular maintenance such 
 
 What about different behavior during startup? Consider some examples for an app that has a long initialization of around 20 minutes or so before it can take traffic:
 
+* Healthcheck failures during initialization.
+* Discovery service state during initialization.
 * Performance may be different while starting. Say the CPU usage is high while initializing but stabilizes and shouldn't be high during normal operation.
-* Healthcheck failures
 
-First, reconsider whether general system check alerts are actually useful. Is it going to help you catch a real problem and be investigated when it triggers? If not, don't setup an alert on CPU and rely on alerts that measure problems on  
+If the healthcheck is used for a load balancer the decision for sending traffic should be fairly sensitive to minimize impact for users. The bigger concern is the number of occurrences for healthcheck failures before triggering automated actions like terminating an instance.
+
+For a discovery service like [Eureka](https://github.com/Netflix/eureka), the duration of time shouldn't be an issue because the state clearly indicates if it is STARTING vs DOWN. 
+  
+First, reconsider whether general system check alerts are actually useful. Is it going to help you catch a real problem and be investigated when it triggers? If not, don't setup an alert on CPU and rely on alerts that check for failures on the critical path.
+
+ 
 
 ## Check alerts early
 
