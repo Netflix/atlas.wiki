@@ -6,7 +6,7 @@ It is recommended for all alerts to adhere to the follow guidelines:
 4. Alerts should not have special cases for routine maintenance.
 5. Consider how the alert check can fail.
  
-## Keep It Simple
+# Keep It Simple
 
 When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire it should be easy to check and see what happened. The more complicated an alert condition is the harder it becomes to understand and debug. 
 
