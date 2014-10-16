@@ -48,7 +48,7 @@ However, alerts of this sort are inherently noisy. How do you know what the numb
 
 Be honest with yourself and if you're not going to actually investigate when the alerts fire and invest in the tuning and maintenance, just avoid this type of alert altogether. 
 
-A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view.
+A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view. 
 
 ## Avoid special cases
 
