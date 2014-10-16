@@ -117,9 +117,9 @@ The metric data for those signals comes from a separate poller application. If t
 
 At Netflix, alert expressions for Atlas can be checked in three places:
 
-| Backend | alerts checked against the main backend server |
-| Plugin  | alerts are checked by the plugin running on the instance |
-| Poller  | alerts are checked by a poller service that collects data about instances |
+* **Backend.** Alerts checked against the main backend server.
+* **Plugin.** Alerts are checked by the plugin running on the instance.
+* **Poller.** Alerts are checked by a poller service that collects data about instances.
 
 In practice, for a given application, the alerting scopes look like:
 
