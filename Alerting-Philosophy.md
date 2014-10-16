@@ -86,6 +86,13 @@ An effective alert needs to be able to fire when there is a problem. However, wh
 
 ### How can signals fail?
 
+The simplest area to think about is what is collecting and reporting the data. For example if data is being reported by the plugin running in the application it won't work if the application is hosed or cannot start. It is recommended to have some basic alerts using data and mechanisms that will fail independently from the application. At Netflix this is typically conditions checking:
+
+* The healthcheck is responding with 200. This signal indicates that a remote system was able to connect and query the application healthcheck. So the application is running and inbound traffic made it in.
+* The application is registered with Eureka. Eureka uses a heartbeat mechanism so checking the registration tells you the application is running and is able to successfully send the heartbeat request.
+
+The metric data for those signals comes from a separate poller application. If these succeed, then the application should be at least healthy enough that alerts from data local to the instance should be working.
+
 ### Alerting scopes
 
 At Netflix alert expressions for Atlas can be checked in three places:
