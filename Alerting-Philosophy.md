@@ -16,13 +16,13 @@ It is recommended to try and keep alert rules as a simple expression with a thre
 CPU Usage > 80% for at least 5 minutes
 ``` 
 
-Combining multiple signals should be done sparingly to improve the effectiveness. For example, what is an appropriate threshold for the number of requests that have error responses? It can be more effective to define the threshold as a percentage of overall requests:
+Combining multiple signals should be done only if necessary to improve the effectiveness. For example, what is an appropriate threshold for the number of requests that have error responses? It can be more effective to define the threshold as a percentage of overall requests:
 
 ```
 (Num Errors / Num Total) > 0.01 for at least 5 minutes
 ```
 
-
+As a general rule bias towards simplicity. If you find yourself creating more and more complex expressions it is likely worthwhile rethinking the application and how it is reporting so it can be more easily diagnosed. 
 
 ## Actionable alerts
 
