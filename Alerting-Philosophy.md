@@ -1,6 +1,6 @@
 It is recommended for all alerts to adhere to the follow guidelines:
 
-1. [Keep conditions simple](## Keep It Simple).
+1. [Keep conditions simple](# Keep It Simple).
 2. Alerts should be actionable.
 3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
