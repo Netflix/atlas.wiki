@@ -82,6 +82,12 @@ If it is useful and you have squeeze testing results or other information so you
 
 ## Think about failure
 
+An effective alert needs to be able to fire when there is a problem. However, when problems occur it is possible that the problem will also impact the underlying data or mechanisms used to detect issues for the alert. It is worthwhile to spend some time thinking a little about the 
+
+### How can signals fail?
+
+### Alerting scopes
+
 At Netflix alert expressions for Atlas can be checked in three places:
 
 * Backend: alerts checked against the main backend server.
@@ -92,7 +98,7 @@ In practice, for a given application the alerting scopes look like:
 
 ![Alerting scopes](http://netflix.github.io/atlas/images/wiki/atlas_alerting_scopes.svg)
 
-It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the plugin or poller rather than against the backend. The advantages:
+Alerting scopes can be used to provide some level of redundancy with different failure modes, for example failure rate could be checked agains the server stats and the client stats. Further, it is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the plugin or poller rather than against the backend. The advantages:
 
 * Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally using the plugin or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
 * More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the plugin are immune to all problems off the instance other than being able to forward to the alert server. If the plugin or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle tier services the alert can be checked on the instances that call the service and thus can still fire if the instance is hosed. High level instance health can be verified by an alert checked on the poller.
