@@ -2,11 +2,11 @@ It is recommended for all alerts to adhere to the follow guidelines:
 
 1. [Keep conditions simple](#keep-it-simple).
 2. [Alerts should be actionable](#actionable-alerts).
-3. Check for measured failure on critical paths rather than a lack of success.
-4. Alerts should not have special cases for routine maintenance.
-5. Consider how the alert check can fail.
+3. [Check for measured failure](#check-for-measured-failure) on critical paths rather than a lack of success.
+4. [Alerts should not have special cases](#avoid-special-cases) for routine maintenance.
+5. [Consider how the alert check can fail](#think-about-failure).
  
-# Keep It Simple
+## Keep It Simple
 
 When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire it should be easy to check and see what happened. The more complicated an alert condition is the harder it becomes to understand and debug. 
 
@@ -32,7 +32,7 @@ For cases where the response to an alert can be automated, such as terminating a
 
 Another critical aspect is that it should be checking something important. To setup effective alerts you need to understand the application and have ways to detect failures for critical functionality. Avoid general system type alerts that won't be investigated. For example, should you alert on high CPU usage? If you have done squeeze testing and you have information to indicate how CPU usage impacts the application, then it can be useful and provide a way to learn a problem is coming before it impacts clients of the service.  
 
-## Check for measured failure
+## Check for Measured Failure
 
 It is better to check for failures rather than to try and trigger based on an absence of information or a reduction in the amount of success.
 
@@ -52,7 +52,7 @@ Be honest with yourself and if you're not going to actually investigate when the
 
 A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view. 
 
-## Avoid special cases
+## Avoid Special Cases
 
 Alerts shouldn't have to be tuned or suppressed during regular maintenance such as replacing instance or doing deployments. As a simple example, consider an alert on the rate of failures. The general assumption would be that a deployment should not be noticed by clients and therefore the alert is still relevant. Alerts that are actionable and look for measured failure tend to work well. If a new instance is coming up a lack of activity will mean a lack of failures until traffic is being received. At that time if there are failures they should be noticed.
 
@@ -96,7 +96,7 @@ Sum(totalTime per instance in cluster) / Sum(count per instance in cluster)
 
 Instances that are not receiving traffic will not contribute anything to the sums.
 
-## Think about failure
+## Think About Failure
 
 An effective alert needs to be able to fire when there is a problem. However, when problems occur it is possible that the problem will also impact the underlying data or mechanisms used to detect issues for the alert. It is worthwhile to spend some time thinking a little about the 
 
