@@ -30,6 +30,8 @@ If an alert fires and sends a notification to users, someone should be motivated
 
 For cases where the response to an alert can be automated, such as terminating a bad instance, it shouldn't send out a notification unless there is a failure to perform the action. Use dashboards or reporting tools if you are looking for a summary of how a cluster is behaving, don't try to do it via alert notifications.
 
+Another critical aspect is that it should be checking something important. To setup effective alerts you need to understand the application and have ways to detect failures for critical functionality. Avoid general system type alerts that won't be investigated. For example, should you alert on high CPU usage? If you have done squeeze testing and you have information to indicate how CPU usage impacts the application, then it can be useful and provide a way to learn a problem is coming before it impacts clients of the service.  
+
 ## Check for measured failure
 
 It is better to check for failures rather than to try and trigger based on an absence of information or a reduction in the amount of success.
@@ -51,6 +53,15 @@ Be honest with yourself and if you're not going to actually investigate when the
 A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view. 
 
 ## Avoid special cases
+
+Alerts shouldn't have to be tuned or suppressed during regular maintenance such as replacing instance or doing deployments. As a simple example, consider an alert on the rate of failures. The general assumption would be that a deployment should not be noticed by clients and therefore the alert is still relevant. Alerts that are actionable and look for measured failure tend to work well. If a new instance is coming up a lack of activity will mean a lack of failures until traffic is being received. At that time if there are failures they should be noticed.
+
+What about different behavior during startup? Consider some examples for an app that has a long initialization of around 20 minutes or so before it can take traffic:
+
+* Performance may be different while starting. Say the CPU usage is high while initializing but stabilizes and shouldn't be high during normal operation.
+* Healthcheck failures
+
+First, reconsider whether general system check alerts are actually useful. Is it going to help you catch a real problem and be investigated when it triggers? If not, don't setup an alert on CPU and rely on alerts that measure problems on  
 
 ## Check alerts early
 
