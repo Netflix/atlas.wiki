@@ -88,6 +88,10 @@ At Netflix alert expressions for Atlas can be checked in three places:
 * Plugin: alerts are checked by the plugin running on the instance.
 * Poller: alerts are checked by a poller service that collects data about instances.
 
+In practice, for a given application the alerting scopes look like:
+
+![Alerting scopes](http://netflix.github.io/atlas/images/wiki/atlas_alerting_scopes.svg)
+
 It is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the plugin or poller rather than against the backend. The advantages:
 
 * Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally using the plugin or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
