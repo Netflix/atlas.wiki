@@ -1,12 +1,12 @@
 It is recommended for all alerts to adhere to the follow guidelines:
 
-1. Keep conditions simple.
+1. [Keep conditions simple](## Keep It Simple).
 2. Alerts should be actionable.
 3. Check for measured failure on critical paths rather than a lack of success.
 4. Alerts should not have special cases for routine maintenance.
 5. Consider how the alert check can fail.
  
-## Keep it simple
+## Keep It Simple
 
 When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire it should be easy to check and see what happened. The more complicated an alert condition is the harder it becomes to understand and debug. 
 
