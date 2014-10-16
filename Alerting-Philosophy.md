@@ -86,50 +86,52 @@ If it is useful and you have squeeze testing results or other information so you
 
 ### Deployments
 
-At Netflix, a common deployment model is red/black. In this model a new auto-scaling group the same size as the exiting one will be created, traffic will transition over, and eventually the old auto-scaling group will be deleted.  This can create false alarms if you haven't thought about the signals being used when crafting alerts.
+At Netflix, a common deployment model is red/black. In this model, a new auto-scaling group the same size as the existing one will be created, traffic will transition over, and eventually the old auto-scaling group (ASG) will be deleted.  This can create false alarms if you haven't thought about the signals being used to fire alerts.
 
-The most common problem is around the use of averages. For example, the average request rate will drop if half if a new group comes up and you are aggregating across the cluster consisting of both the old and new auto-scaling groups. If you follow other advice this usually won't be a problem. The recommended alert would be looking at the failure rate seen by clients of the service which should be a sum across the cluster, not an average. If the deployment is going well the overall failure rate seen by clients shouldn't be impacted. 
+The most common alerting problem that occurs during deployments is related the use of averages. For example, the average request rate will drop in half if a new ASG comes up and you are aggregating across a cluster consisting of both old and new ASGs. If you follow the advice given earlier about crafting alerts based on a percentage of errors reported by clients of the application, then aggregating across clusters by sum usually won't be a problem. If the deployment is going well, then the overall failure rate seen by clients shouldn't be impacted. 
 
-Another example is latency measurements. How can you tell the average latency across the cluster? Rather than try to special case or exclude the new group of instances, define the signal based on the actual activity seen. If there is no activity it will not impact the signal. For example libraries like spectator send an totalTime and count measurement separately to the backends. This allows the average to be computed using a simple sum aggregate with division:
+Another example of a deployment alerting problem is latency measurements. How can you tell the average latency across a cluster composed of new and old ASGs? Rather than trying to special case or exclude the new group of instances, you should define the alert signal based on the actual activity seen. If there is no activity within an ASG, then it will not impact the signal.
+
+Metrics libraries like Spectator send both a totalTime and count measurement separately to the backend. This allows the average to be computed using a simple sum aggregate with division:
 
 ```
 Sum(totalTime per instance in cluster) / Sum(count per instance in cluster)
 ```
 
-Instances that are not receiving traffic will not contribute anything to the sums.
+This calculation demonstrates how instances that are not receiving traffic will not contribute anything to the sums.
 
 ## Think About Failure
 
-An effective alert needs to be able to fire when there is a problem. However, when problems occur it is possible that the problem will also impact the underlying data or mechanisms used to detect issues for the alert. It is worthwhile to spend some time thinking a little about the 
+An effective alert needs to be able to fire when there is a problem. However, when problems occur, it is possible that the problem will also impact the underlying data or mechanisms used to detect issues for the alert. It is worthwhile to spend time thinking about the ways in which your alerts can fail to detect events.
 
-### How can signals fail?
+### How Can Signals Fail?
 
-The simplest area to think about is what is collecting and reporting the data. For example if data is being reported by the plugin running in the application it won't work if the application is hosed or cannot start. It is recommended to have some basic alerts using data and mechanisms that will fail independently from the application. At Netflix this is typically conditions checking:
+The simplest area to think about is what is collecting and reporting the data. For example, if data is being reported by the plugin running in the application, then it won't work if the application crashes or cannot start. It is recommended to have some basic alerts using a data pipeline that will fail independently from the application. At Netflix, this is typically involves checking the following conditions:
 
 * The healthcheck is responding with 200. This signal indicates that a remote system was able to connect and query the application healthcheck. So the application is running and inbound traffic made it in.
-* The application is registered with Eureka. Eureka uses a heartbeat mechanism so checking the registration tells you the application is running and is able to successfully send the heartbeat request.
+* The application is registered with Eureka. Eureka uses a heartbeat mechanism, so checking the registration tells you the application is running and it is able to successfully send the heartbeat request.
 
-The metric data for those signals comes from a separate poller application. If these succeed, then the application should be at least healthy enough that alerts from data local to the instance should be working.
+The metric data for those signals comes from a separate poller application. If these succeed, then the application should be healthy enough that alerts triggered from data local to the instance should be working.
 
-### Alerting scopes
+### Alerting Scopes
 
-At Netflix alert expressions for Atlas can be checked in three places:
+At Netflix, alert expressions for Atlas can be checked in three places:
 
-* Backend: alerts checked against the main backend server.
-* Plugin: alerts are checked by the plugin running on the instance.
-* Poller: alerts are checked by a poller service that collects data about instances.
+| Backend | alerts checked against the main backend server |
+| Plugin  | alerts are checked by the plugin running on the instance |
+| Poller  | alerts are checked by a poller service that collects data about instances |
 
-In practice, for a given application the alerting scopes look like:
+In practice, for a given application, the alerting scopes look like:
 
 ![Alerting scopes](http://netflix.github.io/atlas/images/wiki/atlas_alerting_scopes.svg)
 
-Alerting scopes can be used to provide some level of redundancy with different failure modes, for example failure rate could be checked agains the server stats and the client stats. Further, it is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words it is better to check the alerts on the plugin or poller rather than against the backend. The advantages:
+Alerting scopes can be used to provide some level of redundancy with different failure modes. For example, the failure rate could be checked against the server stats and the client stats. Further, it is recommended to check alerts as close as possible to where the data is initially measured and collected. In other words, it is better to check the alerts on the plugin or poller rather than against the backend. The advantages of doing this are:
 
-* Lower mean-time to detect (MTTD). Data going to the backend server has to go through several layers, allow time for data from all nodes to arrive, indexing, etc. Alerts checked locally using the plugin or poller will get checked as data is being published and so can trigger at the same time that data would hit the first step in the backend data pipeline.
-* More robust to failure. When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the plugin are immune to all problems off the instance other than being able to forward to the alert server. If the plugin or the instance it is running in are having issues it is likely that problems for the local alert check would also impact publishing so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle tier services the alert can be checked on the instances that call the service and thus can still fire if the instance is hosed. High level instance health can be verified by an alert checked on the poller.
-* Scales better as the amount of data and number of alerts increases. Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert using the plugin, the computation is spread out so each node is checking the alerts for that instance. 
+| Lower mean-time to detection (MTTD) | Data going to the backend server has to be handled by several layers, which need to allow time for data from all nodes to arrive, time to index, etc. Alerts checked locally using the plugin or poller will get checked as data is being published and so they can trigger at the same time that data would hit the first step in the backend data pipeline. |
+| More robust to failure | When there are problems with the monitoring backends, server side alerts won't work or may have incorrect or partial data. Alerts checked locally on the plugin are immune to all problems off the instance other than being able to forward to the alert server. If the Atlas plugin or the instance running it are having issues, then it is likely that problems for the local alert check would also impact publishing, so server side alerts are not likely to provide a better view. Also, keep in mind that for most middle-tier services, the alert can be checked on the instances that call the service and thus can still fire if the instance has crashed. High-level instance health can be verified by an alert checked on the poller. |
+| Scales better as the amount of data and number of alerts increases. | Many alerts, in particular if checked per node, require expensive queries to run on the backends. By checking alert using the plugin, the computation is spread out so each node is checking the alerts for that instance. |
 
 So why not check all alerts on the client or poller? The primary disadvantages:
 
-* Client and poller scopes can only use data that is available at that location. For a client that means only the data that is reported by the plugin on that instance. For the poller it means only data about health checks, discovery, and system stats from SNMP. 
-* Data cannot be aggregated across nodes for the cluster. This can make it harder to do things like outlier detection using a cluster level aggregate as a baseline. However, keep in mind that for middle-tier services there is often an option to check on the plugin for the client.
+| Client and poller scopes can only use data that is available at that location. | For a client, that means only the data that is reported by the plugin on that instance. For the poller, it means only data about health checks, discovery, and system stats from SNMP. |
+| Data cannot be aggregated across nodes for the cluster. | This can make it harder to do things like outlier detection using a cluster-level aggregate as a baseline. However, keep in mind that for middle-tier services there is often an option to check on the plugin for the client. |
