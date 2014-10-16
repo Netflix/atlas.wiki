@@ -8,69 +8,71 @@ It is recommended for all alerts to adhere to the follow guidelines:
  
 ## Keep It Simple
 
-When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire it should be easy to check and see what happened. The more complicated an alert condition is the harder it becomes to understand and debug. 
+When an alert triggers, it should be easy to understand why. Similarly, if an alert doesn't fire, then it should be easy to check and see what happened. The more complicated an alert condition becomes, the harder it is to understand and debug. 
 
-It is recommended to try and keep alert rules as a simple expression with a threshold and number of occurrences. So a sample rule would be something like:
+It is recommended to keep alert rules as a simple expression with a threshold and number of occurrences. An example of this is the following rule:
 
 ```
 CPU Usage > 80% for at least 5 minutes
 ``` 
 
-Combining multiple signals should be done only if necessary to improve the effectiveness. For example, what is an appropriate threshold for the number of requests that have error responses? It can be more effective to define the threshold as a percentage of overall requests:
+Multiple signals should only be combined if it improves the effectiveness of the alert. For example, what is an appropriate threshold for the number of requests that have error responses? What happens to that threshold if your cluster auto-scales?  It is more effective to define the threshold as a percentage of total requests:
 
 ```
 (Num Errors / Num Total) > 0.01 for at least 5 minutes
 ```
 
-As a general rule bias towards simplicity. If you find yourself creating more and more complex expressions stop and think about why that complexity is needed. Are there other signals that are would be easier to use? Can the application and how it is reporting be changed so it is easier to diagnose? 
+As a general rule, bias towards simplicity. If you are creating more complex expressions, then stop and think about why that complexity is needed. Are there other signals available that are easier to use? Can the application be changed so that it reports metrics which make it easier to diagnose? 
 
 ## Actionable Alerts
 
 If an alert fires and sends a notification to users, someone should be motivated to investigate the problem. Alerts that are noisy or not actionable train people to ignore or filter out alert notifications. 
 
-For cases where the response to an alert can be automated, such as terminating a bad instance, it shouldn't send out a notification unless there is a failure to perform the action. Use dashboards or reporting tools if you are looking for a summary of how a cluster is behaving, don't try to do it via alert notifications.
+For cases where the response to an alert can be automated, such as terminating a bad instance, it shouldn't send out a notification unless there is a failure to perform the action. If you want a summary of cluster health, then use dashboards or reporting tools for this function; don't attempt to do this via alert notifications.
 
-Another critical aspect is that it should be checking something important. To setup effective alerts you need to understand the application and have ways to detect failures for critical functionality. Avoid general system type alerts that won't be investigated. For example, should you alert on high CPU usage? If you have done squeeze testing and you have information to indicate how CPU usage impacts the application, then it can be useful and provide a way to learn a problem is coming before it impacts clients of the service.  
+Alerts should check something important. To setup effective alerts, you need to understand the application and have ways to detect failures for critical functionality. Avoid general system-type alerts that won't be investigated. For example, should you alert on high CPU usage? If you have done squeeze testing and you have information to indicate how CPU usage impacts the application, then it can be useful and it will provide a way to know a problem is coming before it impacts clients of the service. If you do not have this knowledge, then your alert may be under-tuned, leading to noisy notifications that may be ignored.
 
 ## Check for Measured Failure
 
-It is better to check for failures rather than to try and trigger based on an absence of information or a reduction in the amount of success.
+It is better to check for failures rather than trying to trigger based on an absence of information or a reduction in the amount of success.
 
-### Absence of information
+### Absence of Information
 
-A typical example of this is some process that happens over a longer time period. For example, suppose we have an app that updates a cache of metadata information once a day and it takes about an hour to refresh the data. It is not recommended to send some event on success and configure alerts based on an absence of such an event for some amount of time. Design the signals so you have a clear way to understand what is going on and alert if there is a problem.
+A typical example of this is a process that runs over a longer time period. For example, suppose we have an application that updates a metadata cache once per day and it takes an hour to refresh. It is not recommended to send an event on refresh success and then configure alerts based on the absence of the success event. Design the signals so you have a clear way to understand what error conditions may be occurring on and then alert if there is a problem.
 
-In our example this can easily be done with a gauge that reports the loading time and a gauge that reports the age of the cache.
+In this example, a better design would use a gauge that reports the loading time and a gauge that reports the age of the cache.  You can then add alerts when the gauges for these error conditions exceed unacceptable thresholds.
 
-### Reduction in success
+*Why is absence of information bad?*
 
-Lets say we have a server that is taking traffic and we want to know if users are seeing problems, how should we go about it? It is often tempting to look for things like a drop in the number of successful requests as this can be a generic catch all for any sort of problem.
+### Reduction in Success
 
-However, alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, you should expect to spend a lot of time on tuning for these to be effective, i.e., not too noisy but actually catches real issues. Further, these schemes cannot differentiate between problems for the service and unrelated drops such as a client having problems and failing to make the request in the first place.
+Let's say we have a server that is taking traffic and we want to know if users are experiencing problems.  How should we go about this? It is often tempting to look for things like a drop in the number of successful requests, because this can be a generic catch-all for many types of problems.
 
-Be honest with yourself and if you're not going to actually investigate when the alerts fire and invest in the tuning and maintenance, just avoid this type of alert altogether. 
+However, alerts of this sort are inherently noisy. How do you know what the number of requests should be? While there are various schemes for trying to predict the behavior, you will spend a lot of time tuning alerts of this nature to get them to the point where they are not too noisy, but they still catch real issues. Further, these schemes cannot differentiate between problems for the service and unrelated drops such as a client having problems and failing to make the request in the first place.
 
-A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services it is also quite likely that data from the clients can be used to see a percentage of failure from a client perspective rather than or in addition to the server side view. 
+If you're not going to investigate these alerts when they fire or invest in tuning and maintaining them, just avoid this type of alert altogether. 
+
+A better approach is to alert on the number of failures you are seeing from a service. Thresholds can often be determined automatically by looking at the percent of all requests that are failures. For middle tier services, it is also likely that data from the clients can be used to see a percentage of failure from a client perspective instead of, or in addition to, the server side view. 
 
 ## Avoid Special Cases
 
-Alerts shouldn't have to be tuned or suppressed during regular maintenance such as replacing instance or doing deployments. As a simple example, consider an alert on the rate of failures. The general assumption would be that a deployment should not be noticed by clients and therefore the alert is still relevant. Alerts that are actionable and look for measured failure tend to work well. If a new instance is coming up a lack of activity will mean a lack of failures until traffic is being received. At that time if there are failures they should be noticed.
+Alerts shouldn't have to be tuned or suppressed during regular maintenance such as replacing instance or doing deployments. As a simple example, consider an alert on the rate of failures. The general assumption would be that a deployment should not be noticed by clients and therefore the alert is still relevant. Alerts that are actionable and look for measured failure tend to work well. If a new instance is coming up, a lack of activity will mean a lack of failures until traffic is being received. At that time if there are failures they should be noticed.
 
-### Startup behavior
+### Startup Behavior
 
-What about different behavior during startup? Consider some examples for an app that has a long initialization of around 20 minutes or so before it can take traffic:
+What about different behavior during startup? Consider some examples for an application that has a long initialization time (~20 minutes) before it can take traffic:
 
 * Discovery service state during initialization.
 * Healthcheck failures during initialization.
-* Performance may be different while starting. Say the CPU usage is high while initializing but stabilizes and shouldn't be high during normal operation.
+* Performance may be different while starting. CPU usage is high while initializing but stabilizes and remains low during normal operation.
 
-For a discovery service like [Eureka](https://github.com/Netflix/eureka), the duration of time shouldn't be an issue because the state clearly indicates if it is STARTING vs DOWN.
+For a discovery service like [Eureka](https://github.com/Netflix/eureka), the duration of the startup time shouldn't be an issue because the state clearly indicates if it is STARTING vs DOWN.
 
-If the healthcheck is used for a load balancer the decision for sending traffic should be fairly sensitive to minimize impact for users. The bigger concern is the number of occurrences for healthcheck failures before triggering automated actions like terminating an instance. An important distinction here is why the healthcheck failed, in particular, did it return but with a non-200 response or failed due to something like a connection timeout. 
+If the healthcheck is used for a load balancer, then the decision to send traffic to instances should be fairly sensitive in order to minimize the impact to users. The bigger concern is the number of occurrences of healthcheck failures in a row, which can trigger automated actions like terminating an instance. When evaluating healthcheck failures, there two distinct conditions to evaluate: non-200 responses and connection timeouts.
 
-The healthcheck logic should be tied to the Eureka heart beat so that if the healthcheck is failing due to a non-200 response, the discovery state should be DOWN after initialization is complete. So for those examples an alert would check for num occurrence on the DOWN state which will not trigger for the STARTING state used during initialization. 
+The healthcheck logic should be tied to the Eureka heartbeat so that if the healthcheck is failing due to a non-200 response, the discovery state will be DOWN after initialization is complete. For the first condition, the alert should check for the number of occurrence of the DOWN state in the discovery service which will not trigger for the STARTING state used during application initialization. 
 
-For the second case you would need to check for a disparity between the published discovery state and the healthcheck state:
+For the second condition, you would need to check for a disparity between the published discovery state and the healthcheck state:
 
 ```
 (DiscoveryStatus is UP) AND (Healthcheck != 200) for N minutes
