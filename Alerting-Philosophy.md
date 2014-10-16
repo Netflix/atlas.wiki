@@ -56,6 +56,8 @@ A better approach is to alert on the number of failures you are seeing from a se
 
 Alerts shouldn't have to be tuned or suppressed during regular maintenance such as replacing instance or doing deployments. As a simple example, consider an alert on the rate of failures. The general assumption would be that a deployment should not be noticed by clients and therefore the alert is still relevant. Alerts that are actionable and look for measured failure tend to work well. If a new instance is coming up a lack of activity will mean a lack of failures until traffic is being received. At that time if there are failures they should be noticed.
 
+### Startup behavior
+
 What about different behavior during startup? Consider some examples for an app that has a long initialization of around 20 minutes or so before it can take traffic:
 
 * Discovery service state during initialization.
@@ -79,6 +81,20 @@ Note, unless you really need to do this it is probably better to just look at th
 For the CPU example, first reconsider whether general system check alerts are actually useful. Is it going to help you catch a real problem and be investigated when it triggers? If not, don't setup an alert on CPU and rely on alerts that check for failures on the critical path.
 
 If it is useful and you have squeeze testing results or other information so you know when a proxy metric like CPU actually indicates a problem, then you can configure it restricted with some signal that indicates the status. However, keep in mind that not all systems will allow complex expressions. For example, if you are auto-scaling will you be able to send the data such that it doesn't incorrectly skew the alarm? The more signals that are combined the harder it is to understand the alert and the more likely it is to fail in unexpected ways. Before adding more layers of duct tape think hard about the application and if you can change it to be easier to monitor and diagnose.
+
+### Deployments
+
+At Netflix, a common deployment model is red/black. In this model a new auto-scaling group the same size as the exiting one will be created, traffic will transition over, and eventually the old auto-scaling group will be deleted.  This can create false alarms if you haven't thought about the signals being used when crafting alerts.
+
+The most common problem is around the use of averages. For example, the average request rate will drop if half if a new group comes up and you are aggregating across the cluster consisting of both the old and new auto-scaling groups. If you follow other advice this usually won't be a problem. The recommended alert would be looking at the failure rate seen by clients of the service which should be a sum across the cluster, not an average. If the deployment is going well the overall failure rate seen by clients shouldn't be impacted. 
+
+Another example is latency measurements. How can you tell the average latency across the cluster? Rather than try to special case or exclude the new group of instances, define the signal based on the actual activity seen. If there is no activity it will not impact the signal. For example libraries like spectator send an totalTime and count measurement separately to the backends. This allows the average to be computed using a simple sum aggregate with division:
+
+```
+Sum(totalTime per instance in cluster) / Sum(count per instance in cluster)
+```
+
+Instances that are not receiving traffic will not contribute anything to the sums.
 
 ## Think about failure
 
