@@ -1,0 +1,1 @@
+Atlas is intended for use with dimensional time-series data, however, one thing we often see is users trying to abuse it as a logging or event system. While there are some similarities, it is important to distinguish between these use-cases and use the more appropriate tool.
