@@ -2,8 +2,8 @@ Atlas is intended for use with dimensional time-series data, however, one thing 
 
 A time series is a set of values measured over time. An log message or event is represents a specific occurrence of something. This distinction is important for the types of queries and use-cases that can be supported efficiently by a given system.
 
-Atlas is intended for showing time series that summarize events or behavior over time, not for finding or investigating a specific event.
-
 ## Uniqueness
+
+Atlas is intended for showing time series that summarize events or behavior over time, not for finding or investigating a specific event.
 
 ## Granularity
