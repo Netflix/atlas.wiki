@@ -19,6 +19,8 @@ Backends
 Misc
 
 * [[Alerting Philosophy]]
+* [[Metrics and Logging]]
+* [[Percentiles]]
 * [[Color Palettes]]
 * [[Blocks]]
 * [[Consolidation]]
