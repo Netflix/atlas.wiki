@@ -20,6 +20,12 @@ Misc
 
 * [[Alerting Philosophy]]
 * [[Metrics and Logging]]
+* [[Charting Advice]]
+* Use-cases
+    * [[Thinking Dimensionally]]
+    * [[Counters]]
+    * [[Timers]]
+    * [[Distribution Summaries]]
 * [[Percentiles]]
 * [[Color Palettes]]
 * [[Blocks]]
