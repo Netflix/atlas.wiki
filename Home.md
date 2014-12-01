@@ -1,4 +1,4 @@
-Work in progress. We are slowly writing and or moving over docs from internal sources in preparation for open sourcing. 
+[Work in progress. We are slowly writing and or moving over docs from internal sources in preparation for open sourcing.] 
 
 Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in memory data storage, allowing it to gather very large numbers of metrics, very quickly. 
 
