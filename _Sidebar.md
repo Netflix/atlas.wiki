@@ -1,6 +1,6 @@
+[Atlas Wiki Home](Home)   
 API
 * [[Atlas Graph API]]
-
 
 Query Expressions
 * [[Stack Language]]
@@ -16,7 +16,6 @@ Backends
     * [[ELB Mapping]]
 
 Misc
-
 * [[Alerting Philosophy]]
 * [[Metrics and Logging]]
 * [[Charting Advice]]
