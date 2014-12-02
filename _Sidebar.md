@@ -1,4 +1,5 @@
-[Atlas Wiki Home](Home)     
+* [Atlas Wiki Home](Home)
+    
 API
 * [[Atlas Graph API]]
 
