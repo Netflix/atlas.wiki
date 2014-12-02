@@ -1,4 +1,4 @@
-<img src="../atlas_logo.jpg" width=25% align=left></img>
+<img src="/atlas_logo.jpg" width=25% align=left></img>
 
 Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in memory data storage, allowing it to gather very large numbers of metrics, very quickly. 
 
