@@ -5,7 +5,7 @@ A conceptual measurement such as cpu usage or requests per second. A metric will
 
 ### Time Series
 
-Meta data plus a set of data points reported at a regular interval. In atlas the meta data is a set of string key value pairs called tags. A data point is a pair with a timestamp and value. For atlas the value is typically a double. 
+Metadata plus a set of data points reported at a regular interval. In Atlas the metadata is a set of string key value pairs called tags. A data point is a pair consisting of a timestamp and value. For Atlas the value is typically a double. 
 
 ### Aggregation Function
 
