@@ -1,7 +1,6 @@
 API
-* [[Data Queries]]
-* [[Image Queries]]
-* [[Tag Queries]]
+* [[Atlas Graph API]]
+
 
 Query Expressions
 * [[Stack Language]]
