@@ -1,4 +1,5 @@
 ###[Atlas Wiki Home](Home)   
+* [[Getting Started]]
 * API
  * [[Atlas Graph API]]
 * Query Expressions
