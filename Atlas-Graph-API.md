@@ -1,7 +1,7 @@
 This page is a reference for the graph API provided by
 Atlas. For a quick overview by example see the examples page.
 
-## URI
+### URI
 
 `/api/v1/graph?q=<expr>&[CLOUD:OPTIONS]`
 
@@ -105,8 +105,7 @@ Specifies the end time of the graph. Permitted values:
   </tbody>
 </table>
 
-Format (format)
----------------
+### Format (format)
 
 Specifies the output format to use. The default is `png`.
 
