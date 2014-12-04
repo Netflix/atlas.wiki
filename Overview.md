@@ -64,7 +64,13 @@ Since it was all mangled into a name with different conventions by team, users w
 
 # Query Layer
 
+In order to get a common API, have flexibility for backend implementations, and provide merged views across backends we built a query layer that can be hierarchically composed. The diagram below shows the main Netflix setup:
+
 ![Query hierarchy](http://netflix.github.io/atlas/images/wiki/atlas_query_hierarchy.svg)
+
+We have isolated regional deployments in each region we operate in as well as a global deployment that can combine the results from multiple regions. The query and aggregation operations can be performed on the fan out so most of the big summarization operations will distribute the computation across the tree and typically to an optimized storage layer at some point. 
+
+Many additional manipulation operations can be performed at the root to 
 
 ## Stack Language
 
@@ -76,7 +82,7 @@ One of the key requirements for us was to be able to have deep links to a partic
     * Easy to extend
 * Basic operations
     * Query: and, or, equal, regex, has key, not
-    * Aggregation: sum, count, min, max
+    * Aggregation: sum, count, min, max, group by
     * Consolidation: aggregate across time
     * Math: add, subtract, multiply, etc
     * Boolean: and, or, lt, gt, etc
