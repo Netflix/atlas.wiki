@@ -226,6 +226,7 @@ Internally there is quite a bit of tooling and infrastructure built up around At
 * Platform
     * Inline aggregation of reported data before storage layer
     * Storage options using off-heap memory and lucene
+    * Percentile backend
     * Publish and persistence applications
     * EMR processing for computing rollups and analysis
     * Poller for SNMP, healthchecks, etc
