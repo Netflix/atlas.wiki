@@ -87,6 +87,12 @@ One of the key requirements for us was to be able to have deep links to a partic
 
 As a simple example:
 
+![Query hierarchy](http://netflix.github.io/atlas/images/wiki/stack_alert_example.png)
+
+```
+nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:sum,:dup,10,0.1,0.02,:des,0.85,:mul,:2over,:lt,:rot,$name,:legend,:rot,prediction,:legend,:rot,:vspan,60,:alpha,alert+triggered,:legend
+```
+
 See the [stack language](Stack Language) page for more information.
 
 # 
