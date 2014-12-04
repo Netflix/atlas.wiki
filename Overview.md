@@ -183,8 +183,8 @@ Keeping all data in memory is expensive in-particular with the large growth rate
 
 | *Cluster* | *Policy* |
 |-----------|----------|
-| < 6h  | Keeps all data received |
-| < 4d ago | Keeps most data, we do early rollup by dropping the node dimension on some business metrics |
+| < 6h      | Keeps all data received |
+| < 4d ago  | Keeps most data, we do early rollup by dropping the node dimension on some business metrics |
 | < 16d ago | Rollup by dropping the node dimension on all metrics |
-| older | Explicit whitelist, typically recommend BI systems for these use-cases |
+| older     | Explicit whitelist, typically recommend BI systems for these use-cases |
 
