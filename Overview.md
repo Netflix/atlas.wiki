@@ -177,7 +177,9 @@ As a result the internal Atlas deployment breaks up the data into multiple windo
 
 ![Storage at netflix](http://netflix.github.io/atlas/images/wiki/atlas_storage_at_netflix.svg)
 
-With out setup we can show the last 6h of data as long as clients can successfully publish. The data is all in memory sharded across machines. So the stateful 6h cluster doesn't need any external service to function.
+With this setup we can show the last 6h of data as long as clients can successfully publish. The data is all in memory sharded across machines in the 6h clusters. Because the data and index are all in memory on the local node each instance is self contained and doesn't need any external service to function. We typically run multple mirrors of the 6h cluster so data is replicated and we can handle loss of an instance. In AWS we run each mirror in a different zone so that a zone failure will only impact a single mirror.
+
+The publish cluster needs to know all of the instance in the mirror cluster and takes care of splitting the traffic up so it goes to the correct shard. The shards are assigned based on slots from the [Edda](https://github.com/Netflix/edda) `/groups/autoScalingGroups` API.
 
 ## Cost
 
@@ -193,4 +195,3 @@ The second way is as part of the hadoop processing we can compute rollups so tha
 | < 4d ago  | Keeps most data, we do early rollup by dropping the node dimension on some business metrics |
 | < 16d ago | Rollup by dropping the node dimension on all metrics |
 | older     | Explicit whitelist, typically recommend BI systems for these use-cases |
-
