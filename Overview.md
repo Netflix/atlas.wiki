@@ -202,5 +202,6 @@ The second way is as part of the hadoop processing we can compute rollups so tha
 
 Using these policies we 
 
-|---|---|
-|   | ![Size 6h](http://netflix.github.io/atlas/images/wiki/atlas_scale_6h.png) | ![Size 4d](http://netflix.github.io/atlas/images/wiki/atlas_scale_4d.png) | ![Size 16d](http://netflix.github.io/atlas/images/wiki/atlas_scale_16d.png) |
+|   |   |   |
+|---|---|---|
+| ![Size 6h](http://netflix.github.io/atlas/images/wiki/atlas_scale_6h.png) | ![Size 4d](http://netflix.github.io/atlas/images/wiki/atlas_scale_4d.png) | ![Size 16d](http://netflix.github.io/atlas/images/wiki/atlas_scale_16d.png) |
