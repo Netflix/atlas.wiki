@@ -157,3 +157,20 @@ See the [stack language](Stack Language) page for more information.
 
 # Memory Storage
 
+Storage for Atlas has been a bit of a sore point. We have tried many backends and ended up moving more and more to a model where pretty much all data is stored in memory either in or off the java heap.
+
+## Speed
+
+The primary goal for Atlas is to support queries over dimensional time series data so we can slice and dice to drill down into problems. This means we frequently have a need to perform a large aggregations that involve many data points even though the final result set might be small.
+
+TODO: example
+
+## Resilience
+
+What all has to be working in order for the monitoring system to work? If it falls over what is involved in getting it back up? Our focus is primarily operational insight so the top priority is to be able to determine what is going on right now. This leads to the following rules of thumb:
+
+* Data becomes exponentially less important as it gets older
+* Restoring service is more important than preventing data loss
+* Try to degrade gracefully
+
+As a result the internal Atlas deployment breaks up the data into multiple windows based on the window of data they contain.
