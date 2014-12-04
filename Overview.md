@@ -12,6 +12,8 @@ In May of 2011, Netflix was primarily using a home grown solution called Epic th
 
 Since that time the metric volume has continued to grow
 
+![Number of metrics](http://netflix.github.io/atlas/images/wiki/atlas_number_of_metrics.svg)
+
 # Requirements
 
 To replace 
