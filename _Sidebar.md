@@ -7,7 +7,7 @@
   * [[Stack Language]]
   * [[Stack Language Reference]]
   * [[Alerting]]   
-*Backends
+* Backends
   * [[Memory]]
   * [[CloudWatch]]
     * [[ELB Mapping]]
