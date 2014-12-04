@@ -177,9 +177,15 @@ As a result the internal Atlas deployment breaks up the data into multiple windo
 
 ![Storage at netflix](http://netflix.github.io/atlas/images/wiki/atlas_storage_at_netflix.svg)
 
+With out setup we can show the last 6h of data as long as clients can successfully publish. The data is all in memory sharded across machines. So the stateful 6h cluster doesn't need any external service to function.
+
 ## Cost
 
-Keeping all data in memory is expensive in-particular with the large growth rate of data. The combination of dimensionality and time based partitioning used for resilience also give us a way to help manage costs. As part of the hadoop processing we can compute rollups so that historical clusters. 
+Keeping all data in memory is expensive in-particular with the large growth rate of data. The combination of dimensionality and time based partitioning used for resilience also give us a way to help manage costs.
+
+The first way is in controlling the number of replicas. In most cases we are using replicas for redundancy not to provide additional query capacity. For historical data that can be reloaded from stable storage we typically run only one replica as the duration of partial downtime was not deemed to be worth the cost for an additional replica.
+
+The second way is as part of the hadoop processing we can compute rollups so that historical clusters. 
 
 | *Cluster* | *Policy* |
 |-----------|----------|
