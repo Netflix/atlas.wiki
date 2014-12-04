@@ -7,8 +7,6 @@
   * [[Stack Language]]
   * [[Stack Language Reference]]
   * [[Alerting]]
-*Use-cases
-  * [[Stateless web server]]
 Backends
 * [[Memory]]
 * [[CloudWatch]]
@@ -22,9 +20,5 @@ Backends
     * [[Counters]]
     * [[Timers]]
     * [[Distribution Summaries]]
-  * [[Percentiles]]
-  * [[Color Palettes]]
-  * [[Blocks]]
-  * [[Consolidation]]
   * [[Glossary]]
   * [[FAQ]]
