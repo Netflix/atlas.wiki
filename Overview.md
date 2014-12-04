@@ -2,7 +2,7 @@ Atlas is the system Netflix uses to manage dimensional time-series data for near
 operational insight. It was primarily created to address issues with scale and query capability
 in the previous system.
 
-# A bit of history
+# History
 
 In May of 2011, Netflix was primarily using a home grown solution called Epic that was a combination of perl CGI scripts, RRDTool, and MySQL. We were tracking around 2M distinct time series and the monitoring system was regularly failing to keep up with the volume of data. In addition there were a number of trends in the company required a drastic increase in metric volume:
 
@@ -18,12 +18,12 @@ Since that time the metric volume has continued to grow
 
 To replace 
 
-* Don't lose functionality
+* Preserve existing functionality
 * Scale
 * Query explicitly based on dimensions
 * Primary retention only needed for about 2 weeks
 
-**Don't lose functionality**
+## Preserve functionality
 
 Epic did a number of things really well that we didn't want to lose when transitioning. In particular 
 
@@ -36,11 +36,11 @@ Epic did a number of things really well that we didn't want to lose when transit
 
 Many of these are capabilities that are provided by the RRDTool library Epic was using, but most alternatives we looked at fell short in these categories.
 
-**Scale**
+## Scale
 
 As indicated in the history section, metrics volume was growing and we needed a system that could keep up. However we also wanted to scale in terms of the number of 
 
-**Dimensionality**
+## Dimensionality
 
 This is a decision that was made because users were already doing it in ways that were hard to support. Epic only support a simple name with some special case system dimensions of cluster and node. Many users were creating names like:
 
@@ -60,6 +60,10 @@ That breaks down to:
 | geo | US |
 
 Since it was all mangled into a name with different conventions by team, users would have to resort to complex regular expressions to try and slice/dice the data based on the dimensions.
+
+## Retention
+
+![Query hierarchy](http://netflix.github.io/atlas/images/wiki/atlas_req_time_ranges.svg)
 
 # Query Layer
 
