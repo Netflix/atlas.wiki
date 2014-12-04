@@ -89,7 +89,26 @@ As an example to illustrate the here is a sample graph image:
 
 ![Alert example](http://netflix.github.io/atlas/images/wiki/stack_alert_example.png)
 
-In this graph it is showing the number of requests per second and comparing that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction it indicates an alert would trigger using the vertical spans. The expression to generate that image is:
+In this graph it is showing the number of requests per second and comparing that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction it indicates an alert would trigger using the vertical spans. The url to generate that image is (newlines added for readability):
+
+```
+http://atlas/api/v1/graph
+  ?tz=UTC
+  &e=2012-01-01T08:00
+  &s=e-8h
+  &w=500
+  &h=150
+  &l=0
+  &q=nf.cluster,alerttest,:eq,
+     name,requestsPerSecond,:eq,:and,
+     :sum,
+     :dup,10,0.1,0.02,:des,
+     0.85,:mul,
+     :2over,:lt,
+     :rot,$name,:legend,
+     :rot,prediction,:legend,
+     :rot,:vspan,60,:alpha,alert+triggered,:legend
+```
 
 ```
 # Query to generate the input line
