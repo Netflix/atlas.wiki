@@ -200,8 +200,10 @@ The second way is as part of the hadoop processing we can compute rollups so tha
 | < 16d ago | Rollup by dropping the node dimension on all metrics |
 | older     | Explicit whitelist, typically recommend BI systems for these use-cases |
 
-Using these policies we 
+Using these policies we get greatly reduced index sizes for the number of distinct time series despite a significant amount of churn. With auto-scaling and red/black deployment models the set of instances change frequently so typically the intersection of distinct time series from one day to the next is less than 50%. Rollups target the dimensions which lead to that churn giving us much smaller index sizes. Also, in many cases dimensions like node that lead to this increase become less relevant after the node goes away. Deep-dive or investigative use-cases can still access the data using hadoop if needed.
 
-|   |   |   |
+Snapshot of index sizes for one region in our environment:
+
+|  < 6h | < 4d | < 16d   |
 |---|---|---|
 | ![Size 6h](http://netflix.github.io/atlas/images/wiki/atlas_scale_6h.png) | ![Size 4d](http://netflix.github.io/atlas/images/wiki/atlas_scale_4d.png) | ![Size 16d](http://netflix.github.io/atlas/images/wiki/atlas_scale_16d.png) |
