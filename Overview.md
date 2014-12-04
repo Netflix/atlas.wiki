@@ -110,6 +110,8 @@ http://atlas/api/v1/graph
      :rot,:vspan,60,:alpha,alert+triggered,:legend
 ```
 
+Adding some comments to the stack expression to explain a bit what is going on:
+
 ```
 # Query to generate the input line
 nf.cluster,alerttest,:eq,
