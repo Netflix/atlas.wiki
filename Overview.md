@@ -176,3 +176,15 @@ What all has to be working in order for the monitoring system to work? If it fal
 As a result the internal Atlas deployment breaks up the data into multiple windows based on the window of data they contain.
 
 ![Storage at netflix](http://netflix.github.io/atlas/images/wiki/atlas_storage_at_netflix.svg)
+
+## Cost
+
+Keeping all data in memory is expensive in-particular with the large growth rate of data. The combination of dimensionality and time based partitioning used for resilience also give us a way to help manage costs. As part of the hadoop processing we can compute rollups so that historical clusters. 
+
+| *Cluster* | *Policy* |
+|-----------|----------|
+| < 6h  | Keeps all data received |
+| < 4d ago | Keeps most data, we do early rollup by dropping the node dimension on some business metrics |
+| < 16d ago | Rollup by dropping the node dimension on all metrics |
+| older | Explicit whitelist, typically recommend BI systems for these use-cases |
+
