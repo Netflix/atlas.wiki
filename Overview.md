@@ -43,7 +43,7 @@ As indicated in the history section, metrics volume was growing and we needed a 
 This is a decision that was made because users were already doing it in ways that were hard to support. Epic only support a simple name with some special case system dimensions of cluster and node. Many users were creating names like:
 
 ```
-com.netflix.eds.nccp.successful.requests.uiversion.nccprt- authorization.devtypid-101.clver-PHL_0AB.uiver- UI_169_mid.geo-US
+com.netflix.eds.nccp.successful.requests.uiversion.nccprt-authorization.devtypid-101.clver-PHL_0AB.uiver-UI_169_mid.geo-US
 ```
 
 That breaks down to:
