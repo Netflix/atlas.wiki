@@ -61,4 +61,7 @@ Since it was all mangled into a name with different conventions by team, users w
 
 # Query Layer
 
+![Query hierarchy](http://netflix.github.io/atlas/images/wiki/atlas_query_hierarchy.svg)
+
+
 # 
