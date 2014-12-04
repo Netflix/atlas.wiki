@@ -6,10 +6,10 @@
 * Query Expressions
   * [[Stack Language]]
   * [[Stack Language Reference]]
-  * [[Alerting]]
+  * [[Alerting]]   
 Backends
-* [[Memory]]
-* [[CloudWatch]]
+  * [[Memory]]
+  * [[CloudWatch]]
     * [[ELB Mapping]]
 * Misc
   * [[Alerting Philosophy]]
