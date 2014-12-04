@@ -214,3 +214,27 @@ Snapshot of index sizes for one region in our environment:
 |  < 6h | < 4d | < 16d   |
 |---|---|---|
 | ![Size 6h](http://netflix.github.io/atlas/images/wiki/atlas_scale_6h.png) | ![Size 4d](http://netflix.github.io/atlas/images/wiki/atlas_scale_4d.png) | ![Size 16d](http://netflix.github.io/atlas/images/wiki/atlas_scale_16d.png) |
+
+# Ecosystem
+
+Internally there is quite a bit of tooling and infrastructure built up around Atlas. We are planning to open source many of these tools as time permits. This project is the first step for that with the query layer and some of the in-heap memory storage. Some additional parts that should come in the future:
+
+* User interfaces
+    * Main UI for browsing data and constructing queries.
+    * Dashboards
+    * Alerts
+* Platform
+    * Inline aggregation of reported data before storage layer
+    * Storage options using off-heap memory and lucene
+    * Publish and persistence applications
+    * EMR processing for computing rollups and analysis
+    * Poller for SNMP, healthchecks, etc
+* Client
+    * Supports integrating servo with Atlas
+    * Local rollups and alerting
+* Analytics
+    * Metrics volume report
+    * Canary analysis
+    * Outlier and anomaly detection
+
+These projects were originally developed and run internally and thus only needed to be setup by our team and assume many internal infrastructure pieces to run. There is a goal to try and make this easier, but it will take some time.
