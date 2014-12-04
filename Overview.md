@@ -63,7 +63,7 @@ Since it was all mangled into a name with different conventions by team, users w
 
 ## Retention
 
-![Query hierarchy](http://netflix.github.io/atlas/images/wiki/atlas_req_time_ranges.svg)
+![Request time ranges](http://netflix.github.io/atlas/images/wiki/atlas_req_time_ranges.svg)
 
 # Query Layer
 
@@ -174,3 +174,5 @@ What all has to be working in order for the monitoring system to work? If it fal
 * Try to degrade gracefully
 
 As a result the internal Atlas deployment breaks up the data into multiple windows based on the window of data they contain.
+
+![Storage at netflix](http://netflix.github.io/atlas/images/wiki/atlas_storage_at_netflix.svg)
