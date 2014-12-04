@@ -69,5 +69,24 @@ Since it was all mangled into a name with different conventions by team, users w
 
 ![Query hierarchy](http://netflix.github.io/atlas/images/wiki/atlas_query_hierarchy.svg)
 
+## Stack Language
+
+One of the key requirements for us was to be able to have deep links to a particular chart and be able to reliably pass around or embed these images via email, wikis, html pages, etc. In addition, the user who receives it should be able to tweak the result. Atlas uses a simple stack language that has a minimal punctuation and allows arbitrarily complex graph expressions to be encoded in a URL friendly way. This means that all images can be accessed using a GET request. It is also simple to parse and interpret so it can be easily consumed from a variety of tools. The core features:
+
+* Embedding and linking using GET request
+* URL friendly stack language
+    * Few special symbols (comma, colon, parenthesis)
+    * Easy to extend
+* Basic operations
+    * Query: and, or, equal, regex, has key, not
+    * Aggregation: sum, count, min, max
+    * Consolidation: aggregate across time
+    * Math: add, subtract, multiply, etc
+    * Boolean: and, or, lt, gt, etc
+    * Graph settings: legends, area, transparency
+
+As a simple example:
+
+See the [stack language](Stack Language) page for more information.
 
 # 
