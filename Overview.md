@@ -70,7 +70,7 @@ In order to get a common API, have flexibility for backend implementations, and 
 
 We have isolated regional deployments in each region we operate in as well as a global deployment that can combine the results from multiple regions. The query and aggregation operations can be performed on the fan out so most of the big summarization operations will distribute the computation across the tree and typically to an optimized storage layer at some point. 
 
-Many additional manipulation operations can be performed at the root to 
+Allowing the query and rendering layer to work on multiple backends also makes it easier for us to consider transitioning to other backends in the future such as OpenTSDB or InfluxDB. Switching to Atlas one of the biggest hurdles was compatibility and transitioning to the new system.
 
 ## Stack Language
 
@@ -87,6 +87,8 @@ One of the key requirements for us was to be able to have deep links to a partic
     * Math: add, subtract, multiply, etc
     * Boolean: and, or, lt, gt, etc
     * Graph settings: legends, area, transparency
+
+## Graph Example
 
 As an example to illustrate the here is a sample graph image:
 
