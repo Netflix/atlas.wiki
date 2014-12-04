@@ -199,3 +199,8 @@ The second way is as part of the hadoop processing we can compute rollups so tha
 | < 4d ago  | Keeps most data, we do early rollup by dropping the node dimension on some business metrics |
 | < 16d ago | Rollup by dropping the node dimension on all metrics |
 | older     | Explicit whitelist, typically recommend BI systems for these use-cases |
+
+Using these policies we 
+
+|---|---|
+|   | ![Size 6h](http://netflix.github.io/atlas/images/wiki/atlas_scale_6h.png) | ![Size 4d](http://netflix.github.io/atlas/images/wiki/atlas_scale_4d.png) | ![Size 16d](http://netflix.github.io/atlas/images/wiki/atlas_scale_16d.png) |
