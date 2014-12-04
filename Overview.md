@@ -10,22 +10,23 @@ In May of 2011, Netflix was primarily using a home grown solution called Epic th
 * Leveraging auto-scaling on large clusters. Netflix has always used auto-scaling groups in AWS, but initially most were configured with fixed size and just used as a group and to replace instances.
 * Expansion internationally into Latin America and Europe. This led to an increase in the number of countries being tracked for key metrics and for Europe it was the first move into additional AWS regions. With additional regions we also wanted to have better isolation so a problem with monitoring in one region would not impact another, but at the same time have a mechanism to provide a global view if needed.
 
-Since that time the metric volume has continued to grow
+Since that time the metric volume has continued to grow quickly, looking at the last few years:
 
 ![Number of metrics](http://netflix.github.io/atlas/images/wiki/atlas_number_of_metrics.svg)
 
-# Requirements
+The growth in raw volume also comes with needs for increased query capability to actually use the data.
 
-To replace 
+# Goals
 
-* Preserve existing functionality
+The main goals for Atlas were to:
+
+* Common API
 * Scale
-* Query explicitly based on dimensions
-* Primary retention only needed for about 2 weeks
+* Dimensionality
 
-## Preserve functionality
+## Common API
 
-Epic did a number of things really well that we didn't want to lose when transitioning. In particular 
+Epic did a number of things really well that we didn't want to lose when transitioning. In particular:
 
 * Normalization and consolidation
 * Flexible legends that scale independently of the chart
@@ -34,11 +35,11 @@ Epic did a number of things really well that we didn't want to lose when transit
 * Visualization options
 * Deep linking
 
-Many of these are capabilities that are provided by the RRDTool library Epic was using, but most alternatives we looked at fell short in these categories.
+Many of these are capabilities that are provided by the RRDTool library Epic was using, but most alternatives we looked at fell short in these categories. In addition, we have uses for other 3rd party services like CloudWatch and it is desirable to have common query capability for that data.
 
 ## Scale
 
-As indicated in the history section, metrics volume was growing and we needed a system that could keep up. However we also wanted to scale in terms of the number of 
+As indicated in the history section, metrics volume was growing and we needed a system that could keep up. For a long time our biggest concern was write volume, however, we also wanted to scale in terms of the amount of data we could read or aggregate as part of a graph request. 
 
 ## Dimensionality
 
@@ -60,10 +61,6 @@ That breaks down to:
 | geo | US |
 
 Since it was all mangled into a name with different conventions by team, users would have to resort to complex regular expressions to try and slice/dice the data based on the dimensions.
-
-## Retention
-
-![Request time ranges](http://netflix.github.io/atlas/images/wiki/atlas_req_time_ranges.svg)
 
 # Query Layer
 
