@@ -3,6 +3,7 @@
 * [[Getting Started]]
 * API
  * [[Atlas Graph API]]
+ * [[Examples]]
 * Query Expressions
   * [[Stack Language]]
   * [[Stack Language Reference]]
