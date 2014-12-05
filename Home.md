@@ -1,6 +1,6 @@
 <img src="https://github.com/Netflix/atlas/wiki/atlas_logo.jpg" width=30% align=left></img>
 
-Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in memory data storage, allowing it to gather very large numbers of metrics, very quickly. 
+Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly. 
 
 Atlas captures operational intelligence. Whereas business intelligence is data gathered for the purpose of analyzing trends over time, operational intelligence provides a picture of what is currently happening within a system.
 
