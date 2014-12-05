@@ -4,7 +4,7 @@ in the previous system.
 
 # History
 
-In May of 2011, Netflix was primarily using a home grown solution called Epic that was a combination of perl CGI scripts, RRDTool, and MySQL. We were tracking around 2M distinct time series and the monitoring system was regularly failing to keep up with the volume of data. In addition there were a number of trends in the company required a drastic increase in metric volume:
+In May of 2011, Netflix was primarily using a home grown solution called Epic that was a combination of perl CGI scripts, RRDTool, and MySQL. We were tracking around 2M distinct time series and the monitoring system was regularly failing to keep up with the volume of data. In addition there were a number of trends in the company which required a drastic increase in metric volume:
 
 * Rolling pushes to Red/Black deployments.
 * Leveraging auto-scaling on large clusters. Netflix has always used auto-scaling groups in AWS, but initially most were configured with fixed size and just used as a group and to replace instances.
