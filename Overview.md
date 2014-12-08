@@ -94,7 +94,7 @@ To illustrate, this is a sample graph image:
 
 ![Alert example](http://netflix.github.io/atlas/images/wiki/stack_alert_example.png)
 
-This graph shows the number of requests per second and compares that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction, it indicates an alert would trigger using the vertical spans. The url to generate this image is (newlines added for readability):
+This graph shows the number of requests per second and compares that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction, it indicates an alert would trigger using the vertical spans. The url to generate this image follows (newlines added for readability):
 
 ```
 http://atlas/api/v1/graph
