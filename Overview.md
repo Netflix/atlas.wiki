@@ -18,9 +18,9 @@ The growth in raw volume required increased query capability in order to actuall
 
 # Goals
 
-The main goals for Atlas were to:
+The main goals for Atlas were to build a system that provided:
 
-* Common API
+* A Common API
 * Scale
 * Dimensionality
 
