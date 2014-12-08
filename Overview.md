@@ -4,17 +4,17 @@ in the previous system.
 
 # History
 
-In May of 2011, Netflix was primarily using a home grown solution called Epic that was a combination of perl CGI scripts, RRDTool, and MySQL. We were tracking around 2M distinct time series and the monitoring system was regularly failing to keep up with the volume of data. In addition there were a number of trends in the company which presaged a drastic increase in metric volume:
+In May of 2011, Netflix was using a home grown solution called Epic to manage time-series data. Epic was a combination of perl CGI scripts, RRDTool logging, and MySQL. We were tracking around 2M distinct time series and the monitoring system was regularly failing to keep up with the volume of data. In addition there were a number of trends in the company which presaged a drastic increase in metric volume:
 
 * Rolling pushes to [Red/Black deployments](http://techblog.netflix.com/2012/06/asgard-web-based-cloud-management-and.html).
 * Leveraging [auto-scaling for large clusters](http://techblog.netflix.com/2012/01/auto-scaling-in-amazon-cloud.html). Netflix has always used auto-scaling groups in AWS, but initially most were configured with fixed size and just used as a group and to replace instances.
 * Expansion internationally into [Latin America](http://blog.netflix.com/2011/07/netflix-is-coming-to-latin-america.html) and [Europe](http://ukirelandblog.netflix.com/2012_01_01_archive.html). This led to an increase in the number of countries being tracked for key metrics and for Europe it was the first move into additional AWS regions. With additional regions we also wanted to have better isolation so a problem with monitoring in one region would not impact another, but at the same time have a mechanism to provide a global view if needed.
 
-Since that time the metric volume has continued to grow quickly, looking at the last few years:
+Since that time the metric volume has continued to grow quickly. The graph below shows the increase in metrics measured over last few years:
 
 ![Number of metrics](http://netflix.github.io/atlas/images/wiki/atlas_number_of_metrics.svg)
 
-The growth in raw volume also comes with needs for increased query capability to actually use the data.
+The growth in raw volume required increased query capability in order to actually use the data.
 
 # Goals
 
