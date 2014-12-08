@@ -74,9 +74,9 @@ Allowing the query and rendering layer to work on multiple backends also makes i
 
 ## Stack Language
 
-One of the key requirements for us was to be able to have deep links to a particular chart and be able to reliably pass around or embed these images via email, wikis, html pages, etc. In addition, the user who receives it should be able to tweak the result. Atlas uses a simple stack language that has a minimal punctuation and allows arbitrarily complex graph expressions to be encoded in a URL friendly way. This means that all images can be accessed using a GET request. It is also simple to parse and interpret so it can be easily consumed from a variety of tools. The core features:
+One of our key requirements was to be able to have deep links into a particular chart and to be able to reliably pass around or embed these images via email, wikis, html pages, etc. In addition, the user who receives the link should be able to tweak the result. Atlas uses a simple stack language that has a minimal punctuation and allows arbitrarily complex graph expressions to be encoded in a URL friendly way. This means that all images can be accessed using a GET request. The stack language is also simple to parse and interpret, allowing it to be easily consumed from a variety of tools. The core features include:
 
-* Embedding and linking using GET request
+* Embedding and linking using a GET request
 * URL friendly stack language
     * Few special symbols (comma, colon, parenthesis)
     * Easy to extend
@@ -90,11 +90,11 @@ One of the key requirements for us was to be able to have deep links to a partic
 
 ## Graph Example
 
-As an example to illustrate the here is a sample graph image:
+To illustrate, this is a sample graph image:
 
 ![Alert example](http://netflix.github.io/atlas/images/wiki/stack_alert_example.png)
 
-In this graph it is showing the number of requests per second and comparing that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction it indicates an alert would trigger using the vertical spans. The url to generate that image is (newlines added for readability):
+This graph shows the number of requests per second and compares that with a prediction line generated using [double exponential smoothing](DES). If the number of requests per second falls below the prediction, it indicates an alert would trigger using the vertical spans. The url to generate this image is (newlines added for readability):
 
 ```
 http://atlas/api/v1/graph
