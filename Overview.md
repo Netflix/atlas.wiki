@@ -235,7 +235,7 @@ Internally there is quite a bit of tooling and infrastructure built up around At
     * Local rollups and alerting
 * Analytics
     * Metrics volume report
-    * Canary analysis
+    * [Canary analysis](http://www.infoq.com/presentations/canary-analysis-deployment-pattern)
     * Outlier and anomaly detection
 
 These projects were originally developed and run internally and thus only needed to be setup by our team and assume many internal infrastructure pieces to run. There is a goal to try and make this easier, but it will take some time.
