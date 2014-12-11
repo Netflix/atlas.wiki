@@ -8,8 +8,8 @@
   * [[Graph]]
   * [[Tags]]
 * Stack Language
-  * [[Tutorial]]
-  * [[Reference]]
+  * [Tutorial](Stack-Language)
+  * [Reference](Stack-Language-Reference)
   * [[Alerting]]
   * [[Alerting Philosophy]]
 * Backends
