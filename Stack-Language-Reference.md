@@ -1,68 +1,115 @@
-## abs
+## -rot
 
-**Signature:** TimeSeriesExpr -- TimeSeriesExpr
+**Signature:** `* a b -- b * a`
 
-Creates a new time series that shows the absolute value of the corresponding intervals in
-the input time series. For an interval the absolute value is computed using the same
-rules as the java `Math.abs(double)` function.
+Rotate the stack so that the item at the top is now at the bottom.
 
 **Examples**
 
 ```
+Expr: a,b,c,d,:-rot
+
  In:
-    1. 42
+    4. a
+    3. b
+    2. c
+    1. d
 Out:
-    1. 42.0,:const
+    4. d
+    3. a
+    2. b
+    1. c
+```
+
+## 2over
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :over,:over
+
+**Examples**
+
+```
+Expr: a,b,:2over
+
+ In:
+    2. a
+    1. b
+Out:
+    4. a
+    3. b
+    2. a
+    1. b
+```
+
+## abs
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Absolute value of all datapoints in the time series.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:abs
+
+ In:
+    1. a,b,:eq
+Out:
+    1. a,b,:eq,:sum,:abs
 ```
 
 ```
- In:
-    2. 42
-    1. -42
-Out:
-    2. 42
-    1. 42.0,:const
-```
+Expr: a,b,:eq,:max,(,name,),:by,:abs
 
-```
  In:
-    1. 0.0
+    1. a,b,:eq,:max,(,name,),:by
 Out:
-    1. 0.0,:const
-```
-
-```
- In:
-    1. NaN
-Out:
-    1. NaN,:const
+    1. a,b,:eq,:max,(,name,),:by,:abs
 ```
 
 ## add
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Add time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:add
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 63.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:add
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
 ```
 
 ## all
 
-**Signature:** Query -- DataFunction
+**Signature:** `Query -- DataExpr`
 
-Return all time series that match the query.
+Fetch all time series that match the query.
+
+.bq :warning: This operation is primarily intended for debugging and can have strange
+behaviour when used with rollups. Most users should use :by instead.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:all
+
  In:
     1. a,b,:eq
 Out:
@@ -71,29 +118,33 @@ Out:
 
 ## alpha
 
-**Signature:** TimeSeriesExpr -- PresentationSettings
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Set the alpha channel to apply to the color of the previous expression.
+Set the alpha value for the colors on the line.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,40,:alpha
+
  In:
-    2. app,foo,:eq,:sum
+    2. a,b,:eq,:sum
     1. 40
 Out:
-    1. PresentationSettings(app,foo,:eq,:sum,Map(alpha -> 40.0))
+    1. a,b,:eq,:sum,40,:alpha
 ```
 
 ## and
 
-**Signature:** Query Query -- Query
+**Signature:** `Query Query -- Query`
 
-Logical and of the two queries at the top of the stack.
+Query expression that will match iff both sub queries match.
 
 **Examples**
 
 ```
+Expr: :false,:false,:and
+
  In:
     2. :false
     1. :false
@@ -102,6 +153,8 @@ Out:
 ```
 
 ```
+Expr: :false,:true,:and
+
  In:
     2. :false
     1. :true
@@ -110,6 +163,18 @@ Out:
 ```
 
 ```
+Expr: :true,:false,:and
+
+ In:
+    2. :true
+    1. :false
+Out:
+    1. :false
+```
+
+```
+Expr: :true,:true,:and
+
  In:
     2. :true
     1. :true
@@ -119,98 +184,123 @@ Out:
 
 ## and
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-And time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:and
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 1.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:and
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:and
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:and
 ```
 
 ## area
 
-**Signature:** TimeSeriesExpr -- PresentationSettings
+**Signature:** `? -- ?`
 
-Renders with the area between the value and the x-axis filled.
+Shorthand equivalent to writing: :ls,area
 
 **Examples**
 
 ```
+Expr: 42,:area
+
  In:
     1. 42
 Out:
-    1. PresentationSettings(42.0,:const,Map(line-style -> area))
-```
-
-```
- In:
-    1. app,foo,:eq,:sum
-Out:
-    1. PresentationSettings(app,foo,:eq,:sum,Map(line-style -> area))
+    1. 42.0,:const,area,:ls
 ```
 
 ## avg
 
-**Signature:** Query -- MathFunction
+**Signature:** `Query -- TimeSeriesExpr`
 
-Average all time series that match the query.
+Sum/count
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:avg
+
  In:
     1. a,b,:eq
 Out:
     1. a,b,:eq,:sum,a,b,:eq,:count,:div
 ```
 
-## by
+## axis
 
-**Signature:** AggregateFunction -- DataFunction
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Return all time series that match the query.
+Specify which Y-axis to use for the line.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,1,:axis
+
+ In:
+    2. a,b,:eq,:sum
+    1. 1
+Out:
+    1. a,b,:eq,:sum,1,:axis
+```
+
+## by
+
+**Signature:** `af:AggregateFunction keys:List -- DataExpr`
+
+Compute a set of time series matching the query and grouped by the specified keys.
+
+**Examples**
+
+```
+Expr: a,b,:eq,(,name,),:by
+
  In:
     2. a,b,:eq
-    1. List(a)
+    1. List(name)
 Out:
-    1. a,b,:eq,:sum,(,a,),:by
+    1. a,b,:eq,:sum,(,name,),:by
 ```
 
 ```
+Expr: a,b,:eq,:max,(,name,),:by
+
  In:
     2. a,b,:eq,:max
-    1. List(a)
+    1. List(name)
 Out:
-    1. a,b,:eq,:max,(,a,),:by
+    1. a,b,:eq,:max,(,name,),:by
 ```
 
 ## by
 
-**Signature:** MathFunction List -- MathFunction
+**Signature:** `TimeSeriesExpr keys:List -- TimeSeriesExpr`
 
-Average all time series that match the query.
+Apply a common group by to all aggregation functions in the expression.
 
 **Examples**
 
 ```
- In:
-    2. a,b,:eq,:sum,42.0,:const,:div
-    1. List(a)
-Out:
-    1. a,b,:eq,:sum,(,a,),:by,42.0,:const,:div
-```
+Expr: a,b,:eq,:avg,(,a,b,),:by
 
-```
  In:
     2. a,b,:eq,:sum,a,b,:eq,:count,:div
     1. List(a, b)
@@ -218,575 +308,1380 @@ Out:
     1. a,b,:eq,:sum,(,a,b,),:by,a,b,:eq,:count,(,a,b,),:by,:div
 ```
 
-## cf-avg
+## call
 
-**Signature:**  -- ConsolidationFunction
+**Signature:** `? List -- ?`
 
-Consolidate datapoints using avg.
+Pop a list off the stack and execute it as a program.
 
 **Examples**
 
 ```
- In:
+Expr: (,a,),:call
 
+ In:
+    1. List(a)
 Out:
-    1. :cf-avg
+    1. a
+```
+
+## cf-avg
+
+**Signature:** `AggregateFunction -- DataExpr`
+
+Consolidate using the average of the primary datapoints.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:cf-avg
+
+ In:
+    1. a,b,:eq
+Out:
+    1. a,b,:eq,:sum
+```
+
+```
+Expr: a,b,:eq,:min,:cf-avg
+
+ In:
+    1. a,b,:eq,:min
+Out:
+    1. a,b,:eq,:min,:cf-avg
+```
+
+```
+Expr: a,b,:eq,:max,:cf-avg
+
+ In:
+    1. a,b,:eq,:max
+Out:
+    1. a,b,:eq,:max,:cf-avg
+```
+
+```
+Expr: a,b,:eq,:sum,:cf-avg
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum
+```
+
+```
+Expr: a,b,:eq,:count,:cf-avg
+
+ In:
+    1. a,b,:eq,:count
+Out:
+    1. a,b,:eq,:count
 ```
 
 ## cf-max
 
-**Signature:**  -- ConsolidationFunction
+**Signature:** `AggregateFunction -- DataExpr`
 
-Consolidate datapoints using max.
+Consolidate using the maximum of the primary datapoints.
 
 **Examples**
 
 ```
- In:
+Expr: a,b,:eq,:cf-max
 
+ In:
+    1. a,b,:eq
 Out:
-    1. :cf-max
+    1. a,b,:eq,:sum,:cf-max
+```
+
+```
+Expr: a,b,:eq,:min,:cf-max
+
+ In:
+    1. a,b,:eq,:min
+Out:
+    1. a,b,:eq,:min,:cf-max
+```
+
+```
+Expr: a,b,:eq,:max,:cf-max
+
+ In:
+    1. a,b,:eq,:max
+Out:
+    1. a,b,:eq,:max
+```
+
+```
+Expr: a,b,:eq,:sum,:cf-max
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:cf-max
+```
+
+```
+Expr: a,b,:eq,:count,:cf-max
+
+ In:
+    1. a,b,:eq,:count
+Out:
+    1. a,b,:eq,:count,:cf-max
 ```
 
 ## cf-min
 
-**Signature:**  -- ConsolidationFunction
+**Signature:** `AggregateFunction -- DataExpr`
 
-Consolidate datapoints using min.
+Consolidate using the minimum of the primary datapoints.
 
 **Examples**
 
 ```
- In:
+Expr: a,b,:eq,:cf-min
 
+ In:
+    1. a,b,:eq
 Out:
-    1. :cf-min
+    1. a,b,:eq,:sum,:cf-min
+```
+
+```
+Expr: a,b,:eq,:min,:cf-min
+
+ In:
+    1. a,b,:eq,:min
+Out:
+    1. a,b,:eq,:min
+```
+
+```
+Expr: a,b,:eq,:max,:cf-min
+
+ In:
+    1. a,b,:eq,:max
+Out:
+    1. a,b,:eq,:max,:cf-min
+```
+
+```
+Expr: a,b,:eq,:sum,:cf-min
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:cf-min
+```
+
+```
+Expr: a,b,:eq,:count,:cf-min
+
+ In:
+    1. a,b,:eq,:count
+Out:
+    1. a,b,:eq,:count,:cf-min
 ```
 
 ## cf-sum
 
-**Signature:**  -- ConsolidationFunction
+**Signature:** `AggregateFunction -- DataExpr`
 
-Consolidate datapoints using sum.
+Consolidate using the sum of the primary datapoints.
 
 **Examples**
 
 ```
- In:
+Expr: a,b,:eq,:cf-sum
 
+ In:
+    1. a,b,:eq
 Out:
-    1. :cf-sum
+    1. a,b,:eq,:sum,:cf-sum
+```
+
+```
+Expr: a,b,:eq,:min,:cf-sum
+
+ In:
+    1. a,b,:eq,:min
+Out:
+    1. a,b,:eq,:min,:cf-sum
+```
+
+```
+Expr: a,b,:eq,:max,:cf-sum
+
+ In:
+    1. a,b,:eq,:max
+Out:
+    1. a,b,:eq,:max,:cf-sum
+```
+
+```
+Expr: a,b,:eq,:sum,:cf-sum
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:cf-sum
+```
+
+```
+Expr: a,b,:eq,:count,:cf-sum
+
+ In:
+    1. a,b,:eq,:count
+Out:
+    1. a,b,:eq,:count,:cf-sum
+```
+
+## clear
+
+**Signature:** `* -- <empty>`
+
+Remove all items from the stack.
+
+**Examples**
+
+```
+Expr: a,b,c,:clear
+
+ In:
+    3. a
+    2. b
+    1. c
+Out:
+
 ```
 
 ## color
 
-**Signature:** TimeSeriesExpr -- PresentationSettings
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Set the color to use for the results of the previous expression.
+Set the color.
 
 **Examples**
 
 ```
- In:
-    2. 42
-    1. fff
-Out:
-    1. PresentationSettings(42.0,:const,Map(color -> fff))
-```
+Expr: a,b,:eq,:sum,ff0000,:color
 
-```
  In:
-    2. app,foo,:eq,:sum
+    2. a,b,:eq,:sum
     1. ff0000
 Out:
-    1. PresentationSettings(app,foo,:eq,:sum,Map(color -> ff0000))
+    1. a,b,:eq,:sum,ff0000,:color
 ```
 
 ```
+Expr: a,b,:eq,:sum,f00,:color
+
  In:
-    2. 42
-    1. 40ff0000
+    2. a,b,:eq,:sum
+    1. f00
 Out:
-    1. PresentationSettings(42.0,:const,Map(color -> 40ff0000))
+    1. a,b,:eq,:sum,f00,:color
 ```
 
 ## const
 
-**Signature:**  -- MathFunction
+**Signature:** `Double -- TimeSeriesExpr`
 
-Time series with a constant value for all time.
+Sum/count
 
 **Examples**
 
 ```
+Expr: 42,:const
+
  In:
     1. 42
 Out:
     1. 42.0,:const
 ```
 
-```
- In:
-    1. 42e6
-Out:
-    1. 4.2E7,:const
-```
-
 ## count
 
-**Signature:** Query -- AggregateFunction
+**Signature:** `Query -- DataExpr`
 
-Count all time series that match the query.
+Compute the number of time series that match the query and have a value for a given
+interval.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:count
+
  In:
     1. a,b,:eq
 Out:
     1. a,b,:eq,:count
 ```
 
+## count
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Negate the value of all datapoints in the time series.
+
+**Examples**
+
 ```
+Expr: a,b,:eq,:sum,:count
+
  In:
-    2. a,b,:eq
-    1. :cf-sum
+    1. a,b,:eq,:sum
 Out:
-    1. a,b,:eq,:cf-sum,:count
+    1. a,b,:eq,:sum,:count
+```
+
+```
+Expr: a,b,:eq,:max,(,name,),:by,:count
+
+ In:
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:max,(,name,),:by,:count
 ```
 
 ## cq
 
-**Signature:** Expr Query -- Expr
+**Signature:** `Expr Query -- Expr`
 
-Recursive apply a common query to all queries in another expression.
+Recursively AND a common query to all queries in an expression.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:add,c,d,:eq,:mul,app,foo,:eq,:cq
+
  In:
-    2. a,b,:eq,:sum,a,b,:eq,:count,:div,4.0,:const,:mul,a,c,:eq,:count,:div
-    1. b,d,:eq
+    2. a,b,:eq,:sum,42.0,:const,:add,c,d,:eq,:sum,:mul
+    1. app,foo,:eq
 Out:
-    1. a,b,:eq,b,d,:eq,:and,:sum,a,b,:eq,b,d,:eq,:and,:count,:div,4.0,:const,:mul,a,c,:eq,b,d,:eq,:and,:count,:div
+    1. a,b,:eq,app,foo,:eq,:and,:sum,42.0,:const,:add,c,d,:eq,app,foo,:eq,:and,:sum,:mul
+```
+
+## derivative
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Sum the values across the evaluation context.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,:derivative
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:derivative
+```
+
+## des
+
+**Signature:** `TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr`
+
+Double exponential smoothing.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,5,0.1,0.5,:des
+
+ In:
+    4. a,b,:eq,:sum
+    3. 5
+    2. 0.1
+    1. 0.5
+Out:
+    1. a,b,:eq,:sum,5,0.1,0.5,:des
+```
+
+## des-epic-signal
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :or,:and,:gt,:get,maxPredPercentBound,:get,line,:gt,:get,maxPredNoiseBound,:get,line,:and,:lt,:get,minPredPercentBound,:get,line,:lt,:get,minPredNoiseBound,:get,line,:set,:mul,:sub,:sub,:const,:get,maxPercent,:const,1.0,:const,2.0,:get,pred,maxPredPercentBound,:set,:add,:get,noise,:get,pred,maxPredNoiseBound,:set,:mul,:sub,:const,:get,minPercent,:const,1.0,:get,pred,minPredPercentBound,:set,:sub,:get,noise,:get,pred,minPredNoiseBound,:set,:des,:get,beta,:get,alpha,:get,trainingSize,:get,line,pred,:sset,line,:sset,trainingSize,:sset,alpha,:sset,beta,:sset,maxPercent,:sset,minPercent,:sset,noise
+
+**Examples**
+
+```
+Expr: 42,10,0.1,0.5,0.2,0.2,4,:des-epic-signal
+
+ In:
+    7. 42
+    6. 10
+    5. 0.1
+    4. 0.5
+    3. 0.2
+    2. 0.2
+    1. 4
+Out:
+    1. 42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:sub,:lt,42.0,:const,42.0,:const,10,0.1,0.5,:des,1.0,:const,0.2,:const,:sub,:mul,:lt,:and,42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:add,:gt,42.0,:const,42.0,:const,10,0.1,0.5,:des,2.0,:const,1.0,:const,0.2,:const,:sub,:sub,:mul,:gt,:and,:or
+```
+
+## des-simple
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :des,0.5,0.1,10
+
+**Examples**
+
+```
+Expr: 42,:des-simple
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,10,0.1,0.5,:des
+```
+
+## dist-avg
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :div,:sum,:eq,count,statistic,:sum,:in,),totalAmount,totalTime,(,statistic
+
+**Examples**
+
+```
+Expr: :dist-avg,a,b,:eq,:cq,(,name,),:by,:dist-avg
+
+ In:
+    1. statistic,(,totalTime,totalAmount,),:in,a,b,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,a,b,:eq,:and,:sum,(,name,),:by,:div
+Out:
+    2. statistic,(,totalTime,totalAmount,),:in,a,b,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,a,b,:eq,:and,:sum,(,name,),:by,:div
+    1. statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div
+```
+
+## dist-stddev
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :sqrt,:div,:mul,:dup,:sum,:eq,count,statistic,:sub,:mul,:dup,:sum,:in,),totalTime,totalAmount,(,statistic,:mul,:sum,:eq,totalOfSquares,statistic,:sum,:eq,count,statistic
+
+**Examples**
+
+```
+Expr: :dist-stddev,a,b,:eq,:cq,:dist-stddev
+
+ In:
+    1. statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt
+Out:
+    2. statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt
+    1. statistic,count,:eq,:sum,statistic,totalOfSquares,:eq,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,:sum,statistic,(,totalAmount,totalTime,),:in,:sum,:mul,:sub,statistic,count,:eq,:sum,statistic,count,:eq,:sum,:mul,:div,:sqrt
 ```
 
 ## div
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Divide time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:div
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 2.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:div
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:div
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:div
 ```
 
 ## drop
 
-**Signature:** AggregateFunction -- DataFunction
+**Signature:** `a -- `
 
-Return all time series that match the query.
+Remove the item on the top of the stack.
 
 **Examples**
 
 ```
+Expr: a,b,c,:drop
+
  In:
-    2. a,b,:eq
-    1. List(a)
+    3. a
+    2. b
+    1. c
 Out:
-    1. a,b,:eq,:sum,(,a,),:drop
+    2. a
+    1. b
 ```
 
 ```
+Expr: ,:drop
+
  In:
-    2. a,b,:eq,:max
-    1. List(a)
+
 Out:
-    1. a,b,:eq,:max,(,a,),:drop
+IllegalStateException: no matches for word ':drop' with stack [], candidates: [a -- ]
+```
+
+## dup
+
+**Signature:** `a -- a a`
+
+Duplicate the item on the top of the stack.
+
+**Examples**
+
+```
+Expr: a,:dup
+
+ In:
+    1. a
+Out:
+    2. a
+    1. a
+```
+
+```
+Expr: a,b,:dup
+
+ In:
+    2. a
+    1. b
+Out:
+    3. a
+    2. b
+    1. b
+```
+
+```
+Expr: ,:dup
+
+ In:
+
+Out:
+IllegalStateException: no matches for word ':dup' with stack [], candidates: [a -- a a]
+```
+
+## each
+
+**Signature:** `items:List f:List -- f(items[0]) ... f(items[N])`
+
+For each item in a list push it on the stack and apply a function.
+
+**Examples**
+
+```
+Expr: (,a,b,),(,:dup,),:each
+
+ In:
+    2. List(a, b)
+    1. List(:dup)
+Out:
+    4. b
+    3. b
+    2. a
+    1. a
 ```
 
 ## eq
 
-**Signature:** k:String v:String -- Query
+**Signature:** `k:String v:String -- Query`
 
-Query that matches tag sets with the specified key=value pair.
+Query expression that matches time series with `tags[k] == v`.
 
 **Examples**
 
 ```
+Expr: a,b,:eq
+
  In:
-    2. app
-    1. foo
+    2. a
+    1. b
 Out:
-    1. app,foo,:eq
+    1. a,b,:eq
+```
+
+```
+Expr: a,:eq
+
+ In:
+    1. a
+Out:
+IllegalStateException: no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]
 ```
 
 ## fadd
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Add time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:fadd
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 63.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:fadd
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fadd
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fadd
 ```
 
 ## false
 
-**Signature:** * -- * Query
+**Signature:** ` -- Query`
 
-Create a query that matches no tag sets.
+Query expression that will not match any input time series.
 
 **Examples**
 
 ```
+Expr: ,:false
+
  In:
 
 Out:
     1. :false
 ```
 
+## fcall
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :call,:get
+
+**Examples**
+
+```
+Expr: duplicate,(,:dup,),:set,a,duplicate,:fcall
+
+ In:
+    2. a
+    1. duplicate
+Out:
+    2. a
+    1. a
+```
+
 ## fdiv
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Divide time series.
-
-**Examples**
-
-```
- In:
-    2. 42.0,:const
-    1. 21.0,:const
-Out:
-    1. 2.0,:const
-```
-
-## fgt
-
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
-
-Compare time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:fdiv
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 1.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:fdiv
 ```
 
-## flt
-
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
-
-Compare time series.
-
-**Examples**
-
 ```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fdiv
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
 Out:
-    1. 0.0,:const
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fdiv
 ```
 
 ## fmul
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Multiply time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:fmul
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 882.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:fmul
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fmul
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fmul
+```
+
+## format
+
+**Signature:** `pattern:String args:List -- str:String`
+
+Format a string using a printf [style pattern]
+(https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html).
+
+**Examples**
+
+```
+Expr: foo%s,(,bar,),:format
+
+ In:
+    2. foo%s
+    1. List(bar)
+Out:
+    1. foobar
 ```
 
 ## fsub
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Subtract time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:fsub
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 21.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:fsub
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fsub
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fsub
+```
+
+## ge
+
+**Signature:** `k:String v:String -- Query`
+
+Query expression that matches time series with `tags[k] >= v`.
+
+**Examples**
+
+```
+Expr: a,b,:ge
+
+ In:
+    2. a
+    1. b
+Out:
+    1. a,b,:ge
+```
+
+```
+Expr: a,:ge
+
+ In:
+    1. a
+Out:
+NumberFormatException: For input string: "a"
+```
+
+## ge
+
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
+
+Negate the value of all datapoints in the time series.
+
+**Examples**
+
+```
+Expr: a,b,:eq,42,:ge
+
+ In:
+    2. a,b,:eq
+    1. 42
+Out:
+    1. a,b,:eq,:sum,42.0,:const,:ge
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge
+```
+
+## get
+
+**Signature:** `k -- vars[k]`
+
+Get the value of a variable and push it on the stack.
+
+**Examples**
+
+```
+Expr: k,v,:set,k,:get
+
+ In:
+    1. k
+Out:
+    1. v
 ```
 
 ## gt
 
-**Signature:** k:String v:String -- Query
+**Signature:** `k:String v:String -- Query`
 
-Query that matches tag sets where tags(k) > v.
+Query expression that matches time series with `tags[k] > v`.
 
 **Examples**
 
 ```
+Expr: a,b,:gt
+
  In:
-    2. app
-    1. foo
+    2. a
+    1. b
 Out:
-    1. app,foo,:gt
+    1. a,b,:gt
+```
+
+```
+Expr: a,:gt
+
+ In:
+    1. a
+Out:
+NumberFormatException: For input string: "a"
 ```
 
 ## gt
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Compare time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:gt
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 1.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:gt
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:gt
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:gt
 ```
 
 ## has
 
-**Signature:** String -- Query
+**Signature:** `k:String -- Query`
 
-Query that matches tag sets with the specified key.
+Query expression that will not match any input time series.
 
 **Examples**
 
 ```
+Expr: a,:has
+
  In:
-    1. app
+    1. a
 Out:
-    1. app,:has
+    1. a,:has
+```
+
+```
+Expr: ,:has
+
+ In:
+
+Out:
+IllegalStateException: no matches for word ':has' with stack [], candidates: [k:String -- Query]
 ```
 
 ## in
 
-**Signature:** k:String vs:List[String] -- Query
+**Signature:** `k:String vs:List -- Query`
 
-Logical or of the two queries at the top of the stack.
+Query expression that will not match any input time series.
 
 **Examples**
 
 ```
+Expr: a,(,b,c,d,),:in
+
  In:
     2. a
     1. List(b, c, d)
 Out:
-    1. a,b,:eq,a,c,:eq,:or,a,d,:eq,:or
+    1. a,(,b,c,d,),:in
 ```
 
 ```
+Expr: a,(,b,),:in
+
  In:
-    2. ERROR:a
+    2. a
+    1. List(b)
+Out:
+    1. a,b,:eq
+```
+
+```
+Expr: a,(,),:in
+
+ In:
+    2. a
     1. List()
 Out:
-IllegalArgumentException: must have at least one value for :in
+    1. :false
 ```
 
-## keep
+```
+Expr: a,b,:in
 
-**Signature:** AggregateFunction -- DataFunction
+ In:
+    2. a
+    1. b
+Out:
+IllegalStateException: no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]
+```
 
-Return all time series that match the query.
+## integral
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Sum the values across the evaluation context.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,:integral
+
  In:
-    2. a,b,:eq
-    1. List(a)
+    1. a,b,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,(,a,),:keep
+    1. a,b,:eq,:sum,:integral
+```
+
+## le
+
+**Signature:** `k:String v:String -- Query`
+
+Query expression that matches time series with `tags[k] <= v`.
+
+**Examples**
+
+```
+Expr: a,b,:le
+
+ In:
+    2. a
+    1. b
+Out:
+    1. a,b,:le
 ```
 
 ```
+Expr: a,:le
+
  In:
-    2. a,b,:eq,:max
-    1. List(a)
+    1. a
 Out:
-    1. a,b,:eq,:max,(,a,),:keep
+NumberFormatException: For input string: "a"
+```
+
+## le
+
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
+
+Negate the value of all datapoints in the time series.
+
+**Examples**
+
+```
+Expr: a,b,:eq,42,:le
+
+ In:
+    2. a,b,:eq
+    1. 42
+Out:
+    1. a,b,:eq,:sum,42.0,:const,:le
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:le
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:le
+```
+
+## legend
+
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
+
+Set the legend text.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,(,name,),:by,$name,:legend
+
+ In:
+    2. a,b,:eq,:sum,(,name,),:by
+    1. $name
+Out:
+    1. a,b,:eq,:sum,(,name,),:by,$name,:legend
 ```
 
 ## line
 
-**Signature:** TimeSeriesExpr -- PresentationSettings
+**Signature:** `? -- ?`
 
-Renders as a simple line.
+Shorthand equivalent to writing: :ls,line
 
 **Examples**
 
 ```
+Expr: 42,:line
+
  In:
     1. 42
 Out:
-    1. PresentationSettings(42.0,:const,Map(line-style -> line))
+    1. 42.0,:const,line,:ls
 ```
 
-```
- In:
-    1. app,foo,:eq,:sum
-Out:
-    1. PresentationSettings(app,foo,:eq,:sum,Map(line-style -> line))
-```
+## list
 
-## lt
+**Signature:** `* -- List(*)`
 
-**Signature:** k:String v:String -- Query
-
-Query that matches tag sets where tags(k) < v.
+Pop all items off the stack and push them as a list.
 
 **Examples**
 
 ```
+Expr: a,b,:list
+
  In:
-    2. app
-    1. foo
+    2. a
+    1. b
 Out:
-    1. app,foo,:lt
+    1. List(b, a)
 ```
 
-## lt
+```
+Expr: ,:list
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+ In:
 
-Compare time series.
+Out:
+    1. List()
+```
+
+## ls
+
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
+
+Set the line style.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,(,name,),:by,area,:ls
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq,:sum,(,name,),:by
+    1. area
 Out:
-    1. 0.0,:const
+    1. a,b,:eq,:sum,(,name,),:by,area,:ls
+```
+
+## lt
+
+**Signature:** `k:String v:String -- Query`
+
+Query expression that matches time series with `tags[k] < v`.
+
+**Examples**
+
+```
+Expr: a,b,:lt
+
+ In:
+    2. a
+    1. b
+Out:
+    1. a,b,:lt
+```
+
+```
+Expr: a,:lt
+
+ In:
+    1. a
+Out:
+NumberFormatException: For input string: "a"
+```
+
+## lt
+
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
+
+Negate the value of all datapoints in the time series.
+
+**Examples**
+
+```
+Expr: a,b,:eq,42,:lt
+
+ In:
+    2. a,b,:eq
+    1. 42
+Out:
+    1. a,b,:eq,:sum,42.0,:const,:lt
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:lt
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:lt
+```
+
+## lw
+
+**Signature:** `TimeSeriesExpr String -- StyleExpr`
+
+The width of the stroke used when drawing the line.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,(,name,),:by,2,:lw
+
+ In:
+    2. a,b,:eq,:sum,(,name,),:by
+    1. 2
+Out:
+    1. a,b,:eq,:sum,(,name,),:by,2,:lw
+```
+
+## map
+
+**Signature:** `items:List f:List -- List(f(items[0]) ... f(items[N]))`
+
+Create a new list by applying a function to all elements of a list.
+
+**Examples**
+
+```
+Expr: (,a%s,b%s,),(,(,.netflix.com,),:format,),:map
+
+ In:
+    2. List(a%s, b%s)
+    1. List((, .netflix.com, ), :format)
+Out:
+    1. List(a.netflix.com, b.netflix.com)
 ```
 
 ## max
 
-**Signature:** Query -- AggregateFunction
+**Signature:** `Query -- DataExpr`
 
-Max of all time series that match the query.
+Compute the sum of all the time series that match the query.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:max
+
  In:
     1. a,b,:eq
 Out:
     1. a,b,:eq,:max
 ```
 
-## min
+## max
 
-**Signature:** Query -- AggregateFunction
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Min of all time series that match the query.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,:max
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:max
+```
+
+```
+Expr: a,b,:eq,:max,(,name,),:by,:max
+
+ In:
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:max
+```
+
+## min
+
+**Signature:** `Query -- DataExpr`
+
+Compute the min of all the time series that match the query.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:min
+
  In:
     1. a,b,:eq
 Out:
     1. a,b,:eq,:min
 ```
 
-## mul
+## min
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Multiply time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,:min
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    1. a,b,:eq,:sum
 Out:
-    1. 882.0,:const
+    1. a,b,:eq,:sum,:min
+```
+
+```
+Expr: a,b,:eq,:max,(,name,),:by,:min
+
+ In:
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:max,(,name,),:by,:min
+```
+
+## mul
+
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
+
+Negate the value of all datapoints in the time series.
+
+**Examples**
+
+```
+Expr: a,b,:eq,42,:mul
+
+ In:
+    2. a,b,:eq
+    1. 42
+Out:
+    1. a,b,:eq,:sum,42.0,:const,:mul
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:mul
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:mul
 ```
 
 ## neg
 
-**Signature:** TimeSeriesExpr -- TimeSeriesExpr
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate value of time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:neg
+
  In:
-    1. 42
+    1. a,b,:eq
 Out:
-    1. -42.0,:const
+    1. a,b,:eq,:sum,:neg
 ```
 
 ```
- In:
-    2. 42
-    1. -42
-Out:
-    2. 42
-    1. 42.0,:const
-```
+Expr: a,b,:eq,:max,(,name,),:by,:neg
 
-```
  In:
-    1. 0.0
+    1. a,b,:eq,:max,(,name,),:by
 Out:
-    1. -0.0,:const
-```
-
-```
- In:
-    1. NaN
-Out:
-    1. NaN,:const
+    1. a,b,:eq,:max,(,name,),:by,:neg
 ```
 
 ## not
 
-**Signature:** Query -- Query
+**Signature:** `Query -- Query`
 
-Inverts the query at the top of the stack.
+Query expression that will match if the sub query doesn't match.
 
 **Examples**
 
 ```
- In:
-    1. :true
-Out:
-    1. :false
-```
+Expr: :false,:not
 
-```
  In:
     1. :false
 Out:
@@ -794,55 +1689,54 @@ Out:
 ```
 
 ```
+Expr: :true,:not
+
  In:
-    1. a,:has
+    1. :true
 Out:
-    1. a,:has,:not
+    1. :false
 ```
 
 ## offset
 
-**Signature:** Expr Duration -- Expr
+**Signature:** `TimeSeriesExpr Duration -- TimeSeriesExpr`
 
-Recursively apply a time shift to all data functions in the expression.
+Shift the time frame to use when fetching the data. This is used to look at a previous
+interval as a point of reference, e.g., day-over-day or week-over-week.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,(,name,),:by,1w,:offset
+
  In:
-    2. a,b,:eq
+    2. a,b,:eq,:sum,(,name,),:by
     1. 1w
 Out:
-    1. a,b,:eq,:sum,PT604800S,:offset
+    1. a,b,:eq,:sum,PT168H,:offset,(,name,),:by,PT168H,:offset
 ```
 
 ```
- In:
-    2. a,b,:eq
-    1. List(0h, 1w)
-Out:
-    1. List(a,b,:eq,:sum, a,b,:eq,:sum,PT604800S,:offset)
-```
+Expr: a,b,:eq,:max,PT1H,:offset
 
-```
  In:
-    3. a,b,:eq,:sum,a,b,:eq,:count,:div,4.0,:const,:mul,a,c,:eq,:count,:div
-    2. b,d,:eq
-    1. 1d
+    2. a,b,:eq,:max
+    1. PT1H
 Out:
-    2. a,b,:eq,:sum,a,b,:eq,:count,:div,4.0,:const,:mul,a,c,:eq,:count,:div
-    1. b,d,:eq,:sum,PT86400S,:offset
+    1. a,b,:eq,:max,PT1H,:offset
 ```
 
 ## or
 
-**Signature:** Query Query -- Query
+**Signature:** `Query Query -- Query`
 
-Logical or of the two queries at the top of the stack.
+Query expression that will match if either sub query matches.
 
 **Examples**
 
 ```
+Expr: :false,:false,:or
+
  In:
     2. :false
     1. :false
@@ -851,6 +1745,8 @@ Out:
 ```
 
 ```
+Expr: :false,:true,:or
+
  In:
     2. :false
     1. :true
@@ -859,6 +1755,18 @@ Out:
 ```
 
 ```
+Expr: :true,:false,:or
+
+ In:
+    2. :true
+    1. :false
+Out:
+    1. :true
+```
+
+```
+Expr: :true,:true,:or
+
  In:
     2. :true
     1. :true
@@ -868,211 +1776,466 @@ Out:
 
 ## or
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Or time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:or
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 1.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:or
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:or
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:or
+```
+
+## over
+
+**Signature:** `a b -- a b a`
+
+Copy the item in the second position on the stack to the top.
+
+**Examples**
+
+```
+Expr: a,b,:over
+
+ In:
+    2. a
+    1. b
+Out:
+    3. a
+    2. b
+    1. a
+```
+
+## pct
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :mul,100,:div,:sum,:dup
+
+**Examples**
+
+```
+Expr: a,b,:eq,(,name,),:by,:pct
+
+ In:
+    1. a,b,:eq,:sum,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,(,name,),:by,a,b,:eq,:sum,:div,100.0,:const,:mul
+```
+
+## per-step
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Converts a line from a rate per second to a rate based on the step size of the graph.
+This is useful for getting an estimate of the raw number of events for a given
+interval.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:per-step
+
+ In:
+    1. a,b,:eq
+Out:
+    1. a,b,:eq,:sum,:per-step
+```
+
+```
+Expr: a,b,:eq,:max,(,name,),:by,:per-step
+
+ In:
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:max,(,name,),:by,:per-step
+```
+
+## random
+
+**Signature:** ` -- TimeSeriesExpr`
+
+Sum/count
+
+**Examples**
+
+```
+Expr: ,:random
+
+ In:
+
+Out:
+    1. :random
 ```
 
 ## re
 
-**Signature:** k:String v:String -- Query
+**Signature:** `k:String v:String -- Query`
 
-Query that matches tag sets with the specified key=/pattern/ pair.
+Query expression that matches time series with `tags[k] =~ /^v/`.
 
 **Examples**
 
 ```
+Expr: a,b,:re
+
  In:
-    2. app
-    1. foo.*
+    2. a
+    1. b
 Out:
-    1. app,foo.*,:re
+    1. a,b,:re
 ```
 
 ```
+Expr: a,:re
+
  In:
-    2. ERROR:app
-    1. abc[
+    1. a
 Out:
-PatternSyntaxException: Unclosed character class near index 4
-^abc[
-    ^
+IllegalStateException: no matches for word ':re' with stack [String], candidates: [k:String v:String -- Query]
 ```
 
 ## reic
 
-**Signature:** k:String v:String -- Query
+**Signature:** `k:String v:String -- Query`
 
-Query that matches tag sets with the specified key=/pattern/i pair.
+Query expression that matches time series with `tags[k] =~ /^v/i`.
 
 **Examples**
 
 ```
+Expr: a,b,:reic
+
  In:
-    2. app
-    1. foo.*
+    2. a
+    1. b
 Out:
-    1. app,foo.*,:reic
+    1. a,b,:reic
+```
+
+```
+Expr: a,:reic
+
+ In:
+    1. a
+Out:
+IllegalStateException: no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]
 ```
 
 ## rolling-count
 
-**Signature:** TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr n:Int -- TimeSeriesExpr`
 
-Number of non-zero values in the previous N intervals.
+Number of occurrences.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,5,:rolling-count
+
  In:
-    2. 42
-    1. 3
+    2. a,b,:eq,:sum
+    1. 5
 Out:
-    1. 42.0,:const,3,:rolling-count
+    1. a,b,:eq,:sum,5,:rolling-count
 ```
 
+## rot
+
+**Signature:** `a ... b -- ... b a`
+
+Rotate the stack so that the item at the bottom is now at the top.
+
+**Examples**
+
 ```
+Expr: a,b,c,d,:rot
+
  In:
-    1. ERROR:42
+    4. a
+    3. b
+    2. c
+    1. d
 Out:
-IllegalArgumentException: no matching definition of word :rolling-count with current stack [ERROR:42], candidates are [TimeSeriesExpr -- MathFunction]
+    4. b
+    3. c
+    2. d
+    1. a
+```
+
+## set
+
+**Signature:** `k v -- `
+
+Set the value of a variable.
+
+**Examples**
+
+```
+Expr: k,v,:set
+
+ In:
+    2. k
+    1. v
+Out:
+
 ```
 
 ## sqrt
 
-**Signature:** TimeSeriesExpr -- TimeSeriesExpr
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Square root of the value of time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sqrt
+
  In:
-    1. 42
+    1. a,b,:eq
 Out:
-    1. 6.48074069840786,:const
+    1. a,b,:eq,:sum,:sqrt
 ```
 
 ```
+Expr: a,b,:eq,:max,(,name,),:by,:sqrt
+
  In:
-    2. 42
-    1. -42
+    1. a,b,:eq,:max,(,name,),:by
 Out:
-    2. 42
-    1. NaN,:const
+    1. a,b,:eq,:max,(,name,),:by,:sqrt
 ```
 
-```
- In:
-    1. 0.0
-Out:
-    1. 0.0,:const
-```
+## sset
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: :set,:swap
+
+**Examples**
 
 ```
+Expr: a,b,:sset
+
  In:
-    1. NaN
+    2. a
+    1. b
 Out:
-    1. NaN,:const
+
 ```
 
 ## stack
 
-**Signature:** TimeSeriesExpr -- PresentationSettings
+**Signature:** `? -- ?`
 
-Renders as an area stacked on the previous line.
+Shorthand equivalent to writing: :ls,stack
 
 **Examples**
 
 ```
+Expr: 42,:stack
+
  In:
     1. 42
 Out:
-    1. PresentationSettings(42.0,:const,Map(line-style -> stack))
-```
-
-```
- In:
-    1. app,foo,:eq,:sum
-Out:
-    1. PresentationSettings(app,foo,:eq,:sum,Map(line-style -> stack))
+    1. 42.0,:const,stack,:ls
 ```
 
 ## sub
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Subtract time series.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,42,:sub
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    2. a,b,:eq
+    1. 42
 Out:
-    1. 21.0,:const
+    1. a,b,:eq,:sum,42.0,:const,:sub
+```
+
+```
+Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:sub
+
+ In:
+    2. a,b,:eq,:sum
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:sub
 ```
 
 ## sum
 
-**Signature:** Query -- AggregateFunction
+**Signature:** `Query -- DataExpr`
 
-Sum all time series that match the query.
+Compute the sum of all the time series that match the query.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum
+
  In:
     1. a,b,:eq
 Out:
     1. a,b,:eq,:sum
 ```
 
-```
- In:
-    2. a,b,:eq
-    1. :cf-sum
-Out:
-    1. a,b,:eq,:cf-sum,:sum
-```
+## sum
 
-## true
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-**Signature:** * -- * Query
-
-Create a query that matches all tag sets.
+Negate the value of all datapoints in the time series.
 
 **Examples**
 
 ```
+Expr: a,b,:eq,:sum,:sum
+
+ In:
+    1. a,b,:eq,:sum
+Out:
+    1. a,b,:eq,:sum,:sum
+```
+
+```
+Expr: a,b,:eq,:max,(,name,),:by,:sum
+
+ In:
+    1. a,b,:eq,:max,(,name,),:by
+Out:
+    1. a,b,:eq,:max,(,name,),:by,:sum
+```
+
+## swap
+
+**Signature:** `a b -- b a`
+
+Swap the top two items on the stack.
+
+**Examples**
+
+```
+Expr: a,b,:swap
+
+ In:
+    2. a
+    1. b
+Out:
+    2. b
+    1. a
+```
+
+## time
+
+**Signature:** `String -- TimeSeriesExpr`
+
+Generates a line based on the current time. Supported modes are secondOfMinute,
+secondOfDay, minuteOfHour, minuteOfDay, hourOfDay, dayOfWeek, dayOfMonth, dayOfYear,
+monthOfYear, yearOfCentury, yearOfEra, seconds (since epoch), or days (since epoch). The
+mode can also be one of the [ChronoField values]
+(https://docs.oracle.com/javase/8/docs/api/java/time/temporal/ChronoField.html).
+
+**Examples**
+
+```
+Expr: hourOfDay,:time
+
+ In:
+    1. hourOfDay
+Out:
+    1. hourOfDay,:time
+```
+
+```
+Expr: HOUR_OF_DAY,:time
+
+ In:
+    1. HOUR_OF_DAY
+Out:
+    1. HOUR_OF_DAY,:time
+```
+
+## trend
+
+**Signature:** `TimeSeriesExpr window:Duration -- TimeSeriesExpr`
+
+Moving average.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,PT5M,:trend
+
+ In:
+    2. a,b,:eq,:sum
+    1. PT5M
+Out:
+    1. a,b,:eq,:sum,PT5M,:trend
+```
+
+```
+Expr: a,b,:eq,:sum,5m,:trend
+
+ In:
+    2. a,b,:eq,:sum
+    1. 5m
+Out:
+    1. a,b,:eq,:sum,PT5M,:trend
+```
+
+## true
+
+**Signature:** ` -- Query`
+
+Query expression that matches all input time series.
+
+**Examples**
+
+```
+Expr: ,:true
+
  In:
 
 Out:
     1. :true
 ```
 
-## xor
+## vspan
 
-**Signature:** TimeSeriesExpr TimeSeriesExpr -- MathFunction
+**Signature:** `? -- ?`
 
-Xor time series.
+Shorthand equivalent to writing: :ls,vspan
 
 **Examples**
 
 ```
+Expr: 42,:vspan
+
  In:
-    2. 42.0,:const
-    1. 21.0,:const
+    1. 42
 Out:
-    1. 0.0,:const
+    1. 42.0,:const,vspan,:ls
 ```
