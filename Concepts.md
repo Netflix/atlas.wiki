@@ -20,6 +20,10 @@ This typically refers to how binary operations treat NaN values in the data. A N
 | NaN | v2 | op(0.0, v2) | 
 | v1 | v2 | op(v1, v2) | 
 
+### Naming Conventions
+
+See [naming conventions](https://github.com/Netflix/spectator/wiki/Conventions).
+
 ### Normalization
 
 In Atlas this usually refers to normalizing data points to step boundaries.
