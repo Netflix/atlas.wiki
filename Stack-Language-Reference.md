@@ -102,8 +102,8 @@ Out:
 
 Fetch all time series that match the query.
 
-.bq :warning: This operation is primarily intended for debugging and can have strange
-behaviour when used with rollups. Most users should use :by instead.
+> :warning: This operation is primarily intended for debugging and can have strange
+> behaviour when used with rollups. Most users should use :by instead.
 
 **Examples**
 
