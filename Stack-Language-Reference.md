@@ -227,7 +227,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:ls,area`
+Shorthand equivalent to writing: `area,:ls`
 
 **Examples**
 
@@ -724,7 +724,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:or,:and,:gt,:get,maxPredPercentBound,:get,line,:gt,:get,maxPredNoiseBound,:get,line,:and,:lt,:get,minPredPercentBound,:get,line,:lt,:get,minPredNoiseBound,:get,line,:set,:mul,:sub,:sub,:const,:get,maxPercent,:const,1.0,:const,2.0,:get,pred,maxPredPercentBound,:set,:add,:get,noise,:get,pred,maxPredNoiseBound,:set,:mul,:sub,:const,:get,minPercent,:const,1.0,:get,pred,minPredPercentBound,:set,:sub,:get,noise,:get,pred,minPredNoiseBound,:set,:des,:get,beta,:get,alpha,:get,trainingSize,:get,line,pred,:sset,line,:sset,trainingSize,:sset,alpha,:sset,beta,:sset,maxPercent,:sset,minPercent,:sset,noise`
+Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,beta,:sset,alpha,:sset,trainingSize,:sset,line,:sset,pred,line,:get,trainingSize,:get,alpha,:get,beta,:get,:des,:set,minPredNoiseBound,pred,:get,noise,:get,:sub,:set,minPredPercentBound,pred,:get,1.0,:const,minPercent,:get,:const,:sub,:mul,:set,maxPredNoiseBound,pred,:get,noise,:get,:add,:set,maxPredPercentBound,pred,:get,2.0,:const,1.0,:const,maxPercent,:get,:const,:sub,:sub,:mul,:set,line,:get,minPredNoiseBound,:get,:lt,line,:get,minPredPercentBound,:get,:lt,:and,line,:get,maxPredNoiseBound,:get,:gt,line,:get,maxPredPercentBound,:get,:gt,:and,:or`
 
 **Examples**
 
@@ -747,7 +747,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:des,0.5,0.1,10`
+Shorthand equivalent to writing: `10,0.1,0.5,:des`
 
 **Examples**
 
@@ -764,7 +764,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:div,:sum,:eq,count,statistic,:sum,:in,),totalAmount,totalTime,(,statistic`
+Shorthand equivalent to writing: `statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div`
 
 **Examples**
 
@@ -782,7 +782,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:sqrt,:div,:mul,:dup,:sum,:eq,count,statistic,:sub,:mul,:dup,:sum,:in,),totalTime,totalAmount,(,statistic,:mul,:sum,:eq,totalOfSquares,statistic,:sum,:eq,count,statistic`
+Shorthand equivalent to writing: `statistic,count,:eq,:sum,statistic,totalOfSquares,:eq,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,:sum,:dup,:mul,:sub,statistic,count,:eq,:sum,:dup,:mul,:div,:sqrt`
 
 **Examples**
 
@@ -992,7 +992,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:call,:get`
+Shorthand equivalent to writing: `:get,:call`
 
 **Examples**
 
@@ -1412,7 +1412,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:ls,line`
+Shorthand equivalent to writing: `line,:ls`
 
 **Examples**
 
@@ -1869,7 +1869,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:mul,100,:div,:sum,:dup`
+Shorthand equivalent to writing: `:dup,:sum,:div,100,:mul`
 
 **Examples**
 
@@ -1942,6 +1942,9 @@ Out:
 
 Query expression that matches time series with `tags[k] =~ /^v/`.
 
+> :warning: Regular expressions without a clear prefix force a full scan and should be
+avoided.
+
 **Examples**
 
 ```
@@ -1968,6 +1971,9 @@ IllegalStateException: no matches for word ':re' with stack [String], candidates
 **Signature:** `k:String v:String -- Query`
 
 Query expression that matches time series with `tags[k] =~ /^v/i`.
+
+> :warning: This operation requires a full scan and should be avoided it at all
+possible.
 
 **Examples**
 
@@ -2089,7 +2095,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:set,:swap`
+Shorthand equivalent to writing: `:swap,:set`
 
 **Examples**
 
@@ -2107,7 +2113,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:ls,stack`
+Shorthand equivalent to writing: `stack,:ls`
 
 **Examples**
 
@@ -2290,7 +2296,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: `:ls,vspan`
+Shorthand equivalent to writing: `vspan,:ls`
 
 **Examples**
 
