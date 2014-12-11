@@ -25,7 +25,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :over,:over
+Shorthand equivalent to writing: `:over,:over`
 
 **Examples**
 
@@ -46,7 +46,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Absolute value of all datapoints in the time series.
+Compute a new time series where each interval has the absolute value of the input time
+series.
 
 **Examples**
 
@@ -72,7 +73,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a addNaN b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -102,7 +104,8 @@ Out:
 
 Fetch all time series that match the query.
 
-> :warning: This operation is primarily intended for debugging and can have strange behaviour when used with rollups. Most users should use [:by](#by) instead.
+> :warning: This operation is primarily intended for debugging and can have strange
+behaviour when used with rollups. Most users should use [:by](#by) instead.
 
 **Examples**
 
@@ -119,7 +122,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Set the alpha value for the colors on the line.
+Set the alpha value for the colors on the line. The value should be a two digit hex number
+where `00` is transparent and `ff` is opague.
 
 **Examples**
 
@@ -185,7 +189,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a AND b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -213,7 +218,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :ls,area
+Shorthand equivalent to writing: `:ls,area`
 
 **Examples**
 
@@ -559,7 +564,13 @@ Out:
 
 **Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Set the color.
+Set the color for the line. The value should be one of:
+
+* [Hex triplet]
+  (http://en.wikipedia.org/wiki/Web_colors#Hex_triplet), e.g. f00 is red.
+* 6 digit hex RBG, e.g. ff0000 is red.
+* 8 digit hex ARGB, e.g. ffff0000 is red. The first byte is the [alpha](#alpha) setting
+  to use with the color.
 
 **Examples**
 
@@ -622,7 +633,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute the count of all the time series that result from the previous expression.
 
 **Examples**
 
@@ -666,7 +677,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Sum the values across the evaluation context.
+Opposite of [:integral](#integral). Computes the rate of change per step of the input
+time series.
 
 **Examples**
 
@@ -703,7 +715,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :or,:and,:gt,:get,maxPredPercentBound,:get,line,:gt,:get,maxPredNoiseBound,:get,line,:and,:lt,:get,minPredPercentBound,:get,line,:lt,:get,minPredNoiseBound,:get,line,:set,:mul,:sub,:sub,:const,:get,maxPercent,:const,1.0,:const,2.0,:get,pred,maxPredPercentBound,:set,:add,:get,noise,:get,pred,maxPredNoiseBound,:set,:mul,:sub,:const,:get,minPercent,:const,1.0,:get,pred,minPredPercentBound,:set,:sub,:get,noise,:get,pred,minPredNoiseBound,:set,:des,:get,beta,:get,alpha,:get,trainingSize,:get,line,pred,:sset,line,:sset,trainingSize,:sset,alpha,:sset,beta,:sset,maxPercent,:sset,minPercent,:sset,noise
+Shorthand equivalent to writing: `:or,:and,:gt,:get,maxPredPercentBound,:get,line,:gt,:get,maxPredNoiseBound,:get,line,:and,:lt,:get,minPredPercentBound,:get,line,:lt,:get,minPredNoiseBound,:get,line,:set,:mul,:sub,:sub,:const,:get,maxPercent,:const,1.0,:const,2.0,:get,pred,maxPredPercentBound,:set,:add,:get,noise,:get,pred,maxPredNoiseBound,:set,:mul,:sub,:const,:get,minPercent,:const,1.0,:get,pred,minPredPercentBound,:set,:sub,:get,noise,:get,pred,minPredNoiseBound,:set,:des,:get,beta,:get,alpha,:get,trainingSize,:get,line,pred,:sset,line,:sset,trainingSize,:sset,alpha,:sset,beta,:sset,maxPercent,:sset,minPercent,:sset,noise`
 
 **Examples**
 
@@ -726,7 +738,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :des,0.5,0.1,10
+Shorthand equivalent to writing: `:des,0.5,0.1,10`
 
 **Examples**
 
@@ -743,7 +755,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :div,:sum,:eq,count,statistic,:sum,:in,),totalAmount,totalTime,(,statistic
+Shorthand equivalent to writing: `:div,:sum,:eq,count,statistic,:sum,:in,),totalAmount,totalTime,(,statistic`
 
 **Examples**
 
@@ -761,7 +773,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :sqrt,:div,:mul,:dup,:sum,:eq,count,statistic,:sub,:mul,:dup,:sum,:in,),totalTime,totalAmount,(,statistic,:mul,:sum,:eq,totalOfSquares,statistic,:sum,:eq,count,statistic
+Shorthand equivalent to writing: `:sqrt,:div,:mul,:dup,:sum,:eq,count,statistic,:sub,:mul,:dup,:sum,:in,),totalTime,totalAmount,(,statistic,:mul,:sum,:eq,totalOfSquares,statistic,:sum,:eq,count,statistic`
 
 **Examples**
 
@@ -779,7 +791,9 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a / b)` where `a`
+ and `b` are the corresponding intervals in the input time series. If `b` is 0, then
+ NaN will be returned as the value for the interval.
 
 **Examples**
 
@@ -923,7 +937,8 @@ IllegalStateException: no matches for word ':eq' with stack [String], candidates
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a + b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -968,7 +983,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :call,:get
+Shorthand equivalent to writing: `:call,:get`
 
 **Examples**
 
@@ -987,7 +1002,9 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a / b)` where `a`
+ and `b` are the corresponding intervals in the input time series. If `b` is 0, then
+ NaN will be returned as the value for the interval.
 
 **Examples**
 
@@ -1015,7 +1032,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a * b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1062,7 +1080,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a - b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1117,7 +1136,8 @@ NumberFormatException: For input string: "a"
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a >= b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1189,7 +1209,8 @@ NumberFormatException: For input string: "a"
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a > b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1217,7 +1238,7 @@ Out:
 
 **Signature:** `k:String -- Query`
 
-Query expression that will not match any input time series.
+Query expression that matches time series with `tags.contains(k)`.
 
 **Examples**
 
@@ -1243,7 +1264,7 @@ IllegalStateException: no matches for word ':has' with stack [], candidates: [k:
 
 **Signature:** `k:String vs:List -- Query`
 
-Query expression that will not match any input time series.
+Query expression that matches time series with `vs.contains(tags[k])`.
 
 **Examples**
 
@@ -1335,7 +1356,8 @@ NumberFormatException: For input string: "a"
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a <= b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1381,7 +1403,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :ls,line
+Shorthand equivalent to writing: `:ls,line`
 
 **Examples**
 
@@ -1425,7 +1447,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr String -- StyleExpr`
 
-Set the line style.
+Set the line style. The value should be one of `line`, `area`, `stack`, or `vspan`.
 
 **Examples**
 
@@ -1470,7 +1492,8 @@ NumberFormatException: For input string: "a"
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a < b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1551,7 +1574,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute the max of all the time series that result from the previous expression.
 
 **Examples**
 
@@ -1594,7 +1617,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute the min of all the time series that result from the previous expression.
 
 **Examples**
 
@@ -1620,7 +1643,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a * b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1648,7 +1672,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the negated value of the input time
+series.
 
 **Examples**
 
@@ -1777,7 +1802,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a OR b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -1825,7 +1851,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :mul,100,:div,:sum,:dup
+Shorthand equivalent to writing: `:mul,100,:div,:sum,:dup`
 
 **Examples**
 
@@ -2000,7 +2026,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the square root of the value from the
+input time series.
 
 **Examples**
 
@@ -2026,7 +2053,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :set,:swap
+Shorthand equivalent to writing: `:set,:swap`
 
 **Examples**
 
@@ -2044,7 +2071,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :ls,stack
+Shorthand equivalent to writing: `:ls,stack`
 
 **Examples**
 
@@ -2061,7 +2088,8 @@ Out:
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute a new time series where each interval has the value `(a subtractNaN b)` where `a`
+ and `b` are the corresponding intervals in the input time series.
 
 **Examples**
 
@@ -2106,7 +2134,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
 
-Negate the value of all datapoints in the time series.
+Compute the sum of all the time series that result from the previous expression.
 
 **Examples**
 
@@ -2226,7 +2254,7 @@ Out:
 
 **Signature:** `? -- ?`
 
-Shorthand equivalent to writing: :ls,vspan
+Shorthand equivalent to writing: `:ls,vspan`
 
 **Examples**
 
