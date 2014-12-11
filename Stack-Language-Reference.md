@@ -52,21 +52,30 @@ series.
 **Examples**
 
 ```
-Expr: a,b,:eq,:abs
+Expr: 0,:abs
 
  In:
-    1. a,b,:eq
+    1. 0
 Out:
-    1. a,b,:eq,:sum,:abs
+    1. 0.0,:const,:abs
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:abs
+Expr: 64,:abs
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. 64
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:abs
+    1. 64.0,:const,:abs
+```
+
+```
+Expr: -64,:abs
+
+ In:
+    1. -64
+Out:
+    1. -64.0,:const,:abs
 ```
 
 ## add
@@ -235,7 +244,7 @@ Out:
 
 **Signature:** `Query -- TimeSeriesExpr`
 
-Sum/count
+Shorthand for `:dup,:sum,:swap,:count,:div`.
 
 **Examples**
 
@@ -1678,21 +1687,30 @@ series.
 **Examples**
 
 ```
-Expr: a,b,:eq,:neg
+Expr: 0,:neg
 
  In:
-    1. a,b,:eq
+    1. 0
 Out:
-    1. a,b,:eq,:sum,:neg
+    1. 0.0,:const,:neg
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:neg
+Expr: 64,:neg
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. 64
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:neg
+    1. 64.0,:const,:neg
+```
+
+```
+Expr: -64,:neg
+
+ In:
+    1. -64
+Out:
+    1. -64.0,:const,:neg
 ```
 
 ## not
@@ -1875,21 +1893,30 @@ interval.
 **Examples**
 
 ```
-Expr: a,b,:eq,:per-step
+Expr: 0,:per-step
 
  In:
-    1. a,b,:eq
+    1. 0
 Out:
-    1. a,b,:eq,:sum,:per-step
+    1. 0.0,:const,:per-step
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:per-step
+Expr: 64,:per-step
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. 64
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:per-step
+    1. 64.0,:const,:per-step
+```
+
+```
+Expr: -64,:per-step
+
+ In:
+    1. -64
+Out:
+    1. -64.0,:const,:per-step
 ```
 
 ## random
@@ -2032,21 +2059,30 @@ input time series.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sqrt
+Expr: 0,:sqrt
 
  In:
-    1. a,b,:eq
+    1. 0
 Out:
-    1. a,b,:eq,:sum,:sqrt
+    1. 0.0,:const,:sqrt
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:sqrt
+Expr: 64,:sqrt
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. 64
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:sqrt
+    1. 64.0,:const,:sqrt
+```
+
+```
+Expr: -64,:sqrt
+
+ In:
+    1. -64
+Out:
+    1. -64.0,:const,:sqrt
 ```
 
 ## sset
