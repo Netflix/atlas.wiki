@@ -1,6 +1,7 @@
 ###[Atlas Wiki Home](Home)
 * [[Overview]]   
 * [[Getting Started]]
+* [[Concepts]]
 * API
  * [[Atlas Graph API]]
  * [[Examples]]
@@ -21,5 +22,4 @@
     * [[Counters]]
     * [[Timers]]
     * [[Distribution Summaries]]
-  * [[Glossary]]
   * [[FAQ]]
