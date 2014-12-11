@@ -30,7 +30,7 @@ Shorthand equivalent to writing: :over,:over
 **Examples**
 
 ```
-Expr: a,b,:2over
+Expr: a,b,[:2over](#2over)
 
  In:
     2. a
