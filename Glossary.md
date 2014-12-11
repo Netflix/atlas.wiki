@@ -14,6 +14,7 @@ In most cases you won't use a consolidation function directly. The system will a
 This typically refers to how binary operations treat NaN values in the data. A NaN value means that the value is unknown for a given interval. NaN aware operations will keep the value as NaN if both sides are NaN, but treat it as a special value such as 0.0 otherwise. This is useful to avoid gaps in the graph if a subset of time series used in an aggregate have gaps in data.
 
 | *lhs* | *rhs* | *result* |
+|-------|-------|----------|
 | NaN | NaN | op(NaN, NaN) |
 | v1 | NaN | op(v1, 0.0) | 
 | NaN | v2 | op(0.0, v2) | 
