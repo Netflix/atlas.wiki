@@ -1,6 +1,6 @@
 ## Run a Demo Instance
 
-Prerequisites:
+**Prerequisites**
 
 * These instructions assume a unix based machine with [curl](http://curl.haxx.se/). Other systems may work, but have not been tried.
 * Java 8 or higher is required.
