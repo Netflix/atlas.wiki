@@ -1,5 +1,10 @@
 ## Run a Demo Instance
 
+Prerequisites:
+
+* These instructions assume a unix based machine with [curl](http://curl.haxx.se/). Other systems may work, but have not been tried.
+* Java 8 or higher is required.
+
 To quickly run a version with some synthetic sample data:
 
 ```
@@ -24,7 +29,7 @@ $ curl -s 'http://localhost:7101/api/v1/tags/type'
 $ curl -s 'http://localhost:7101/api/v1/tags/name?q=type,:has'
 
 # show all name tags that have an nf.app tag with a value of nccp
-http://localhost:7101/api/v1/tags/name?q=nf.app,nccp,:eq
+$ curl -s 'http://localhost:7101/api/v1/tags/name?q=nf.app,nccp,:eq'
 ```
 
 ## Generate Graphs
