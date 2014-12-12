@@ -4,7 +4,6 @@
 * [[Examples]]
 * [[Concepts]]
 * API
-  * [[Fetch]]
   * [[Graph]]
   * [[Tags]]
 * Stack Language
