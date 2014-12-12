@@ -29,6 +29,8 @@ http://localhost:7101/api/v1/tags/name?q=nf.app,nccp,:eq
 
 ## Generate Graphs
 
+These graph API URLs show off a couple of the capabilities of the Atlas backend.
+
 ```
 # graph all metrics with a name tag value of ssCpuUser, using the default :sum aggregation
 $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq'
