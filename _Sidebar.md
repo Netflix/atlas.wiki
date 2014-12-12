@@ -9,5 +9,4 @@
 * Stack Language
   * [Tutorial](Stack-Language)
   * [Reference](Stack-Language-Reference)
-  * [[Alerting]]
   * [[Alerting Philosophy]]
