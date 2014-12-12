@@ -7,3 +7,7 @@ A time series is a set of values measured over time. An log message or event is 
 Atlas is intended for showing time series that summarize events or behavior over time, not for finding or investigating a specific event.
 
 ## Granularity
+
+## Log Parsing
+
+It is a common use case to build log parsers to count events of a particular class (i.e. HTTP 2XX, HTTP 4XX) and send this data into Atlas.  The key here is being able to observe the trend of events being reported to logs.
