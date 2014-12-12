@@ -12,5 +12,3 @@
   * [Reference](Stack-Language-Reference)
   * [[Alerting]]
   * [[Alerting Philosophy]]
-* Backends
-  * [[Memory]]
