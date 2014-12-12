@@ -1,8 +1,8 @@
 ###[Home](Home)
 * [[Overview]]
 * [[Getting Started]]
-* [[Concepts]]
 * [[Examples]]
+* [[Concepts]]
 * API
   * [[Fetch]]
   * [[Graph]]
