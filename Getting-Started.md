@@ -9,6 +9,8 @@ $ java -jar atlas-1.4.1-standalone.jar
 
 ## Explore Available Tags
 
+The tags API is used to explore available tags and the relationships between them.
+
 ```
 # show all tags
 $ curl -s 'http://localhost:7101/api/v1/tags'
@@ -25,8 +27,15 @@ $ curl -s 'http://localhost:7101/api/v1/tags/name?q=type,:has'
 http://localhost:7101/api/v1/tags/name?q=nf.app,nccp,:eq
 ```
 
-## Generate a Graph
+## Generate Graphs
 
 ```
-$ curl -LO graph1.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq'
+# graph all metrics with a name tag value of ssCpuUser, using the default :sum aggregation
+$ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq'
+
+# graph all metrics with a name tag value of ssCpuUser, using an :avg aggregation
+$ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:avg'
+
+# graph all metrics with a name tag value of ssCpuUser, using an :avg aggregation and grouping by nf.app
+$ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:avg,(,nf.app,),:by'
 ```
