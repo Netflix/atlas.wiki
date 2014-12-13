@@ -49,3 +49,5 @@ $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:a
 # duplicate the ssCpuUser signal, check if it is greater than 22.8 and display the result as a vertical span with 30% alpha
 $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:avg,:dup,22.8,:gt,:vspan,30,:alpha'
 ```
+
+See the [Examples](https://github.com/Netflix/atlas/wiki/Examples) page for more detailed use cases.
