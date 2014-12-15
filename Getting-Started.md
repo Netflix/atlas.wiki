@@ -44,4 +44,6 @@ $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:a
 $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:avg,:dup,22.8,:gt,:vspan,30,:alpha'
 ```
 
+## What's Next?
 
+We still have some work to do to get it usable externally. The main part of this is planned for the next version with a rough ETA for the end of January 2015. 
