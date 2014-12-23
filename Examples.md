@@ -112,7 +112,7 @@ Same graph, but with the timezone set to `UTC`:
     ),:each
 ```
 
-This also adds a `$(atlas.offset)` variable for use in creating legends:
+This also adds an `$(atlas.offset)` variable for use in creating legends:
 
 ```
 /api/v1/graph?
