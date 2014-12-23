@@ -112,6 +112,21 @@ Same graph, but with the timezone set to `UTC`:
     ),:each
 ```
 
+This also adds a `$(atlas.offset)` variable for use in creating legends:
+
+```
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    (,0h,1d,1w,),(,name,sps,:eq,
+    nf.cluster,nccp-silverlight,:eq,
+    :and,
+    :sum,
+    :swap,
+    :offset,
+    $(name) $(atlas.offset),:legend,
+    ),:each
+```
 ![005.png](http://netflix.github.io/atlas/images/wiki/examples/005.png)
 
 ## Group By and Stack
