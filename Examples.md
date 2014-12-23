@@ -1,4 +1,3 @@
-> :information_source: This page is partially generated and should not be updated directly.
 
 ## Single Line
 
