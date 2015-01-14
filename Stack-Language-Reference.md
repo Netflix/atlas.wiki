@@ -75,6 +75,85 @@ Expr: -64,:abs
  In:
     1. -64
 Out:
+    1. -64.0,:c...
+scala> println(com.netflix.atlas.core.model.StyleVocabulary.toMarkdown)
+## -rot
+
+**Signature:** `* a b -- b * a`
+
+Rotate the stack so that the item at the top is now at the bottom.
+
+**Examples**
+
+```
+Expr: a,b,c,d,:-rot
+
+ In:
+    4. a
+    3. b
+    2. c
+    1. d
+Out:
+    4. d
+    3. a
+    2. b
+    1. c
+```
+
+## 2over
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `:over,:over`
+
+**Examples**
+
+```
+Expr: a,b,:2over
+
+ In:
+    2. a
+    1. b
+Out:
+    4. a
+    3. b
+    2. a
+    1. b
+```
+
+## abs
+
+**Signature:** `TimeSeriesExpr -- TimeSeriesExpr`
+
+Compute a new time series where each interval has the absolute value of the input time
+series.
+
+**Examples**
+
+```
+Expr: 0,:abs
+
+ In:
+    1. 0
+Out:
+    1. 0.0,:const,:abs
+```
+
+```
+Expr: 64,:abs
+
+ In:
+    1. 64
+Out:
+    1. 64.0,:const,:abs
+```
+
+```
+Expr: -64,:abs
+
+ In:
+    1. -64
+Out:
     1. -64.0,:const,:abs
 ```
 
@@ -255,6 +334,23 @@ Expr: a,b,:eq,:avg
     1. a,b,:eq
 Out:
     1. a,b,:eq,:sum,a,b,:eq,:count,:div
+```
+
+## avg
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `:dup,:sum,:swap,:count,:div`
+
+**Examples**
+
+```
+Expr: a,b,:eq,(,name,),:by,:avg
+
+ In:
+    1. a,b,:eq,:sum,(,name,),:by
+Out:
+    1. a,b,:eq,:sum,a,b,:eq,:sum,(,name,),:by,:count,:div
 ```
 
 ## axis
@@ -1593,7 +1689,7 @@ Expr: a,b,:eq,:sum,:max
  In:
     1. a,b,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:max
+    1. a,b,:eq,:sum
 ```
 
 ```
@@ -1636,7 +1732,7 @@ Expr: a,b,:eq,:sum,:min
  In:
     1. a,b,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:min
+    1. a,b,:eq,:sum
 ```
 
 ```
@@ -1766,6 +1862,28 @@ Expr: a,b,:eq,:max,PT1H,:offset
     1. PT1H
 Out:
     1. a,b,:eq,:max,PT1H,:offset
+```
+
+## offset
+
+**Signature:** `TimeSeriesExpr List -- StyleExpr`
+
+> :warning: **Deprecated**. Use the variant with signature
+> `TimeSeriesExpr Duration -- TimeSeriesExpr` instead.
+
+Shift the time frame to use when fetching the data. The expression will be copied for
+each shift value in the list.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:sum,(,0h,1d,1w,),:offset
+
+ In:
+    2. a,b,:eq,:sum
+    1. List(0h, 1d, 1w)
+Out:
+    1. a,b,:eq,:sum,(,0h,1d,1w,),:offset
 ```
 
 ## or
@@ -2186,7 +2304,7 @@ Expr: a,b,:eq,:sum,:sum
  In:
     1. a,b,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:sum
+    1. a,b,:eq,:sum
 ```
 
 ```
