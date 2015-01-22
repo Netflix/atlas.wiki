@@ -1054,6 +1054,27 @@ Out:
     1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fdiv
 ```
 
+## filter
+
+**Signature:** `TimeSeriesExpr TimeSeriesExpr -- FilterExpr`
+
+Filter the output based on another expression. For example, only show lines that have
+a value greater than 50.
+
+**Examples**
+
+```
+Expr: a,b,:eq,:dup,:stat-max,50,:gt,:filter
+
+ In:
+    3. a,b,:eq
+    2. a,b,:eq
+    1. :stat-max,50.0,:const,:gt
+Out:
+    2. a,b,:eq
+    1. a,b,:eq,:sum,a,b,:eq,:sum,max,:stat,50.0,:const,:gt,:filter
+```
+
 ## fmul
 
 **Signature:** `TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr`
@@ -2163,6 +2184,211 @@ Expr: 42,:stack
     1. 42
 Out:
     1. 42.0,:const,stack,:ls
+```
+
+## stat
+
+**Signature:** `TimeSeriesExpr String -- FilterExpr`
+
+Create a summary line showing the value of the specified statistic for the input line.
+Valid statistic values are `min`, `max`, `avg`, and `total`. For example:
+
+ Input          |  0 |  5 |  1 |  3 |  1 |
+----------------|----|----|----|----|----|
+ `max,:stat`    |  5 |  5 |  5 |  5 |  5 |
+ `min,:stat`    |  0 |  0 |  0 |  0 |  0 |
+ `avg,:stat`    |  2 |  2 |  2 |  2 |  2 |
+ `total,:stat`  | 10 | 10 | 10 | 10 | 10 |
+
+When used with [filter](#filter) the corresponding `stat-$(name)` operation can be used
+to simplify filtering based on stats.
+
+```
+name,requestsPerSecond,:eq,:sum,
+:dup,max,:stat,50,:lt,
+:over,min,:stat,100,:gt,
+:or,:filter
+```
+
+Could be rewritten as:
+
+```
+name,requestsPerSecond,:eq,:sum,
+:stat-max,50,:lt,:stat-min,100,:gt,:or,:filter
+```
+
+The `stat-min` and `stat-max` operations will get rewritten to be the corresponding
+call to `stat` on the first expression passed to `filter`.
+
+**Examples**
+
+```
+Expr: a,b,:eq,max,:stat
+
+ In:
+    2. a,b,:eq
+    1. max
+Out:
+    1. a,b,:eq,:sum,max,:stat
+```
+
+## stat-avg
+
+**Signature:** ` -- FilterExpr`
+
+Represents the `avg,:stat` line when used with the filter operation.
+
+**Examples**
+
+```
+Expr: ,:stat-avg
+
+ In:
+
+Out:
+    1. :stat-avg
+```
+
+```
+Expr: a,b,:eq,:stat-avg
+
+ In:
+    1. a,b,:eq
+Out:
+    2. a,b,:eq
+    1. :stat-avg
+```
+
+## stat-avg-mf
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `avg,:stat`
+
+**Examples**
+
+```
+Expr: 42,:stat-avg-mf
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,avg,:stat
+```
+
+## stat-max
+
+**Signature:** ` -- FilterExpr`
+
+Represents the `max,:stat` line when used with the filter operation.
+
+**Examples**
+
+```
+Expr: ,:stat-max
+
+ In:
+
+Out:
+    1. :stat-max
+```
+
+```
+Expr: a,b,:eq,:stat-max
+
+ In:
+    1. a,b,:eq
+Out:
+    2. a,b,:eq
+    1. :stat-max
+```
+
+## stat-max-mf
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `max,:stat`
+
+**Examples**
+
+```
+Expr: 42,:stat-max-mf
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,max,:stat
+```
+
+## stat-min
+
+**Signature:** ` -- FilterExpr`
+
+Represents the `min,:stat` line when used with the filter operation.
+
+**Examples**
+
+```
+Expr: ,:stat-min
+
+ In:
+
+Out:
+    1. :stat-min
+```
+
+```
+Expr: a,b,:eq,:stat-min
+
+ In:
+    1. a,b,:eq
+Out:
+    2. a,b,:eq
+    1. :stat-min
+```
+
+## stat-min-mf
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `min,:stat`
+
+**Examples**
+
+```
+Expr: 42,:stat-min-mf
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,min,:stat
+```
+
+## stat-total
+
+**Signature:** ` -- FilterExpr`
+
+Represents the `total,:stat` line when used with the filter operation.
+
+**Examples**
+
+```
+Expr: ,:stat-total
+
+ In:
+
+Out:
+    1. :stat-total
+```
+
+```
+Expr: a,b,:eq,:stat-total
+
+ In:
+    1. a,b,:eq
+Out:
+    2. a,b,:eq
+    1. :stat-total
 ```
 
 ## sub

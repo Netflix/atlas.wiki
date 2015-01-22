@@ -11,7 +11,8 @@
     :sum
 ```
 
-![6ae771f3.png](http://netflix.github.io/atlas/images/wiki/examples/6ae771f3.png)
+![6ae771f3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6ae771f3.png)
+
 
 ## Multiple Lines
 
@@ -30,7 +31,8 @@
     :area
 ```
 
-![b5f94054.png](http://netflix.github.io/atlas/images/wiki/examples/b5f94054.png)
+![b5f94054.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b5f94054.png)
+
 
 ## Time Zone
 
@@ -52,7 +54,8 @@ The graphs for this example are not pinned to a fixed end time, so the default o
   &s=e-1d
 ```
 
-![916d24ce.png](http://netflix.github.io/atlas/images/wiki/examples/916d24ce.png)
+![916d24ce.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/916d24ce.png)
+
 
 Same graph, but with the timezone set to `UTC`:
 
@@ -73,7 +76,8 @@ Same graph, but with the timezone set to `UTC`:
   &tz=UTC
 ```
 
-![b345b540.png](http://netflix.github.io/atlas/images/wiki/examples/b345b540.png)
+![b345b540.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b345b540.png)
+
 
 ## Customizing Line Colors and Legend Text
 
@@ -96,7 +100,8 @@ Same graph, but with the timezone set to `UTC`:
   &s=e-1w
 ```
 
-![7a3e55ca.png](http://netflix.github.io/atlas/images/wiki/examples/7a3e55ca.png)
+![7a3e55ca.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7a3e55ca.png)
+
 
 ## Time Shift
 
@@ -113,7 +118,8 @@ Same graph, but with the timezone set to `UTC`:
     ),:each
 ```
 
-![394b58ab.png](http://netflix.github.io/atlas/images/wiki/examples/394b58ab.png)
+![394b58ab.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/394b58ab.png)
+
 
 This adds an `$(atlas.offset)` variable for use in showing the offset in the legends:
 
@@ -131,7 +137,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
     ),:each
 ```
 
-![5047203e.png](http://netflix.github.io/atlas/images/wiki/examples/5047203e.png)
+![5047203e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5047203e.png)
+
 
 ## Group By and Stack
 
@@ -148,7 +155,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
   &stack=1
 ```
 
-![a383437d.png](http://netflix.github.io/atlas/images/wiki/examples/a383437d.png)
+![a383437d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a383437d.png)
+
 
 ## Percentages
 
@@ -166,7 +174,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
   &stack=1
 ```
 
-![41d6a026.png](http://netflix.github.io/atlas/images/wiki/examples/41d6a026.png)
+![41d6a026.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/41d6a026.png)
+
 
 ## Upper and Lower Bounds
 
@@ -185,7 +194,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
   &u=500000
 ```
 
-![0e0f9bf9.png](http://netflix.github.io/atlas/images/wiki/examples/0e0f9bf9.png)
+![0e0f9bf9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0e0f9bf9.png)
+
 
 ## Basic Math and Logarithmic Axis
 
@@ -210,7 +220,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
     count,:legend
 ```
 
-![f177a5ec.png](http://netflix.github.io/atlas/images/wiki/examples/f177a5ec.png)
+![f177a5ec.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f177a5ec.png)
+
 
 ```
 /api/v1/graph?
@@ -234,7 +245,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
     count,:legend
 ```
 
-![6484015b.png](http://netflix.github.io/atlas/images/wiki/examples/6484015b.png)
+![6484015b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6484015b.png)
+
 
 ## Average
 
@@ -249,7 +261,8 @@ This adds an `$(atlas.offset)` variable for use in showing the offset in the leg
     avg sps for silverlight,:legend
 ```
 
-![7859142f.png](http://netflix.github.io/atlas/images/wiki/examples/7859142f.png)
+![7859142f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7859142f.png)
+
 
 ## Titles and Legends
 
@@ -270,7 +283,8 @@ Graph with a custom title, y-axis label, and suppressed legend.
   &ylabel=Starts per second
 ```
 
-![0a8af54a.png](http://netflix.github.io/atlas/images/wiki/examples/0a8af54a.png)
+![0a8af54a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0a8af54a.png)
+
 
 ## Line on Area
 
@@ -290,7 +304,8 @@ Area must be drawn first or line will be covered up.
     :swap
 ```
 
-![d7cf8448.png](http://netflix.github.io/atlas/images/wiki/examples/d7cf8448.png)
+![d7cf8448.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d7cf8448.png)
+
 
 ## Stacked Areas plus a Line
 
@@ -313,7 +328,8 @@ Area must be drawn first or line will be covered up.
     1000,:mul
 ```
 
-![5ba1c64a.png](http://netflix.github.io/atlas/images/wiki/examples/5ba1c64a.png)
+![5ba1c64a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5ba1c64a.png)
+
 
 ## Transparency
 
@@ -331,7 +347,8 @@ Area must be drawn first or line will be covered up.
     400000ff,:color
 ```
 
-![a5f7867c.png](http://netflix.github.io/atlas/images/wiki/examples/a5f7867c.png)
+![a5f7867c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a5f7867c.png)
+
 
 ```
 /api/v1/graph?
@@ -347,7 +364,8 @@ Area must be drawn first or line will be covered up.
     40,:alpha
 ```
 
-![c4246583.png](http://netflix.github.io/atlas/images/wiki/examples/c4246583.png)
+![c4246583.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/c4246583.png)
+
 
 ## Double Exponential Smoothing
 
@@ -382,7 +400,8 @@ Delta between actual and predicted shown as area:
   &w=750
 ```
 
-![f4d9672c.png](http://netflix.github.io/atlas/images/wiki/examples/f4d9672c.png)
+![f4d9672c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f4d9672c.png)
+
 
 Vertical spans showing outliers:
 
@@ -414,7 +433,8 @@ Vertical spans showing outliers:
   &w=750
 ```
 
-![d6799d2b.png](http://netflix.github.io/atlas/images/wiki/examples/d6799d2b.png)
+![d6799d2b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d6799d2b.png)
+
 
 ## Math with Time Shifts
 
@@ -439,7 +459,8 @@ Basic example, subtract value from 1 week ago with current value:
   &w=750
 ```
 
-![0c912444.png](http://netflix.github.io/atlas/images/wiki/examples/0c912444.png)
+![0c912444.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0c912444.png)
+
 
 Compute average for the previous 3 weeks and show percentage of the change:
 
@@ -482,7 +503,8 @@ Compute average for the previous 3 weeks and show percentage of the change:
   &w=750
 ```
 
-![2ba97cdd.png](http://netflix.github.io/atlas/images/wiki/examples/2ba97cdd.png)
+![2ba97cdd.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2ba97cdd.png)
+
 
 Same as the previous graph, but with the start time adjusted to show the week after the big drop:
 
@@ -525,7 +547,8 @@ Same as the previous graph, but with the start time adjusted to show the week af
   &w=750
 ```
 
-![0a55e1e8.png](http://netflix.github.io/atlas/images/wiki/examples/0a55e1e8.png)
+![0a55e1e8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0a55e1e8.png)
+
 
 ## Smoothing a Line
 
@@ -547,7 +570,8 @@ Suppose you have a line that is quite rough, for example:
   &w=750
 ```
 
-![dc8a7184.png](http://netflix.github.io/atlas/images/wiki/examples/dc8a7184.png)
+![dc8a7184.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/dc8a7184.png)
+
 
 One option is to apply a smoothing function, currently we support DES and trend which computes a rolling average for a given time window. DES example:
 
@@ -568,7 +592,8 @@ One option is to apply a smoothing function, currently we support DES and trend 
   &w=750
 ```
 
-![6b952eea.png](http://netflix.github.io/atlas/images/wiki/examples/6b952eea.png)
+![6b952eea.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6b952eea.png)
+
 
 Trend example:
 
@@ -602,7 +627,8 @@ Trend example:
   &w=750
 ```
 
-![f9c1a4c3.png](http://netflix.github.io/atlas/images/wiki/examples/f9c1a4c3.png)
+![f9c1a4c3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f9c1a4c3.png)
+
 
 You can also smooth out the line by applying a larger step size, note this applies to all data on a given graph. For example, the same line at a 5 minute step:
 
@@ -623,7 +649,8 @@ You can also smooth out the line by applying a larger step size, note this appli
   &w=750
 ```
 
-![b1e816d2.png](http://netflix.github.io/atlas/images/wiki/examples/b1e816d2.png)
+![b1e816d2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b1e816d2.png)
+
 
 At a 20 minute step:
 
@@ -644,7 +671,8 @@ At a 20 minute step:
   &w=750
 ```
 
-![6a12edf6.png](http://netflix.github.io/atlas/images/wiki/examples/6a12edf6.png)
+![6a12edf6.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6a12edf6.png)
+
 
 ## Multiple Y Axis
 
@@ -661,4 +689,5 @@ At a 20 minute step:
   &ylabel.1=Axis 1
 ```
 
-![638a8309.png](http://netflix.github.io/atlas/images/wiki/examples/638a8309.png)
+![638a8309.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/638a8309.png)
+
