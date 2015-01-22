@@ -139,11 +139,11 @@ The `$(atlas.offset)` variable can be used to show the offset in a custom legend
     :dup,
     1w,:offset,
     :list,
-    (,$nf.cluster (offset=$atlas.offset),),:legend,
+    (,$nf.cluster (offset=$atlas.offset),:legend,
     ),:each
 ```
 
-![02bcda7a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/02bcda7a.png)
+![94373b2a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/94373b2a.png)
 
 
 ## Group By and Stack
