@@ -1,6 +1,8 @@
 
 ## Single Line
 
+Sample graph showing a single line representing the number of starts per second (SPS) for a cluster called `nccp-silverlight`.
+
 ```
 /api/v1/graph?
   e=2012-01-01T00:00
@@ -15,6 +17,8 @@
 
 
 ## Multiple Lines
+
+This updates the single line example and adds another line representing the number of starts per second for the cluster `nccp-xbox`. In addition the line style for the second line is set to [area](Stack-Language-Reference#area).
 
 ```
 /api/v1/graph?
@@ -105,39 +109,41 @@ Same graph, but with the timezone set to `UTC`:
 
 ## Time Shift
 
-```
-/api/v1/graph?
-  e=2012-01-01T00:00
-  &q=
-    (,0h,1d,1w,),(,name,sps,:eq,
-    nf.cluster,nccp-silverlight,:eq,
-    :and,
-    :sum,
-    :swap,
-    :offset,
-    ),:each
-```
-
-![394b58ab.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/394b58ab.png)
-
-
-This adds an `$(atlas.offset)` variable for use in showing the offset in the legends:
+A common use-case is to compare a given line with a shifted line to compare week-over-week or day-over-day. 
 
 ```
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    (,0h,1d,1w,),(,name,sps,:eq,
+    name,sps,:eq,
     nf.cluster,nccp-silverlight,:eq,
     :and,
     :sum,
-    :swap,
-    :offset,
-    $(name) (offset=$(atlas.offset)),:legend,
+    :dup,
+    1w,:offset
+```
+
+![d257131e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d257131e.png)
+
+
+The `$(atlas.offset)` variable can be used to show the offset in a custom legend:
+
+```
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    name,sps,:eq,
+    nf.cluster,nccp-silverlight,:eq,
+    :and,
+    :sum,
+    :dup,
+    1w,:offset,
+    :list,
+    (,$nf.cluster (offset=$atlas.offset),),:legend,
     ),:each
 ```
 
-![5047203e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5047203e.png)
+![02bcda7a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/02bcda7a.png)
 
 
 ## Group By and Stack
