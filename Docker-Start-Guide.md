@@ -5,6 +5,9 @@ The [Zero to Docker](https://github.com/Netflix-Skunkworks/zerotodocker) project
 The [Atlas container](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Atlas) provides some fake in-memory data for testing the endpoints and graphing capabilities.
 
 ```
+# build environment testing
+docker run -it netflixoss/java:8 /bin/bash
+
 # build command
 docker build -t netflixoss/atlas $DOCKERFILE_HOME
 
