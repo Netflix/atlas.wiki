@@ -45,7 +45,7 @@ docker rmi -f $IMAGE_NAME_OR_ID
 The Atlas container will run a standalone Java process on port 7101 and this will be mapped to port 0.0.0.0:7101 on the host machine running the container.  Using this mapping, you can test Atlas with a curl command to one of the endpoints.  See [[Graph]] and [[Tags]] for more details on endpoints.
 
 ```
-curl -s 'http://localhost:7101/api/v1/tags'
+curl -s http://localhost:7101/api/v1/tags
 ```
 
 ## Testing with Vagrant
@@ -110,5 +110,5 @@ docker run \
   -p 7101:7101 \
   netflixoss/atlas:1.4.1
 
-curl -s 'localhost:7101/api/v1/tags'
+curl -s http://localhost:7101/api/v1/tags
 ```
