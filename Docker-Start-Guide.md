@@ -10,7 +10,7 @@ docker build -t netflixoss/atlas $DOCKERFILE_HOME
 
 # interactive run command
 docker run \
-  --name edda \
+  --name atlas \
   -p 8080:8080 \
   -v `pwd`/edda.properties:/tomcat/webapps/ROOT/WEB-INF/classes/edda.properties \
   netflixoss/atlas:1.4.1
