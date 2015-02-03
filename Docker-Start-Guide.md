@@ -2,7 +2,7 @@
 
 The [Zero to Docker](https://github.com/Netflix-Skunkworks/zerotodocker) project tracks the Dockerfiles used to create official Netflix OSS containers on [Docker Hub](https://registry.hub.docker.com/repos/netflixoss/).
 
-The [Atlas container](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Atlas) provides XXX
+The [Atlas container](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Atlas) provides some fake in-memory data for testing the endpoints and graphing capabilities.
 
 ```
 # build command
@@ -11,15 +11,13 @@ docker build -t netflixoss/atlas $DOCKERFILE_HOME
 # interactive run command
 docker run \
   --name atlas \
-  -p 8080:8080 \
-  -v `pwd`/edda.properties:/tomcat/webapps/ROOT/WEB-INF/classes/edda.properties \
+  -p 7101:7101 \
   netflixoss/atlas:1.4.1
 
 # detached run command
 docker run -d \
   --name edda \
-  -p 8080:8080 \
-  -v `pwd`/edda.properties:/tomcat/webapps/ROOT/WEB-INF/classes/edda.properties \
+  -p 7101:7101 \
   netflixoss/atlas:1.4.1
 
 # view port mappings
@@ -41,12 +39,10 @@ docker rmi $IMAGE_NAME_OR_ID
 docker rmi -f $IMAGE_NAME_OR_ID
 ```
 
-See XXX for details on additional configuration options that can be set.
-
-The Tomcat instance in the Atlas container will run on port 8080 and this will be mapped to port 0.0.0.0:8080 on the host machine running the container.  Using this mapping, you can test Edda with a curl command to one of the endpoints.  If you use curl for testing, you will want to disable range queries by setting the globoff option.  See [[REST]] for more details on endpoints.
+The Atlas container will run a standalone Java process on port 7101 and this will be mapped to port 0.0.0.0:7101 on the host machine running the container.  Using this mapping, you can test Atlas with a curl command to one of the endpoints.  See [[Graph]] and [[Tags]] for more details on endpoints.
 
 ```
-curl -g 'localhost:8080/api/v2/view/instances;_pp'
+curl -s 'http://localhost:7101/api/v1/tags'
 ```
 
 ## Testing with Vagrant
@@ -102,15 +98,14 @@ The [Boot2Docker](http://boot2docker.io/) project leverages [Virtual Box](https:
 
 ```
 boot2docker init
-VBoxManage modifyvm "boot2docker-vm" --natpf1 "tcp-port8080,tcp,,8080,,8080"
+VBoxManage modifyvm "boot2docker-vm" --natpf1 "tcp-port7101,tcp,,7101,,7101"
 boot2docker up
 $(boot2docker shellinit)
 
 docker run \
   --name atlas \
-  -p 8080:8080 \
-  -v `pwd`/edda.properties:/tomcat/webapps/ROOT/WEB-INF/classes/edda.properties \
-  netflixoss/edda:2.1
+  -p 7101:7101 \
+  netflixoss/atlas:1.4.1
 
-curl -g 'localhost:8080/api/v2/view/instances;_pp'
+curl -s 'localhost:7101/api/v1/tags'
 ```
