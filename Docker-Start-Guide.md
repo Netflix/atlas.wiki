@@ -19,7 +19,7 @@ docker run \
 
 # detached run command
 docker run -d \
-  --name edda \
+  --name atlas \
   -p 7101:7101 \
   netflixoss/atlas:1.4.1
 
