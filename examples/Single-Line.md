@@ -1,6 +1,4 @@
 
-## Single Line
-
 Sample graph showing a single line representing the number of starts per second (SPS) for a cluster called `nccp-silverlight`.
 
 ```

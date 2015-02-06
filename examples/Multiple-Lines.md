@@ -1,6 +1,4 @@
 
-## Multiple Lines
-
 This updates the single line example and adds another line representing the number of starts per second for the cluster `nccp-xbox`. In addition the line style for the second line is set to [area](Stack-Language-Reference#area).
 
 ```
