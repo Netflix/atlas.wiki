@@ -44,3 +44,12 @@ Beta is a trend smoothing factor. Visually it is most apparent when alpha is sma
 
 ## Recommended Values
 
+Experimentally we have converged on 3 sets of values based on how quickly it should adjust to changing levels in the input signal.
+
+| Helper                                             | Alpha  | Beta  |
+|----------------------------------------------------|--------|-------|
+| [:des-fast](Stack-Language-Reference#des-fast)     | 0.1    | 0.02  |
+| [:des-slower](Stack-Language-Reference#des-slower) | 0.05   | 0.03  |
+| [:des-slow](Stack-Language-Reference#des-slow)     | 0.03   | 0.04  |
+
+
