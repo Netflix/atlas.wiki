@@ -721,7 +721,7 @@ Out:
 
 **Signature:** `TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr`
 
-[DES](Double exponential smoothing).
+[Double exponential smoothing](DES).
 
 **Examples**
 

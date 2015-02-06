@@ -9,5 +9,5 @@
 * Stack Language
   * [Tutorial](Stack-Language)
   * [Reference](Stack-Language-Reference)
-  * [DES][Double Exponential Smoothing]
+  * [Double Exponential Smoothing](DES)
   * [[Alerting Philosophy]]
