@@ -53,6 +53,56 @@ Experimentally we have converged on 3 sets of values based on how quickly it sho
 | [:des-slow](Stack-Language-Reference#des-slow)     | 0.03   | 0.04  |
 
 
+Here is an example of how they behave for a sharp drop and recovery:
+
 ![f2d7a074.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f2d7a074.png)
+
+
+For a more gradual drop:
+
+![d9edd36f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d9edd36f.png)
+
+
+If the drop is smooth enough then DES can adjust without ever triggering.
+
+## Alerting
+
+For alerting purposes the DES line will typically get multiplied by a fraction and then checked to see whether the input line drops below the DES value for a given interval. 
+
+```
+# Query to generate the input line
+nf.cluster,alerttest,:eq,
+name,requestsPerSecond,:eq,:and,
+:sum,
+
+# Create a copy on the stack
+:dup,
+
+# Apply a DES function to generate a prediction
+:des-fast,
+
+# Used to set a threshold. The prediction should
+# be roughly equal to the line, in this case the
+# threshold would be 85% of the prediction.
+0.85,:mul,
+
+# Create a boolean signal line that is 1
+# for datapoints where the actual value is
+# less than the prediction and 0 where it
+# is greater than or equal the prediction.
+# The 1 values are where the alert should
+# trigger.
+:lt,
+
+# Apply presentation details.
+:rot,$name,:legend,
+```
+
+The vertical spans show when the expression would have triggered with due to the input dropping below the DES line at 85%:
+
+![b0a33c92.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b0a33c92.png)
+
+
+![fcff822d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fcff822d.png)
 
 
