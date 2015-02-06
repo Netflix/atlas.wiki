@@ -27,3 +27,9 @@ Alpha is the data smoothing factor. A value of 1 means no smoothing. The closer 
 Beta is a trend smoothing factor. Visually it is most apparent when alpha is small. Example with `alpha = 0.01`:
 
 /api/v1/graph?q=:true,1200,:fadd,input,:legend,:true,10,0.01,1,:des,800,:fadd,beta+%3D+1,:legend,:true,10,0.01,0.1,:des,400,:fadd,beta+%3D+0.1,:legend,:true,10,0.01,0.01,:des,beta+%3D+0.01,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0&s=e-2d
+
+## Recommended Values
+
+It can be difficult to find appropriate values for the various parameters. If not tuned well DES tends to oscillate if there is a big change in the input. For example:
+
+/api/v1/graph?tz=UTC&e=2012-01-01T09:00&s=e-6h&w=750&h=150&q=nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:sum,:dup,10,0.1,0.5,:des,0.9,:mul,:2over,:lt,:rot,$name,:legend,:rot,prediction,:legend,:rot,:vspan,60,:alpha,alert+triggered,:legend
