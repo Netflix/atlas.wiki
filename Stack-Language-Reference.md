@@ -760,6 +760,23 @@ Out:
     1. 42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:sub,:lt,42.0,:const,42.0,:const,10,0.1,0.5,:des,1.0,:const,0.2,:const,:sub,:mul,:lt,:and,42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:add,:gt,42.0,:const,42.0,:const,10,0.1,0.5,:des,2.0,:const,1.0,:const,0.2,:const,:sub,:sub,:mul,:gt,:and,:or
 ```
 
+## des-fast
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `10,0.1,0.02,:des`
+
+**Examples**
+
+```
+Expr: 42,:des-fast
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,10,0.1,0.02,:des
+```
+
 ## des-simple
 
 **Signature:** `? -- ?`
@@ -775,6 +792,40 @@ Expr: 42,:des-simple
     1. 42
 Out:
     1. 42.0,:const,10,0.1,0.5,:des
+```
+
+## des-slow
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `10,0.03,0.04,:des`
+
+**Examples**
+
+```
+Expr: 42,:des-slow
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,10,0.03,0.04,:des
+```
+
+## des-slower
+
+**Signature:** `? -- ?`
+
+Shorthand equivalent to writing: `10,0.05,0.03,:des`
+
+**Examples**
+
+```
+Expr: 42,:des-slower
+
+ In:
+    1. 42
+Out:
+    1. 42.0,:const,10,0.05,0.03,:des
 ```
 
 ## dist-avg

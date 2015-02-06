@@ -53,3 +53,6 @@ Experimentally we have converged on 3 sets of values based on how quickly it sho
 | [:des-slow](Stack-Language-Reference#des-slow)     | 0.03   | 0.04  |
 
 
+![f2d7a074.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f2d7a074.png)
+
+
