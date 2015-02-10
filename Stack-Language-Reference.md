@@ -266,12 +266,12 @@ Shorthand equivalent to writing: `:dup,:sum,:swap,:count,:div`
 **Examples**
 
 ```
-Expr: name,sps,:eq,(,name,),:by,:avg
+Expr: name,sps,:eq,(,nf.cluster,),:by,:avg
 
  In:
-    1. name,sps,:eq,:sum,(,name,),:by
+    1. name,sps,:eq,:sum,(,nf.cluster,),:by
 Out:
-    1. name,sps,:eq,:sum,name,sps,:eq,:sum,(,name,),:by,:count,:div
+    1. name,sps,:eq,:sum,name,sps,:eq,:sum,(,nf.cluster,),:by,:count,:div
 ```
 
 ## axis
@@ -2054,12 +2054,12 @@ Shorthand equivalent to writing: `:dup,:sum,:div,100,:mul`
 **Examples**
 
 ```
-Expr: name,sps,:eq,(,nf.zone,),:by,:pct
+Expr: name,sps,:eq,(,nf.cluster,),:by,:pct
 
  In:
-    1. name,sps,:eq,:sum,(,nf.zone,),:by
+    1. name,sps,:eq,:sum,(,nf.cluster,),:by
 Out:
-    1. name,sps,:eq,:sum,(,nf.zone,),:by,name,sps,:eq,:sum,:div,100.0,:const,:mul
+    1. name,sps,:eq,:sum,(,nf.cluster,),:by,name,sps,:eq,:sum,:div,100.0,:const,:mul
 ```
 
 ## per-step

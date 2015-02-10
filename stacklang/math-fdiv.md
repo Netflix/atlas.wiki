@@ -16,7 +16,7 @@ Compute a new time series where each interval has the value `(a / b)` where `a`
 <td></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ca8d9917.png"/></td>
+<td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/407f99bc.png"/></td>
 <s/tr></tbody></table>
 
