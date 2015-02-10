@@ -6,30 +6,30 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>7</td>
-<td>42</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d29840a9.png"/></td>
 <td></td>
 </tr><tr>
 <td>6</td>
-<td>10</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a2f7239e.png"/></td>
 <td></td>
 </tr><tr>
 <td>5</td>
-<td>0.1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e6a50953.png"/></td>
 <td></td>
 </tr><tr>
 <td>4</td>
-<td>0.5</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0199f724.png"/></td>
 <td></td>
 </tr><tr>
 <td>3</td>
-<td>0.2</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5c95a5af.png"/></td>
 <td></td>
 </tr><tr>
 <td>2</td>
-<td>0.2</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5c95a5af.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>4</td>
-<td>42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:sub,:lt,42.0,:const,42.0,:const,10,0.1,0.5,:des,1.0,:const,0.2,:const,:sub,:mul,:lt,:and,42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:add,:gt,42.0,:const,42.0,:const,10,0.1,0.5,:des,2.0,:const,1.0,:const,0.2,:const,:sub,:sub,:mul,:gt,:and,:or</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6ecb5a69.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5cfcf0a5.png"/></td>
 </tr></tbody></table>

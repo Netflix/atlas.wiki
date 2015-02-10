@@ -6,34 +6,34 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td>a,b,:eq</td>
-<td>a,b,:eq,:sum,:cf-min</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/13976c58.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td>a,b,:eq,:min</td>
-<td>a,b,:eq,:min</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f59dae9a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f59dae9a.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td>a,b,:eq,:max</td>
-<td>a,b,:eq,:max,:cf-min</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0431e3b5.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f4906df4.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td>a,b,:eq,:sum</td>
-<td>a,b,:eq,:sum,:cf-min</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/13976c58.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td>a,b,:eq,:count</td>
-<td>a,b,:eq,:count,:cf-min</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cca3c9c5.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a22fa50d.png"/></td>
 </tr></tbody></table>

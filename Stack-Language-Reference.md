@@ -1227,7 +1227,7 @@ Expr: a,:ge
  In:
     1. a
 Out:
-NumberFormatException: For input string: "a"
+IllegalStateException: no matches for word ':ge' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
 
 ## ge
@@ -1300,7 +1300,7 @@ Expr: a,:gt
  In:
     1. a
 Out:
-NumberFormatException: For input string: "a"
+IllegalStateException: no matches for word ':gt' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
 
 ## gt
@@ -1447,7 +1447,7 @@ Expr: a,:le
  In:
     1. a
 Out:
-NumberFormatException: For input string: "a"
+IllegalStateException: no matches for word ':le' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
 
 ## le
@@ -1583,7 +1583,7 @@ Expr: a,:lt
  In:
     1. a
 Out:
-NumberFormatException: For input string: "a"
+IllegalStateException: no matches for word ':lt' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
 
 ## lt

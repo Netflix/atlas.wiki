@@ -11,12 +11,12 @@ Query expression that matches time series with `tags[k] > v`.
 </tr><tr>
 <td>1</td>
 <td>b</td>
-<td>a,b,:gt</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/90d86aa5.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>a</td>
-<td>:bangbang: <b>NumberFormatException:</b> For input string: "a"</td>
+<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':gt' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>
 </tr></tbody></table>

@@ -7,9 +7,9 @@ Shorthand equivalent to writing: `statistic,count,:eq,:sum,statistic,totalOfSqua
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td></td>
-<td>statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f8a258d0.png"/></td>
 </tr><tr>
 <td>1</td>
-<td>statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt</td>
-<td>statistic,count,:eq,:sum,statistic,totalOfSquares,:eq,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,:sum,statistic,(,totalAmount,totalTime,),:in,:sum,:mul,:sub,statistic,count,:eq,:sum,statistic,count,:eq,:sum,:mul,:div,:sqrt</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f8a258d0.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0aa5fc7e.png"/></td>
 </tr></tbody></table>

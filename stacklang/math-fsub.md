@@ -7,21 +7,21 @@ Compute a new time series where each interval has the value `(a - b)` where `a`
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a,b,:eq</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>42</td>
-<td>a,b,:eq,:sum,42.0,:const,:fsub</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d29840a9.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/191ea93e.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a,b,:eq,:sum</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>a,b,:eq,:max,(,name,),:by</td>
-<td>a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fsub</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/881531bb.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2f005b6e.png"/></td>
 </tr></tbody></table>

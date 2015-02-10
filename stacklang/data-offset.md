@@ -7,21 +7,21 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a,b,:eq,:sum,(,name,),:by</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/ab4e045c.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
 <td>1w</td>
-<td>a,b,:eq,:sum,PT168H,:offset,(,name,),:by,PT168H,:offset</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fd04efb7.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a,b,:eq,:max</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0431e3b5.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
 <td>PT1H</td>
-<td>a,b,:eq,:max,PT1H,:offset</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7d93785e.png"/></td>
 </tr></tbody></table>

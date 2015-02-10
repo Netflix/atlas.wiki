@@ -11,7 +11,7 @@ Query expression that matches time series with `tags[k] == v`.
 </tr><tr>
 <td>1</td>
 <td>b</td>
-<td>a,b,:eq</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
 </tr></tbody></table>
 
 

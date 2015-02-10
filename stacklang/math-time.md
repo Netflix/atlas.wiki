@@ -11,12 +11,12 @@ mode can also be one of the [ChronoField values]
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>hourOfDay</td>
-<td>hourOfDay,:time</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/48f170b3.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>HOUR_OF_DAY</td>
-<td>HOUR_OF_DAY,:time</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/83b80f86.png"/></td>
 </tr></tbody></table>
