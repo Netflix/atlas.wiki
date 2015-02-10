@@ -1,0 +1,1 @@
+Compute the min of all the time series that match the query.

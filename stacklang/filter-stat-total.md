@@ -1,0 +1,1 @@
+Represents the `total,:stat` line when used with the filter operation.

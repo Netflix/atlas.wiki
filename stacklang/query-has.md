@@ -1,0 +1,1 @@
+Query expression that matches time series with `tags.contains(k)`.

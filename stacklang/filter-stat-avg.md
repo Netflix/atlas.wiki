@@ -1,0 +1,1 @@
+Represents the `avg,:stat` line when used with the filter operation.

@@ -1,0 +1,1 @@
+Query expression that will not match any input time series.

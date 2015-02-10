@@ -1,0 +1,1 @@
+Pop a list off the stack and execute it as a program.

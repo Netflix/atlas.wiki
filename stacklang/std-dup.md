@@ -1,0 +1,1 @@
+Duplicate the item on the top of the stack.

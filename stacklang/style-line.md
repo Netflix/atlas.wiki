@@ -1,0 +1,1 @@
+Shorthand equivalent to writing: `line,:ls`

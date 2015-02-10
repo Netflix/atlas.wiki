@@ -1,0 +1,1 @@
+Shorthand equivalent to writing: `10,0.03,0.04,:des`

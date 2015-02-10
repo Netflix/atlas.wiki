@@ -1,0 +1,1 @@
+Set the line style. The value should be one of `line`, `area`, `stack`, or `vspan`.

@@ -1,0 +1,1 @@
+The width of the stroke used when drawing the line.

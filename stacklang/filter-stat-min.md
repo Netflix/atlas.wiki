@@ -1,0 +1,1 @@
+Represents the `min,:stat` line when used with the filter operation.

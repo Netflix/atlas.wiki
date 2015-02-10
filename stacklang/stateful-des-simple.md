@@ -1,0 +1,1 @@
+Shorthand equivalent to writing: `10,0.1,0.5,:des`

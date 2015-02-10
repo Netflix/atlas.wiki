@@ -1,0 +1,1 @@
+Consolidate using the minimum of the primary datapoints.

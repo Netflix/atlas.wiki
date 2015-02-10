@@ -1,0 +1,1 @@
+Shorthand equivalent to writing: `:dup,:sum,:div,100,:mul`

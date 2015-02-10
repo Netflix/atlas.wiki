@@ -1,0 +1,1 @@
+[Double exponential smoothing](DES).

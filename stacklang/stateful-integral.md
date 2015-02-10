@@ -1,0 +1,1 @@
+Sum the values across the evaluation context.

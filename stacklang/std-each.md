@@ -1,0 +1,1 @@
+For each item in a list push it on the stack and apply a function.

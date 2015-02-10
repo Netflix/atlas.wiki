@@ -1,0 +1,1 @@
+Compute a set of time series matching the query and grouped by the specified keys.

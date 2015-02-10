@@ -1,0 +1,1 @@
+Consolidate using the sum of the primary datapoints.

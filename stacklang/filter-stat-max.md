@@ -1,0 +1,1 @@
+Represents the `max,:stat` line when used with the filter operation.

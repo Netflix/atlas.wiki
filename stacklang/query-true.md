@@ -1,0 +1,1 @@
+Query expression that matches all input time series.

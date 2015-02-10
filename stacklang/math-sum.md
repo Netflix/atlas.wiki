@@ -1,0 +1,1 @@
+Compute the sum of all the time series that result from the previous expression.

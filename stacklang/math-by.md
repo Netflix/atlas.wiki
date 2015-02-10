@@ -1,0 +1,1 @@
+Apply a common group by to all aggregation functions in the expression.

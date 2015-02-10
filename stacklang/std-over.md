@@ -1,0 +1,1 @@
+Copy the item in the second position on the stack to the top.

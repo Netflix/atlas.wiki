@@ -1,0 +1,1 @@
+Create a new list by applying a function to all elements of a list.
