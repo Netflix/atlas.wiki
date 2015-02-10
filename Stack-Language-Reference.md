@@ -321,12 +321,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by,:by
+Expr: name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by
 
  In:
-    1. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,(,nf.asg,nf.zone,),:by
+    2. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and
+    1. List(nf.asg, nf.zone)
 Out:
-IllegalStateException: no matches for word ':by' with stack [GroupBy], candidates: [af:AggregateFunction keys:List -- DataExpr], [TimeSeriesExpr keys:List -- TimeSeriesExpr]
+    1. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,(,nf.asg,nf.zone,),:by
 ```
 
 ## by
@@ -2127,16 +2128,6 @@ avoided.
 **Examples**
 
 ```
-Expr: a,b,:re
-
- In:
-    2. a
-    1. b
-Out:
-    1. a,b,:re
-```
-
-```
 Expr: name,DiscoveryStatus_(UP|DOWN),:re
 
  In:
@@ -2175,16 +2166,6 @@ Query expression that matches time series with `tags[k] =~ /^v/i`.
 possible.
 
 **Examples**
-
-```
-Expr: a,b,:reic
-
- In:
-    2. a
-    1. b
-Out:
-    1. a,b,:reic
-```
 
 ```
 Expr: name,DiscoveryStatus_(UP|DOWN),:reic
@@ -2583,7 +2564,8 @@ Out:
 
 **Signature:** `Query -- DataExpr`
 
-Compute the sum of all the time series that match the query.
+Compute the sum of all the time series that match the query. Sum is the default aggregate
+used if a query is specified with no explicit aggregate function.
 
 **Examples**
 

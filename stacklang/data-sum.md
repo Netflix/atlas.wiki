@@ -4,7 +4,8 @@
 
 ## Summary
 
-Compute the sum of all the time series that match the query.
+Compute the sum of all the time series that match the query. Sum is the default aggregate
+used if a query is specified with no explicit aggregate function.
 
 ## Examples
 

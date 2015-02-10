@@ -30,8 +30,12 @@ Compute a set of time series matching the query and grouped by the specified key
 </tr></tbody></table>
 
 
-### `name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by,:by`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>2</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/add63ea1.png"/></td>
+<td></td>
+</tr><tr>
 <td>1</td>
+<td>List(nf.asg, nf.zone)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5c6234e7.png"/></td>
-<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':by' with stack [GroupBy], candidates: [af:AggregateFunction keys:List -- DataExpr], [TimeSeriesExpr keys:List -- TimeSeriesExpr]</td>
 </tr></tbody></table>
