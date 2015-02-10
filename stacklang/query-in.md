@@ -8,31 +8,31 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 
 ## Examples
 
-### `a,(,b,c,d,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,sps,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a</td>
+<td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>List(b, c, d)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/08833d30.png"/></td>
+<td>List(sps)</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1221cd8e.png"/></td>
 </tr></tbody></table>
 
 
-### `a,(,b,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,requestsPerSecond,sps,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a</td>
+<td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>List(b)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2955d7a8.png"/></td>
+<td>List(requestsPerSecond, sps)</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/9572907d.png"/></td>
 </tr></tbody></table>
 
 
-### `a,(,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a</td>
+<td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
@@ -41,12 +41,12 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr></tbody></table>
 
 
-### `ERROR:a,b,:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,sps,:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>a</td>
+<td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>b</td>
+<td>sps</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]</td>
 </tr></tbody></table>

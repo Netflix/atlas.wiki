@@ -19,14 +19,14 @@ Query expression that matches time series with `tags[k] >= v`.
 </tr></tbody></table>
 
 
-### `name,sps,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `nf.node,silverlight-003e,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td>name</td>
+<td>nf.node</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>sps</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/63a3d486.png"/></td>
+<td>silverlight-003e</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/16c18407.png"/></td>
 </tr></tbody></table>
 
 

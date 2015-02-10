@@ -22,14 +22,25 @@ avoided.
 </tr></tbody></table>
 
 
-### `name,sps,:re`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,DiscoveryStatus_.*_UP,:re`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>sps</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a0499912.png"/></td>
+<td>DiscoveryStatus_.*_UP</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e05fb037.png"/></td>
+</tr></tbody></table>
+
+
+### `name,discoverystatus_.*_up,:re`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>2</td>
+<td>name</td>
+<td></td>
+</tr><tr>
+<td>1</td>
+<td>discoverystatus_.*_up</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/bf90c993.png"/></td>
 </tr></tbody></table>
 
 

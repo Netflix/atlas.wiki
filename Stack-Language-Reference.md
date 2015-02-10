@@ -1011,13 +1011,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:eq
+Expr: nf.node,silverlight-003e,:eq
 
  In:
-    2. name
-    1. sps
+    2. nf.node
+    1. silverlight-003e
 Out:
-    1. name,sps,:eq
+    1. nf.node,silverlight-003e,:eq
 ```
 
 ```
@@ -1241,13 +1241,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:ge
+Expr: nf.node,silverlight-003e,:ge
 
  In:
-    2. name
-    1. sps
+    2. nf.node
+    1. silverlight-003e
 Out:
-    1. name,sps,:ge
+    1. nf.node,silverlight-003e,:ge
 ```
 
 ```
@@ -1324,13 +1324,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:gt
+Expr: nf.node,silverlight-003e,:gt
 
  In:
-    2. name
-    1. sps
+    2. nf.node
+    1. silverlight-003e
 Out:
-    1. name,sps,:gt
+    1. nf.node,silverlight-003e,:gt
 ```
 
 ```
@@ -1415,41 +1415,41 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 **Examples**
 
 ```
-Expr: a,(,b,c,d,),:in
+Expr: name,(,sps,),:in
 
  In:
-    2. a
-    1. List(b, c, d)
+    2. name
+    1. List(sps)
 Out:
-    1. a,(,b,c,d,),:in
+    1. name,sps,:eq
 ```
 
 ```
-Expr: a,(,b,),:in
+Expr: name,(,requestsPerSecond,sps,),:in
 
  In:
-    2. a
-    1. List(b)
+    2. name
+    1. List(requestsPerSecond, sps)
 Out:
-    1. a,b,:eq
+    1. name,(,requestsPerSecond,sps,),:in
 ```
 
 ```
-Expr: a,(,),:in
+Expr: name,(,),:in
 
  In:
-    2. a
+    2. name
     1. List()
 Out:
     1. :false
 ```
 
 ```
-Expr: a,b,:in
+Expr: name,sps,:in
 
  In:
-    2. a
-    1. b
+    2. name
+    1. sps
 Out:
 IllegalStateException: no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]
 ```
@@ -1490,13 +1490,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:le
+Expr: nf.node,silverlight-003e,:le
 
  In:
-    2. name
-    1. sps
+    2. nf.node
+    1. silverlight-003e
 Out:
-    1. name,sps,:le
+    1. nf.node,silverlight-003e,:le
 ```
 
 ```
@@ -1636,13 +1636,13 @@ Out:
 ```
 
 ```
-Expr: name,sps,:lt
+Expr: nf.node,silverlight-003e,:lt
 
  In:
-    2. name
-    1. sps
+    2. nf.node
+    1. silverlight-003e
 Out:
-    1. name,sps,:lt
+    1. nf.node,silverlight-003e,:lt
 ```
 
 ```
@@ -2137,13 +2137,23 @@ Out:
 ```
 
 ```
-Expr: name,sps,:re
+Expr: name,DiscoveryStatus_.*_UP,:re
 
  In:
     2. name
-    1. sps
+    1. DiscoveryStatus_.*_UP
 Out:
-    1. name,sps,:re
+    1. name,DiscoveryStatus_.*_UP,:re
+```
+
+```
+Expr: name,discoverystatus_.*_up,:re
+
+ In:
+    2. name
+    1. discoverystatus_.*_up
+Out:
+    1. name,discoverystatus_.*_up,:re
 ```
 
 ```
@@ -2177,13 +2187,23 @@ Out:
 ```
 
 ```
-Expr: name,sps,:reic
+Expr: name,DiscoveryStatus_.*_UP,:reic
 
  In:
     2. name
-    1. sps
+    1. DiscoveryStatus_.*_UP
 Out:
-    1. name,sps,:reic
+    1. name,DiscoveryStatus_.*_UP,:reic
+```
+
+```
+Expr: name,discoverystatus_.*_up,:reic
+
+ In:
+    2. name
+    1. discoverystatus_.*_up
+Out:
+    1. name,discoverystatus_.*_up,:reic
 ```
 
 ```
