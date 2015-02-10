@@ -2206,14 +2206,13 @@ Number of occurrences.
 **Examples**
 
 ```
-Expr: :random,0.4.:gt,5,:rolling-count
+Expr: :random,0.4,:gt,5,:rolling-count
 
  In:
-    3. :random
-    2. 0.4.:gt
+    2. :random,0.4,:const,:gt
     1. 5
 Out:
-IllegalStateException: no matches for word ':rolling-count' with stack [Random$,String,String], candidates: [TimeSeriesExpr n:Int -- TimeSeriesExpr]
+    1. :random,0.4,:const,:gt,5,:rolling-count
 ```
 
 ## rot
