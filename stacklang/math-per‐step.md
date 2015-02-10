@@ -13,19 +13,19 @@ interval.
 ### `0,:per-step`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c6cee695.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/afda2524.png"/></td>
 <s/tr></tbody></table>
 
 
 ### `64,:per-step`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>64</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/58a959cf.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/14f8800e.png"/></td>
 <s/tr></tbody></table>
 
 
 ### `-64,:per-step`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>-64</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/bf6edab6.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/858c9d31.png"/></td>
 <s/tr></tbody></table>

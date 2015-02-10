@@ -18,7 +18,7 @@ possible.
 <s/tr><tr>
 <td>1</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6c545c1e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a2cb11dc.png"/></td>
 <s/tr></tbody></table>
 
 
@@ -29,7 +29,7 @@ possible.
 <s/tr><tr>
 <td>1</td>
 <td>discoverystatus_(Up|Down)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/78f94a06.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d2004f37.png"/></td>
 <s/tr></tbody></table>
 
 

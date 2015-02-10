@@ -15,7 +15,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 <s/tr><tr>
 <td>1</td>
 <td>List(sps)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b59266d.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b665167.png"/></td>
 <s/tr></tbody></table>
 
 
@@ -26,7 +26,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 <s/tr><tr>
 <td>1</td>
 <td>List(requestsPerSecond, sps)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a01609eb.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2435cf24.png"/></td>
 <s/tr></tbody></table>
 
 
@@ -37,7 +37,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 <s/tr><tr>
 <td>1</td>
 <td>List()</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4a2145bb.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b55b6dde.png"/></td>
 <s/tr></tbody></table>
 
 

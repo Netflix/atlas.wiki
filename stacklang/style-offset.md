@@ -14,10 +14,10 @@ each shift value in the list.
 
 ### `name,sps,:eq,:sum,(,0h,1d,1w,),:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b59266d.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b665167.png"/></td>
 <td></td>
 <s/tr><tr>
 <td>1</td>
 <td>List(0h, 1d, 1w)</td>
-<td>name,sps,:eq,:sum,(,0h,1d,1w,),:offset</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5e73c6e6.png"/></td>
 <s/tr></tbody></table>

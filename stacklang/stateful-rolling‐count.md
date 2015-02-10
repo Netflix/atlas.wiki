@@ -10,10 +10,10 @@ Number of occurrences.
 
 ### `:random,0.4,:gt,5,:rolling-count`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6041f56a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c3c12b1a.png"/></td>
 <td></td>
 <s/tr><tr>
 <td>1</td>
 <td>5</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/25bbbb74.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/dd4fa6eb.png"/></td>
 <s/tr></tbody></table>

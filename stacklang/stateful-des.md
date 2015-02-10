@@ -10,7 +10,7 @@
 
 ### `name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:des`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5121bc1a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e4fa880e.png"/></td>
 <td></td>
 <s/tr><tr>
 <td>3</td>
@@ -23,5 +23,5 @@
 <s/tr><tr>
 <td>1</td>
 <td>0.5</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a09cc67c.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2fd03f98.png"/></td>
 <s/tr></tbody></table>

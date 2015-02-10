@@ -18,7 +18,7 @@ avoided.
 <s/tr><tr>
 <td>1</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/23a5a91c.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/bd2311f3.png"/></td>
 <s/tr></tbody></table>
 
 
@@ -29,7 +29,7 @@ avoided.
 <s/tr><tr>
 <td>1</td>
 <td>discoverystatus_(Up|Down)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7f004b9a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e04c4d58.png"/></td>
 <s/tr></tbody></table>
 
 
