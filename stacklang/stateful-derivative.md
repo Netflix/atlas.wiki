@@ -9,8 +9,15 @@ time series.
 
 ## Examples
 
-### `a,b,:eq,:sum,:derivative`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `1,:derivative`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8f54dadf.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/06d6a5ec.png"/></td>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1fd9b635.png"/></td>
+<s/tr></tbody></table>
+
+
+### `1,:integral,:derivative`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6d4edafc.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/516e8f9f.png"/></td>
 <s/tr></tbody></table>

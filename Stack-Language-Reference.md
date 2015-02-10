@@ -702,12 +702,21 @@ time series.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:derivative
+Expr: 1,:derivative
 
  In:
-    1. a,b,:eq,:sum
+    1. 1
 Out:
-    1. a,b,:eq,:sum,:derivative
+    1. 1.0,:const,:derivative
+```
+
+```
+Expr: 1,:integral,:derivative
+
+ In:
+    1. 1.0,:const,:integral
+Out:
+    1. 1.0,:const,:integral,:derivative
 ```
 
 ## des
@@ -719,15 +728,15 @@ Out:
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,5,0.1,0.5,:des
+Expr: name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:des
 
  In:
-    4. a,b,:eq,:sum
+    4. name,requestsPerSecond,:eq,:sum
     3. 5
     2. 0.1
     1. 0.5
 Out:
-    1. a,b,:eq,:sum,5,0.1,0.5,:des
+    1. name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:des
 ```
 
 ## des-epic-signal
@@ -1447,12 +1456,21 @@ Sum the values across the evaluation context.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:integral
+Expr: 1,:integral
 
  In:
-    1. a,b,:eq,:sum
+    1. 1
 Out:
-    1. a,b,:eq,:sum,:integral
+    1. 1.0,:const,:integral
+```
+
+```
+Expr: name,requestsPerSecond,:eq,:sum,:per-step,:integral
+
+ In:
+    1. name,requestsPerSecond,:eq,:sum,:per-step
+Out:
+    1. name,requestsPerSecond,:eq,:sum,:per-step,:integral
 ```
 
 ## le
@@ -2188,13 +2206,14 @@ Number of occurrences.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,5,:rolling-count
+Expr: :random,0.4.:gt,5,:rolling-count
 
  In:
-    2. a,b,:eq,:sum
+    3. :random
+    2. 0.4.:gt
     1. 5
 Out:
-    1. a,b,:eq,:sum,5,:rolling-count
+IllegalStateException: no matches for word ':rolling-count' with stack [Random$,String,String], candidates: [TimeSeriesExpr n:Int -- TimeSeriesExpr]
 ```
 
 ## rot
@@ -2645,23 +2664,23 @@ Moving average.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,PT5M,:trend
+Expr: :random,PT5M,:trend
 
  In:
-    2. a,b,:eq,:sum
+    2. :random
     1. PT5M
 Out:
-    1. a,b,:eq,:sum,PT5M,:trend
+    1. :random,PT5M,:trend
 ```
 
 ```
-Expr: a,b,:eq,:sum,5m,:trend
+Expr: :random,20m,:trend
 
  In:
-    2. a,b,:eq,:sum
-    1. 5m
+    2. :random
+    1. 20m
 Out:
-    1. a,b,:eq,:sum,PT5M,:trend
+    1. :random,PT20M,:trend
 ```
 
 ## true

@@ -8,12 +8,16 @@ Number of occurrences.
 
 ## Examples
 
-### `a,b,:eq,:sum,5,:rolling-count`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `:random,0.4.:gt,5,:rolling-count`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>3</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/82eb9ee0.png"/></td>
+<td></td>
+<s/tr><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8f54dadf.png"/></td>
+<td>0.4.:gt</td>
 <td></td>
 <s/tr><tr>
 <td>1</td>
 <td>5</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d536c91a.png"/></td>
+<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':rolling-count' with stack [Random$,String,String], candidates: [TimeSeriesExpr n:Int -- TimeSeriesExpr]</td>
 <s/tr></tbody></table>
