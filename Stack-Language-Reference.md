@@ -1359,6 +1359,24 @@ Out:
 ```
 
 ```
+Expr: name,:has
+
+ In:
+    1. name
+Out:
+    1. name,:has
+```
+
+```
+Expr: type,:has
+
+ In:
+    1. type
+Out:
+    1. type,:has
+```
+
+```
 Expr: ,:has
 
  In:
