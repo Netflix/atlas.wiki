@@ -8,7 +8,7 @@ Shorthand equivalent to writing: `:over,:over`
 
 ## Examples
 
-|`a,b,:2over`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:2over`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>4</td>
 <td></td>
 <td>a</td>

@@ -8,7 +8,7 @@ Shorthand equivalent to writing: `:get,:call`
 
 ## Examples
 
-|`duplicate,(,:dup,),:set,a,duplicate,:fcall`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `duplicate,(,:dup,),:set,a,duplicate,:fcall`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td>a</td>

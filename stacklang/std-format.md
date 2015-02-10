@@ -9,7 +9,7 @@ Format a string using a printf [style pattern]
 
 ## Examples
 
-|`foo%s,(,bar,),:format`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `foo%s,(,bar,),:format`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>foo%s</td>
 <td></td>

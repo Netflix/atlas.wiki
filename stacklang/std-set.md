@@ -8,7 +8,7 @@ Set the value of a variable.
 
 ## Examples
 
-|`k,v,:set`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `k,v,:set`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>k</td>
 <td></td>

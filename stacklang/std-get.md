@@ -8,7 +8,7 @@ Get the value of a variable and push it on the stack.
 
 ## Examples
 
-|`k,v,:set,k,:get`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `k,v,:set,k,:get`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>k</td>
 <td>v</td>

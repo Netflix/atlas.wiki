@@ -8,7 +8,7 @@ Create a new list by applying a function to all elements of a list.
 
 ## Examples
 
-|`(,a%s,b%s,),(,(,.netflix.com,),:format,),:map`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `(,a%s,b%s,),(,(,.netflix.com,),:format,),:map`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>List(a%s, b%s)</td>
 <td></td>

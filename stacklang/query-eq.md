@@ -8,7 +8,7 @@ Query expression that matches time series with `tags[k] == v`.
 
 ## Examples
 
-|`a,b,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -19,7 +19,7 @@ Query expression that matches time series with `tags[k] == v`.
 </tr></tbody></table>
 
 
-|`ERROR:a,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:a,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]</td>

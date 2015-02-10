@@ -8,7 +8,7 @@ Rotate the stack so that the item at the bottom is now at the top.
 
 ## Examples
 
-|`a,b,c,d,:rot`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,c,d,:rot`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>4</td>
 <td>a</td>
 <td>b</td>
