@@ -2137,23 +2137,23 @@ Out:
 ```
 
 ```
-Expr: name,DiscoveryStatus_.*_UP,:re
+Expr: name,DiscoveryStatus_(UP|DOWN),:re
 
  In:
     2. name
-    1. DiscoveryStatus_.*_UP
+    1. DiscoveryStatus_(UP|DOWN)
 Out:
-    1. name,DiscoveryStatus_.*_UP,:re
+    1. name,DiscoveryStatus_(UP|DOWN),:re
 ```
 
 ```
-Expr: name,discoverystatus_.*_up,:re
+Expr: name,discoverystatus_(Up|Down),:re
 
  In:
     2. name
-    1. discoverystatus_.*_up
+    1. discoverystatus_(Up|Down)
 Out:
-    1. name,discoverystatus_.*_up,:re
+    1. name,discoverystatus_(Up|Down),:re
 ```
 
 ```
@@ -2187,23 +2187,23 @@ Out:
 ```
 
 ```
-Expr: name,DiscoveryStatus_.*_UP,:reic
+Expr: name,DiscoveryStatus_(UP|DOWN),:reic
 
  In:
     2. name
-    1. DiscoveryStatus_.*_UP
+    1. DiscoveryStatus_(UP|DOWN)
 Out:
-    1. name,DiscoveryStatus_.*_UP,:reic
+    1. name,DiscoveryStatus_(UP|DOWN),:reic
 ```
 
 ```
-Expr: name,discoverystatus_.*_up,:reic
+Expr: name,discoverystatus_(Up|Down),:reic
 
  In:
     2. name
-    1. discoverystatus_.*_up
+    1. discoverystatus_(Up|Down)
 Out:
-    1. name,discoverystatus_.*_up,:reic
+    1. name,discoverystatus_(Up|Down),:reic
 ```
 
 ```

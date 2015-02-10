@@ -22,25 +22,25 @@ possible.
 </tr></tbody></table>
 
 
-### `name,DiscoveryStatus_.*_UP,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,DiscoveryStatus_(UP|DOWN),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>DiscoveryStatus_.*_UP</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b397f12f.png"/></td>
+<td>DiscoveryStatus_(UP|DOWN)</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b808555e.png"/></td>
 </tr></tbody></table>
 
 
-### `name,discoverystatus_.*_up,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,discoverystatus_(Up|Down),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>name</td>
 <td></td>
 </tr><tr>
 <td>1</td>
-<td>discoverystatus_.*_up</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/732d00bc.png"/></td>
+<td>discoverystatus_(Up|Down)</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/46ae368b.png"/></td>
 </tr></tbody></table>
 
 
