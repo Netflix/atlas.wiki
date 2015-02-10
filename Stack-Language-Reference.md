@@ -114,17 +114,17 @@ Out:
 Fetch all time series that match the query.
 
 > :warning: This operation is primarily intended for debugging and can have strange
-behaviour when used with rollups. Most users should use [:by](#by) instead.
+behaviour when used with rollups. Most users should use [:by](data-by) instead.
 
 **Examples**
 
 ```
-Expr: a,b,:eq,:all
+Expr: name,sps,:eq,:all
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:all
+    1. name,sps,:eq,:all
 ```
 
 ## alpha
@@ -301,23 +301,32 @@ Compute a set of time series matching the query and grouped by the specified key
 **Examples**
 
 ```
-Expr: a,b,:eq,(,name,),:by
+Expr: name,sps,:eq,(,name,),:by
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. List(name)
 Out:
-    1. a,b,:eq,:sum,(,name,),:by
+    1. name,sps,:eq,:sum,(,name,),:by
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by
+Expr: name,sps,:eq,:max,(,nf.cluster,),:by
 
  In:
-    2. a,b,:eq,:max
-    1. List(name)
+    2. name,sps,:eq,:max
+    1. List(nf.cluster)
 Out:
-    1. a,b,:eq,:max,(,name,),:by
+    1. name,sps,:eq,:max,(,nf.cluster,),:by
+```
+
+```
+Expr: name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by,:by
+
+ In:
+    1. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,(,nf.asg,nf.zone,),:by
+Out:
+IllegalStateException: no matches for word ':by' with stack [GroupBy], candidates: [af:AggregateFunction keys:List -- DataExpr], [TimeSeriesExpr keys:List -- TimeSeriesExpr]
 ```
 
 ## by
@@ -364,48 +373,48 @@ Consolidate using the average of the primary datapoints.
 **Examples**
 
 ```
-Expr: a,b,:eq,:cf-avg
+Expr: name,sps,:eq,:cf-avg
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ```
-Expr: a,b,:eq,:min,:cf-avg
+Expr: name,sps,:eq,:min,:cf-avg
 
  In:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 Out:
-    1. a,b,:eq,:min,:cf-avg
+    1. name,sps,:eq,:min,:cf-avg
 ```
 
 ```
-Expr: a,b,:eq,:max,:cf-avg
+Expr: name,sps,:eq,:max,:cf-avg
 
  In:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 Out:
-    1. a,b,:eq,:max,:cf-avg
+    1. name,sps,:eq,:max,:cf-avg
 ```
 
 ```
-Expr: a,b,:eq,:sum,:cf-avg
+Expr: name,sps,:eq,:sum,:cf-avg
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ```
-Expr: a,b,:eq,:count,:cf-avg
+Expr: name,sps,:eq,:count,:cf-avg
 
  In:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 Out:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 ```
 
 ## cf-max
@@ -417,48 +426,48 @@ Consolidate using the maximum of the primary datapoints.
 **Examples**
 
 ```
-Expr: a,b,:eq,:cf-max
+Expr: name,sps,:eq,:cf-max
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum,:cf-max
+    1. name,sps,:eq,:sum,:cf-max
 ```
 
 ```
-Expr: a,b,:eq,:min,:cf-max
+Expr: name,sps,:eq,:min,:cf-max
 
  In:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 Out:
-    1. a,b,:eq,:min,:cf-max
+    1. name,sps,:eq,:min,:cf-max
 ```
 
 ```
-Expr: a,b,:eq,:max,:cf-max
+Expr: name,sps,:eq,:max,:cf-max
 
  In:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 Out:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 ```
 
 ```
-Expr: a,b,:eq,:sum,:cf-max
+Expr: name,sps,:eq,:sum,:cf-max
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:cf-max
+    1. name,sps,:eq,:sum,:cf-max
 ```
 
 ```
-Expr: a,b,:eq,:count,:cf-max
+Expr: name,sps,:eq,:count,:cf-max
 
  In:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 Out:
-    1. a,b,:eq,:count,:cf-max
+    1. name,sps,:eq,:count,:cf-max
 ```
 
 ## cf-min
@@ -470,48 +479,48 @@ Consolidate using the minimum of the primary datapoints.
 **Examples**
 
 ```
-Expr: a,b,:eq,:cf-min
+Expr: name,sps,:eq,:cf-min
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum,:cf-min
+    1. name,sps,:eq,:sum,:cf-min
 ```
 
 ```
-Expr: a,b,:eq,:min,:cf-min
+Expr: name,sps,:eq,:min,:cf-min
 
  In:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 Out:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 ```
 
 ```
-Expr: a,b,:eq,:max,:cf-min
+Expr: name,sps,:eq,:max,:cf-min
 
  In:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 Out:
-    1. a,b,:eq,:max,:cf-min
+    1. name,sps,:eq,:max,:cf-min
 ```
 
 ```
-Expr: a,b,:eq,:sum,:cf-min
+Expr: name,sps,:eq,:sum,:cf-min
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:cf-min
+    1. name,sps,:eq,:sum,:cf-min
 ```
 
 ```
-Expr: a,b,:eq,:count,:cf-min
+Expr: name,sps,:eq,:count,:cf-min
 
  In:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 Out:
-    1. a,b,:eq,:count,:cf-min
+    1. name,sps,:eq,:count,:cf-min
 ```
 
 ## cf-sum
@@ -523,48 +532,48 @@ Consolidate using the sum of the primary datapoints.
 **Examples**
 
 ```
-Expr: a,b,:eq,:cf-sum
+Expr: name,sps,:eq,:cf-sum
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum,:cf-sum
+    1. name,sps,:eq,:sum,:cf-sum
 ```
 
 ```
-Expr: a,b,:eq,:min,:cf-sum
+Expr: name,sps,:eq,:min,:cf-sum
 
  In:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 Out:
-    1. a,b,:eq,:min,:cf-sum
+    1. name,sps,:eq,:min,:cf-sum
 ```
 
 ```
-Expr: a,b,:eq,:max,:cf-sum
+Expr: name,sps,:eq,:max,:cf-sum
 
  In:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 Out:
-    1. a,b,:eq,:max,:cf-sum
+    1. name,sps,:eq,:max,:cf-sum
 ```
 
 ```
-Expr: a,b,:eq,:sum,:cf-sum
+Expr: name,sps,:eq,:sum,:cf-sum
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:cf-sum
+    1. name,sps,:eq,:sum,:cf-sum
 ```
 
 ```
-Expr: a,b,:eq,:count,:cf-sum
+Expr: name,sps,:eq,:count,:cf-sum
 
  In:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 Out:
-    1. a,b,:eq,:count,:cf-sum
+    1. name,sps,:eq,:count,:cf-sum
 ```
 
 ## clear
@@ -647,12 +656,12 @@ interval.
 **Examples**
 
 ```
-Expr: a,b,:eq,:count
+Expr: name,sps,:eq,:count
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:count
+    1. name,sps,:eq,:count
 ```
 
 ## count
@@ -1660,12 +1669,12 @@ Compute the sum of all the time series that match the query.
 **Examples**
 
 ```
-Expr: a,b,:eq,:max
+Expr: name,sps,:eq,:max
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 ```
 
 ## max
@@ -1703,12 +1712,12 @@ Compute the min of all the time series that match the query.
 **Examples**
 
 ```
-Expr: a,b,:eq,:min
+Expr: name,sps,:eq,:min
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:min
+    1. name,sps,:eq,:min
 ```
 
 ## min
@@ -1838,23 +1847,23 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 **Examples**
 
 ```
-Expr: a,b,:eq,(,name,),:by,1w,:offset
+Expr: name,sps,:eq,(,name,),:by,1w,:offset
 
  In:
-    2. a,b,:eq,:sum,(,name,),:by
+    2. name,sps,:eq,:sum,(,name,),:by
     1. 1w
 Out:
-    1. a,b,:eq,:sum,PT168H,:offset,(,name,),:by,PT168H,:offset
+    1. name,sps,:eq,:sum,PT168H,:offset,(,name,),:by,PT168H,:offset
 ```
 
 ```
-Expr: a,b,:eq,:max,PT1H,:offset
+Expr: name,sps,:eq,:max,PT1H,:offset
 
  In:
-    2. a,b,:eq,:max
+    2. name,sps,:eq,:max
     1. PT1H
 Out:
-    1. a,b,:eq,:max,PT1H,:offset
+    1. name,sps,:eq,:max,PT1H,:offset
 ```
 
 ## offset
@@ -2480,12 +2489,12 @@ Compute the sum of all the time series that match the query.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum
+Expr: name,sps,:eq,:sum
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ## sum

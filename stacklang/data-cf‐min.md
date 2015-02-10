@@ -6,34 +6,34 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/13976c58.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1221cd8e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e569a684.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f59dae9a.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f59dae9a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0bf783c2.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0bf783c2.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0431e3b5.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f4906df4.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cc897497.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/bcdbc064.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/13976c58.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1221cd8e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e569a684.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cca3c9c5.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a22fa50d.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/70f59425.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e833d2b1.png"/></td>
 </tr></tbody></table>

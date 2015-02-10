@@ -7,21 +7,21 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/ab4e045c.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/3458da70.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
 <td>1w</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fd04efb7.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/45a31e15.png"/></td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0431e3b5.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cc897497.png"/></td>
 <td></td>
 </tr><tr>
 <td>1</td>
 <td>PT1H</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7d93785e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6ebd3ca9.png"/></td>
 </tr></tbody></table>
