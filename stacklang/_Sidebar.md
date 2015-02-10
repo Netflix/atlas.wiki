@@ -49,7 +49,6 @@
 * [cf-max](data-cf‐max)
 
 **math**
-* [avg](math-avg)
 * [by](math-by)
 * [const](math-const)
 * [random](math-random)
@@ -81,3 +80,15 @@
 * [pct](math-pct)
 * [dist-avg](math-dist‐avg)
 * [dist-stddev](math-dist‐stddev)
+
+**stateful**
+* [rolling-count](stateful-rolling‐count)
+* [des](stateful-des)
+* [trend](stateful-trend)
+* [integral](stateful-integral)
+* [derivative](stateful-derivative)
+* [des-simple](stateful-des‐simple)
+* [des-fast](stateful-des‐fast)
+* [des-slower](stateful-des‐slower)
+* [des-slow](stateful-des‐slow)
+* [des-epic-signal](stateful-des‐epic‐signal)

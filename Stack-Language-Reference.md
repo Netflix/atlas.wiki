@@ -242,23 +242,6 @@ Out:
 
 ## avg
 
-**Signature:** `Query -- TimeSeriesExpr`
-
-Shorthand for `:dup,:sum,:swap,:count,:div`.
-
-**Examples**
-
-```
-Expr: name,sps,:eq,:avg
-
- In:
-    1. name,sps,:eq
-Out:
-    1. name,sps,:eq,:sum,name,sps,:eq,:count,:div
-```
-
-## avg
-
 **Signature:** `? -- ?`
 
 Shorthand equivalent to writing: `:dup,:sum,:swap,:count,:div`
