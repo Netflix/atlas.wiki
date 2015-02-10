@@ -4,37 +4,16 @@ The width of the stroke used when drawing the line.
 
 **Examples**
 
-<table>
-  <thead>
-    <th>Pos</th>
-    <th>Input</th>
-    <th>Output</th>
-  <thead>
-  <tbody>
-    <tr>
-      <td>2</td>
-      <td>
-```scala
+| Pos  | Input      | Output     | 
+|------|------------|------------|
+| 2    | ```wiki.script
 graph.image("a,b,:eq,:sum,(,name,),:by", false)
-```
-     </td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>
-```scala
+``` | |
+| 1    | ```wiki.script
 graph.image("2", false)
-```
-      </td>
-      <td>
-```scala
+``` | ```wiki.script
 graph.image("a,b,:eq,:sum,(,name,),:by,2,:lw", false)
-```
-      </td>
-    </tr>
-  </tbody>
-</table>
+``` |
 
 | Pos  | Input      | Output     | 
 |------|------------|------------|
