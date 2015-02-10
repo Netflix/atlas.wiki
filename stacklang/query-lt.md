@@ -11,7 +11,7 @@ Query expression that matches time series with `tags[k] < v`.
 </tr><tr>
 <td>1</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/c5334fdc.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c5334fdc.png"/></td>
 </tr></tbody></table>
 
 

@@ -14,7 +14,7 @@ avoided.
 </tr><tr>
 <td>1</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/3ab95fb9.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3ab95fb9.png"/></td>
 </tr></tbody></table>
 
 

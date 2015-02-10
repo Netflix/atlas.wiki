@@ -11,7 +11,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr><tr>
 <td>1</td>
 <td>List(b, c, d)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/08833d30.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/08833d30.png"/></td>
 </tr></tbody></table>
 
 
@@ -22,7 +22,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr><tr>
 <td>1</td>
 <td>List(b)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2955d7a8.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2955d7a8.png"/></td>
 </tr></tbody></table>
 
 
@@ -33,7 +33,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr><tr>
 <td>1</td>
 <td>List()</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7e5ee826.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7e5ee826.png"/></td>
 </tr></tbody></table>
 
 
