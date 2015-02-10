@@ -1,10 +1,14 @@
-**Signature:** `a -- `
+## Signature
+
+`a -- `
+
+## Summary
 
 Remove the item on the top of the stack.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,c,:drop`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>3</td>
 <td>a</td>
 <td></td>
@@ -19,7 +23,7 @@ Remove the item on the top of the stack.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`ERROR:,:drop`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td></td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':drop' with stack [], candidates: [a -- ]</td>

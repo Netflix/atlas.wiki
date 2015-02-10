@@ -1,11 +1,15 @@
-**Signature:** `pattern:String args:List -- str:String`
+## Signature
+
+`pattern:String args:List -- str:String`
+
+## Summary
 
 Format a string using a printf [style pattern]
 (https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html).
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`foo%s,(,bar,),:format`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>foo%s</td>
 <td></td>

@@ -1,10 +1,14 @@
-**Signature:** `a b -- a b a`
+## Signature
+
+`a b -- a b a`
+
+## Summary
 
 Copy the item in the second position on the stack to the top.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,:over`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>3</td>
 <td></td>
 <td>a</td>

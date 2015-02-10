@@ -1,13 +1,17 @@
-**Signature:** `k:String v:String -- Query`
+## Signature
+
+`k:String v:String -- Query`
+
+## Summary
 
 Query expression that matches time series with `tags[k] =~ /^v/i`.
 
 > :warning: This operation requires a full scan and should be avoided it at all
 possible.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -18,7 +22,7 @@ possible.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`ERROR:a,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]</td>

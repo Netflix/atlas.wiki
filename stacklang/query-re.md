@@ -1,13 +1,17 @@
-**Signature:** `k:String v:String -- Query`
+## Signature
+
+`k:String v:String -- Query`
+
+## Summary
 
 Query expression that matches time series with `tags[k] =~ /^v/`.
 
 > :warning: Regular expressions without a clear prefix force a full scan and should be
 avoided.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,:re`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -18,7 +22,7 @@ avoided.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`ERROR:a,:re`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':re' with stack [String], candidates: [k:String v:String -- Query]</td>

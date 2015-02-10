@@ -1,10 +1,14 @@
-**Signature:** `* -- List(*)`
+## Signature
+
+`* -- List(*)`
+
+## Summary
 
 Pop all items off the stack and push them as a list.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,:list`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -15,7 +19,7 @@ Pop all items off the stack and push them as a list.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`,:list`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td></td>
 <td>List()</td>

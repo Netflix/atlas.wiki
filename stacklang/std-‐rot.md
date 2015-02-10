@@ -1,10 +1,14 @@
-**Signature:** `* a b -- b * a`
+## Signature
+
+`* a b -- b * a`
+
+## Summary
 
 Rotate the stack so that the item at the top is now at the bottom.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,c,d,:-rot`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>4</td>
 <td>a</td>
 <td>d</td>

@@ -1,10 +1,14 @@
-**Signature:** `k:String vs:List -- Query`
+## Signature
+
+`k:String vs:List -- Query`
+
+## Summary
 
 Query expression that matches time series with `vs.contains(tags[k])`.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,(,b,c,d,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -15,7 +19,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,(,b,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -26,7 +30,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,(,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
@@ -37,7 +41,7 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 </tr></tbody></table>
 
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`ERROR:a,b,:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>

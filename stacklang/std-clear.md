@@ -1,10 +1,14 @@
-**Signature:** `* -- <empty>`
+## Signature
+
+`* -- <empty>`
+
+## Summary
 
 Remove all items from the stack.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,c,:clear`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>3</td>
 <td>a</td>
 <td></td>

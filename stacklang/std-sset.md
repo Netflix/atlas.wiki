@@ -1,10 +1,14 @@
-**Signature:** `? -- ?`
+## Signature
+
+`? -- ?`
+
+## Summary
 
 Shorthand equivalent to writing: `:swap,:set`
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`a,b,:sset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>a</td>
 <td></td>

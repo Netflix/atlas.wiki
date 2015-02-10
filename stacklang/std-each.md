@@ -1,10 +1,14 @@
-**Signature:** `items:List f:List -- f(items[0]) ... f(items[N])`
+## Signature
+
+`items:List f:List -- f(items[0]) ... f(items[N])`
+
+## Summary
 
 For each item in a list push it on the stack and apply a function.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`(,a,b,),(,:dup,),:each`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>4</td>
 <td></td>
 <td>b</td>

@@ -1,10 +1,14 @@
-**Signature:** `k v -- `
+## Signature
+
+`k v -- `
+
+## Summary
 
 Set the value of a variable.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`k,v,:set`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>k</td>
 <td></td>

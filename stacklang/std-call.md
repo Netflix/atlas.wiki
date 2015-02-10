@@ -1,10 +1,14 @@
-**Signature:** `? List -- ?`
+## Signature
+
+`? List -- ?`
+
+## Summary
 
 Pop a list off the stack and execute it as a program.
 
-**Examples**
+## Examples
 
-<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+|`(,a,),:call`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>List(a)</td>
 <td>a</td>
