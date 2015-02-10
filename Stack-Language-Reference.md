@@ -700,13 +700,13 @@ Recursively AND a common query to all queries in an expression.
 **Examples**
 
 ```
-Expr: name,sps,:eq,42,:add,name,DiscoveryStatus_UP,:eq,:mul,nf.cluster,nccp-silverlight,:eq,:cq
+Expr: name,ssCpuUser,:eq,name,DiscoveryStatus_UP,:eq,:mul,nf.app,alerttest,:eq,:cq
 
  In:
-    2. name,sps,:eq,:sum,42.0,:const,:add,name,DiscoveryStatus_UP,:eq,:sum,:mul
-    1. nf.cluster,nccp-silverlight,:eq
+    2. name,ssCpuUser,:eq,:sum,name,DiscoveryStatus_UP,:eq,:sum,:mul
+    1. nf.app,alerttest,:eq
 Out:
-    1. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,42.0,:const,:add,name,DiscoveryStatus_UP,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,:mul
+    1. name,ssCpuUser,:eq,nf.app,alerttest,:eq,:and,:sum,name,DiscoveryStatus_UP,:eq,nf.app,alerttest,:eq,:and,:sum,:mul
 ```
 
 ## derivative
