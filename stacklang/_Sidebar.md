@@ -1,3 +1,4 @@
+
 **std**
 * [call](std-call)
 * [clear](std-clear)
@@ -16,6 +17,7 @@
 * [2over](std-2over)
 * [fcall](std-fcall)
 * [sset](std-sset)
+
 **query**
 * [true](query-true)
 * [false](query-false)
@@ -31,6 +33,7 @@
 * [and](query-and)
 * [or](query-or)
 * [not](query-not)
+
 **data**
 * [all](data-all)
 * [sum](data-sum)
@@ -43,6 +46,7 @@
 * [cf-sum](data-cf-sum)
 * [cf-min](data-cf-min)
 * [cf-max](data-cf-max)
+
 **math**
 * [avg](math-avg)
 * [by](math-by)
@@ -76,6 +80,7 @@
 * [pct](math-pct)
 * [dist-avg](math-dist-avg)
 * [dist-stddev](math-dist-stddev)
+
 **stateful**
 * [rolling-count](stateful-rolling-count)
 * [des](stateful-des)
@@ -87,6 +92,7 @@
 * [des-slower](stateful-des-slower)
 * [des-slow](stateful-des-slow)
 * [des-epic-signal](stateful-des-epic-signal)
+
 **filter**
 * [stat](filter-stat)
 * [stat-max](filter-stat-max)
@@ -97,6 +103,7 @@
 * [stat-min-mf](filter-stat-min-mf)
 * [stat-max-mf](filter-stat-max-mf)
 * [stat-avg-mf](filter-stat-avg-mf)
+
 **style**
 * [alpha](style-alpha)
 * [color](style-color)
