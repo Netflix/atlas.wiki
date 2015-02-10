@@ -5,19 +5,19 @@ For each item in a list push it on the stack and apply a function.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>List(:dup)</td>
-<td>a</td>
-</tr><tr>
-<td>1</td>
-<td>List(a, b)</td>
-<td>a</td>
-</tr><tr>
-<td>2</td>
+<td>4</td>
 <td></td>
 <td>b</td>
 </tr><tr>
 <td>3</td>
 <td></td>
 <td>b</td>
+</tr><tr>
+<td>2</td>
+<td>List(a, b)</td>
+<td>a</td>
+</tr><tr>
+<td>1</td>
+<td>List(:dup)</td>
+<td>a</td>
 </tr></tbody></table>

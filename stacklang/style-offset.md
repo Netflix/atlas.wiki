@@ -9,11 +9,11 @@ each shift value in the list.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>List(0h, 1d, 1w)</td>
-<td>a,b,:eq,:sum,(,0h,1d,1w,),:offset</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq,:sum</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>List(0h, 1d, 1w)</td>
+<td>a,b,:eq,:sum,(,0h,1d,1w,),:offset</td>
 </tr></tbody></table>

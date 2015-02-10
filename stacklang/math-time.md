@@ -9,14 +9,14 @@ mode can also be one of the [ChronoField values]
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
+<td>1</td>
 <td>hourOfDay</td>
 <td>hourOfDay,:time</td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
+<td>1</td>
 <td>HOUR_OF_DAY</td>
 <td>HOUR_OF_DAY,:time</td>
 </tr></tbody></table>

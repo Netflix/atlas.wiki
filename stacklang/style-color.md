@@ -11,22 +11,22 @@ Set the color for the line. The value should be one of:
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>ff0000</td>
-<td>a,b,:eq,:sum,ff0000,:color</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq,:sum</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>ff0000</td>
+<td>a,b,:eq,:sum,ff0000,:color</td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>f00</td>
-<td>a,b,:eq,:sum,f00,:color</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq,:sum</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>f00</td>
+<td>a,b,:eq,:sum,f00,:color</td>
 </tr></tbody></table>

@@ -6,11 +6,11 @@ Format a string using a printf [style pattern]
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>List(bar)</td>
-<td>foobar</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>foo%s</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>List(bar)</td>
+<td>foobar</td>
 </tr></tbody></table>

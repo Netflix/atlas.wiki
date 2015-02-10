@@ -5,18 +5,18 @@ Query expression that matches time series with `tags[k] == v`.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>b</td>
-<td>a,b,:eq</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>b</td>
+<td>a,b,:eq</td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
+<td>1</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]</td>
 </tr></tbody></table>

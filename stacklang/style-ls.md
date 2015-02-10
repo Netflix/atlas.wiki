@@ -5,11 +5,11 @@ Set the line style. The value should be one of `line`, `area`, `stack`, or `vspa
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>area</td>
-<td>a,b,:eq,:sum,(,name,),:by,area,:ls</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq,:sum,(,name,),:by</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>area</td>
+<td>a,b,:eq,:sum,(,name,),:by,area,:ls</td>
 </tr></tbody></table>

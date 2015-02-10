@@ -33,11 +33,11 @@ call to `stat` on the first expression passed to `filter`.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>max</td>
-<td>a,b,:eq,:sum,max,:stat</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>max</td>
+<td>a,b,:eq,:sum,max,:stat</td>
 </tr></tbody></table>

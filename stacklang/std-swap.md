@@ -5,11 +5,11 @@ Swap the top two items on the stack.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>b</td>
+<td>2</td>
 <td>a</td>
+<td>b</td>
 </tr><tr>
 <td>1</td>
-<td>a</td>
 <td>b</td>
+<td>a</td>
 </tr></tbody></table>

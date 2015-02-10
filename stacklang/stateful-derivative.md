@@ -6,7 +6,7 @@ time series.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
+<td>1</td>
 <td>a,b,:eq,:sum</td>
 <td>a,b,:eq,:sum,:derivative</td>
 </tr></tbody></table>

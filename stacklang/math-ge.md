@@ -6,22 +6,22 @@ Compute a new time series where each interval has the value `(a >= b)` where `a`
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>42</td>
-<td>a,b,:eq,:sum,42.0,:const,:ge</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>42</td>
+<td>a,b,:eq,:sum,42.0,:const,:ge</td>
 </tr></tbody></table>
 
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>a,b,:eq,:max,(,name,),:by</td>
-<td>a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge</td>
-</tr><tr>
-<td>1</td>
+<td>2</td>
 <td>a,b,:eq,:sum</td>
 <td></td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:max,(,name,),:by</td>
+<td>a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge</td>
 </tr></tbody></table>

@@ -6,7 +6,7 @@ interval.
 **Examples**
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
+<td>1</td>
 <td>a,b,:eq</td>
 <td>a,b,:eq,:count</td>
 </tr></tbody></table>
