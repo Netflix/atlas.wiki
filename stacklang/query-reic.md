@@ -15,26 +15,26 @@ possible.
 <td>2</td>
 <td>name</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b808555e.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6c545c1e.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `name,discoverystatus_(Up|Down),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>name</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>discoverystatus_(Up|Down)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/46ae368b.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/78f94a06.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `ERROR:name,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

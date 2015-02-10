@@ -10,32 +10,32 @@ Compute a set of time series matching the query and grouped by the specified key
 
 ### `name,sps,:eq,(,name,),:by`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1221cd8e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b59266d.png"/></td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>List(name)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3458da70.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d5acde30.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `name,sps,:eq,:max,(,nf.cluster,),:by`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cc897497.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4fe342d7.png"/></td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>List(nf.cluster)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f281b9d6.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0617d558.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,(,nf.asg,nf.zone,),:by`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/add63ea1.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b6eda299.png"/></td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>List(nf.asg, nf.zone)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5c6234e7.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1dbc1223.png"/></td>
+<s/tr></tbody></table>

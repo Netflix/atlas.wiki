@@ -12,12 +12,12 @@ Copy the item in the second position on the stack to the top.
 <td>3</td>
 <td></td>
 <td>a</td>
-</tr><tr>
+<s/tr><tr>
 <td>2</td>
 <td>a</td>
 <td>b</td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>b</td>
 <td>a</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

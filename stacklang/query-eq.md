@@ -12,26 +12,26 @@ Query expression that matches time series with `tags[k] == v`.
 <td>2</td>
 <td>a</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2955d7a8.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8f54dadf.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `nf.node,silverlight-003e,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>nf.node</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/33945162.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6ef45b94.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `ERROR:name,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

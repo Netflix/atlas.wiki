@@ -13,8 +13,8 @@ Format a string using a printf [style pattern]
 <td>2</td>
 <td>foo%s</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>List(bar)</td>
 <td>foobar</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

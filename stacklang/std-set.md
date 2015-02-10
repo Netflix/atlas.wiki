@@ -12,8 +12,8 @@ Set the value of a variable.
 <td>2</td>
 <td>k</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>v</td>
 <td></td>
-</tr></tbody></table>
+<s/tr></tbody></table>

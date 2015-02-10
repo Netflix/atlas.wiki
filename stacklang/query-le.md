@@ -12,26 +12,26 @@ Query expression that matches time series with `tags[k] <= v`.
 <td>2</td>
 <td>a</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0675cd24.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/33d9b769.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `nf.node,silverlight-003e,:le`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
 <td>nf.node</td>
 <td></td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/bb631a9c.png"/></td>
-</tr></tbody></table>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/62032080.png"/></td>
+<s/tr></tbody></table>
 
 
 ### `ERROR:name,:le`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>1</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':le' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

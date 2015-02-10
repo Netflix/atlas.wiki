@@ -12,4 +12,4 @@ Get the value of a variable and push it on the stack.
 <td>1</td>
 <td>k</td>
 <td>v</td>
-</tr></tbody></table>
+<s/tr></tbody></table>

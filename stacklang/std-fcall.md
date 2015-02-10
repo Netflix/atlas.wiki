@@ -12,8 +12,8 @@ Shorthand equivalent to writing: `:get,:call`
 <td>2</td>
 <td>a</td>
 <td>a</td>
-</tr><tr>
+<s/tr><tr>
 <td>1</td>
 <td>duplicate</td>
 <td>a</td>
-</tr></tbody></table>
+<s/tr></tbody></table>
