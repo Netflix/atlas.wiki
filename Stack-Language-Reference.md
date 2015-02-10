@@ -1011,10 +1011,20 @@ Out:
 ```
 
 ```
-Expr: a,:eq
+Expr: name,sps,:eq
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:eq
+```
+
+```
+Expr: name,:eq
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]
 ```
@@ -1231,10 +1241,20 @@ Out:
 ```
 
 ```
-Expr: a,:ge
+Expr: name,sps,:ge
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:ge
+```
+
+```
+Expr: name,:ge
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':ge' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
@@ -1304,10 +1324,20 @@ Out:
 ```
 
 ```
-Expr: a,:gt
+Expr: name,sps,:gt
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:gt
+```
+
+```
+Expr: name,:gt
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':gt' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
@@ -1365,15 +1395,6 @@ Expr: name,:has
     1. name
 Out:
     1. name,:has
-```
-
-```
-Expr: type,:has
-
- In:
-    1. type
-Out:
-    1. type,:has
 ```
 
 ```
@@ -1469,10 +1490,20 @@ Out:
 ```
 
 ```
-Expr: a,:le
+Expr: name,sps,:le
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:le
+```
+
+```
+Expr: name,:le
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':le' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
@@ -1605,10 +1636,20 @@ Out:
 ```
 
 ```
-Expr: a,:lt
+Expr: name,sps,:lt
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:lt
+```
+
+```
+Expr: name,:lt
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':lt' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]
 ```
@@ -2096,10 +2137,20 @@ Out:
 ```
 
 ```
-Expr: a,:re
+Expr: name,sps,:re
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:re
+```
+
+```
+Expr: name,:re
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':re' with stack [String], candidates: [k:String v:String -- Query]
 ```
@@ -2126,10 +2177,20 @@ Out:
 ```
 
 ```
-Expr: a,:reic
+Expr: name,sps,:reic
 
  In:
-    1. a
+    2. name
+    1. sps
+Out:
+    1. name,sps,:reic
+```
+
+```
+Expr: name,:reic
+
+ In:
+    1. name
 Out:
 IllegalStateException: no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]
 ```

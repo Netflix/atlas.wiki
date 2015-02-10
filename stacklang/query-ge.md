@@ -19,8 +19,19 @@ Query expression that matches time series with `tags[k] >= v`.
 </tr></tbody></table>
 
 
-### `ERROR:a,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>2</td>
+<td>name</td>
+<td></td>
+</tr><tr>
 <td>1</td>
-<td>a</td>
+<td>sps</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/63a3d486.png"/></td>
+</tr></tbody></table>
+
+
+### `ERROR:name,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>1</td>
+<td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':ge' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>
 </tr></tbody></table>
