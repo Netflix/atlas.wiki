@@ -34,16 +34,3 @@
 * [and](query-and)
 * [or](query-or)
 * [not](query-not)
-
-**data**
-* [all](data-all)
-* [sum](data-sum)
-* [count](data-count)
-* [min](data-min)
-* [max](data-max)
-* [by](data-by)
-* [offset](data-offset)
-* [cf-avg](data-cf‐avg)
-* [cf-sum](data-cf‐sum)
-* [cf-min](data-cf‐min)
-* [cf-max](data-cf‐max)
