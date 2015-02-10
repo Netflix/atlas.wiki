@@ -88,23 +88,23 @@ Compute a new time series where each interval has the value `(a addNaN b)` where
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:add
+Expr: name,sps,:eq,42,:add
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:add
+    1. name,sps,:eq,:sum,42.0,:const,:add
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:add
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:add
 ```
 
 ## all
@@ -204,23 +204,23 @@ Compute a new time series where each interval has the value `(a AND b)` where `a
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:and
+Expr: name,sps,:eq,42,:and
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:and
+    1. name,sps,:eq,:sum,42.0,:const,:and
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:and
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:and
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:and
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:and
 ```
 
 ## area
@@ -249,12 +249,12 @@ Shorthand for `:dup,:sum,:swap,:count,:div`.
 **Examples**
 
 ```
-Expr: a,b,:eq,:avg
+Expr: name,sps,:eq,:avg
 
  In:
-    1. a,b,:eq
+    1. name,sps,:eq
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:count,:div
+    1. name,sps,:eq,:sum,name,sps,:eq,:count,:div
 ```
 
 ## avg
@@ -266,12 +266,12 @@ Shorthand equivalent to writing: `:dup,:sum,:swap,:count,:div`
 **Examples**
 
 ```
-Expr: a,b,:eq,(,name,),:by,:avg
+Expr: name,sps,:eq,(,name,),:by,:avg
 
  In:
-    1. a,b,:eq,:sum,(,name,),:by
+    1. name,sps,:eq,:sum,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:sum,(,name,),:by,:count,:div
+    1. name,sps,:eq,:sum,name,sps,:eq,:sum,(,name,),:by,:count,:div
 ```
 
 ## axis
@@ -339,13 +339,13 @@ Apply a common group by to all aggregation functions in the expression.
 **Examples**
 
 ```
-Expr: a,b,:eq,:avg,(,a,b,),:by
+Expr: name,sps,:eq,:avg,(,nf.cluster,),:by
 
  In:
-    2. a,b,:eq,:sum,a,b,:eq,:count,:div
-    1. List(a, b)
+    2. name,sps,:eq,:sum,name,sps,:eq,:count,:div
+    1. List(nf.cluster)
 Out:
-    1. a,b,:eq,:sum,(,a,b,),:by,a,b,:eq,:count,(,a,b,),:by,:div
+    1. name,sps,:eq,:sum,(,nf.cluster,),:by,name,sps,:eq,:count,(,nf.cluster,),:by,:div
 ```
 
 ## call
@@ -674,21 +674,21 @@ Compute the count of all the time series that result from the previous expressio
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:count
+Expr: name,sps,:eq,:sum,:count
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum,:count
+    1. name,sps,:eq,:sum,:count
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:count
+Expr: name,sps,:eq,:max,(,nf.cluster,),:by,:count
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. name,sps,:eq,:max,(,nf.cluster,),:by
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:count
+    1. name,sps,:eq,:max,(,nf.cluster,),:by,:count
 ```
 
 ## cq
@@ -700,13 +700,13 @@ Recursively AND a common query to all queries in an expression.
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:add,c,d,:eq,:mul,app,foo,:eq,:cq
+Expr: name,sps,:eq,42,:add,name,DiscoveryStatus_UP,:eq,:mul,nf.cluster,nccp-silverlight,:eq,:cq
 
  In:
-    2. a,b,:eq,:sum,42.0,:const,:add,c,d,:eq,:sum,:mul
-    1. app,foo,:eq
+    2. name,sps,:eq,:sum,42.0,:const,:add,name,DiscoveryStatus_UP,:eq,:sum,:mul
+    1. nf.cluster,nccp-silverlight,:eq
 Out:
-    1. a,b,:eq,app,foo,:eq,:and,:sum,42.0,:const,:add,c,d,:eq,app,foo,:eq,:and,:sum,:mul
+    1. name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,42.0,:const,:add,name,DiscoveryStatus_UP,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,:mul
 ```
 
 ## derivative
@@ -847,12 +847,12 @@ Shorthand equivalent to writing: `statistic,(,totalTime,totalAmount,),:in,:sum,s
 **Examples**
 
 ```
-Expr: :dist-avg,a,b,:eq,:cq,(,name,),:by,:dist-avg
+Expr: :dist-avg,name,sps,:eq,:cq,(,name,),:by,:dist-avg
 
  In:
-    1. statistic,(,totalTime,totalAmount,),:in,a,b,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,a,b,:eq,:and,:sum,(,name,),:by,:div
+    1. statistic,(,totalTime,totalAmount,),:in,name,sps,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,name,sps,:eq,:and,:sum,(,name,),:by,:div
 Out:
-    2. statistic,(,totalTime,totalAmount,),:in,a,b,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,a,b,:eq,:and,:sum,(,name,),:by,:div
+    2. statistic,(,totalTime,totalAmount,),:in,name,sps,:eq,:and,:sum,(,name,),:by,statistic,count,:eq,name,sps,:eq,:and,:sum,(,name,),:by,:div
     1. statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div
 ```
 
@@ -865,12 +865,12 @@ Shorthand equivalent to writing: `statistic,count,:eq,:sum,statistic,totalOfSqua
 **Examples**
 
 ```
-Expr: :dist-stddev,a,b,:eq,:cq,:dist-stddev
+Expr: :dist-stddev,name,sps,:eq,:cq,:dist-stddev
 
  In:
-    1. statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt
+    1. statistic,count,:eq,name,sps,:eq,:and,:sum,statistic,totalOfSquares,:eq,name,sps,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,name,sps,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,name,sps,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,name,sps,:eq,:and,:sum,statistic,count,:eq,name,sps,:eq,:and,:sum,:mul,:div,:sqrt
 Out:
-    2. statistic,count,:eq,a,b,:eq,:and,:sum,statistic,totalOfSquares,:eq,a,b,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,a,b,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,a,b,:eq,:and,:sum,statistic,count,:eq,a,b,:eq,:and,:sum,:mul,:div,:sqrt
+    2. statistic,count,:eq,name,sps,:eq,:and,:sum,statistic,totalOfSquares,:eq,name,sps,:eq,:and,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,name,sps,:eq,:and,:sum,statistic,(,totalAmount,totalTime,),:in,name,sps,:eq,:and,:sum,:mul,:sub,statistic,count,:eq,name,sps,:eq,:and,:sum,statistic,count,:eq,name,sps,:eq,:and,:sum,:mul,:div,:sqrt
     1. statistic,count,:eq,:sum,statistic,totalOfSquares,:eq,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,:sum,statistic,(,totalAmount,totalTime,),:in,:sum,:mul,:sub,statistic,count,:eq,:sum,statistic,count,:eq,:sum,:mul,:div,:sqrt
 ```
 
@@ -885,23 +885,23 @@ Compute a new time series where each interval has the value `(a / b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:div
+Expr: name,sps,:eq,42,:div
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:div
+    1. name,sps,:eq,:sum,42.0,:const,:div
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:div
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:div
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:div
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:div
 ```
 
 ## drop
@@ -1040,23 +1040,23 @@ Compute a new time series where each interval has the value `(a + b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:fadd
+Expr: name,sps,:eq,42,:fadd
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:fadd
+    1. name,sps,:eq,:sum,42.0,:const,:fadd
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fadd
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fadd
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fadd
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fadd
 ```
 
 ## false
@@ -1106,23 +1106,23 @@ Compute a new time series where each interval has the value `(a / b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:fdiv
+Expr: name,sps,:eq,42,:fdiv
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:fdiv
+    1. name,sps,:eq,:sum,42.0,:const,:fdiv
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fdiv
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fdiv
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fdiv
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fdiv
 ```
 
 ## filter
@@ -1156,23 +1156,23 @@ Compute a new time series where each interval has the value `(a * b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:fmul
+Expr: name,sps,:eq,42,:fmul
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:fmul
+    1. name,sps,:eq,:sum,42.0,:const,:fmul
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fmul
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fmul
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fmul
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fmul
 ```
 
 ## format
@@ -1204,23 +1204,23 @@ Compute a new time series where each interval has the value `(a - b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:fsub
+Expr: name,sps,:eq,42,:fsub
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:fsub
+    1. name,sps,:eq,:sum,42.0,:const,:fsub
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fsub
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fsub
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:fsub
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fsub
 ```
 
 ## ge
@@ -1270,23 +1270,23 @@ Compute a new time series where each interval has the value `(a >= b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:ge
+Expr: name,sps,:eq,42,:ge
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:ge
+    1. name,sps,:eq,:sum,42.0,:const,:ge
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:ge
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:ge
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:ge
 ```
 
 ## get
@@ -1353,23 +1353,23 @@ Compute a new time series where each interval has the value `(a > b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:gt
+Expr: name,sps,:eq,42,:gt
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:gt
+    1. name,sps,:eq,:sum,42.0,:const,:gt
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:gt
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:gt
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:gt
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:gt
 ```
 
 ## has
@@ -1519,23 +1519,23 @@ Compute a new time series where each interval has the value `(a <= b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:le
+Expr: name,sps,:eq,42,:le
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:le
+    1. name,sps,:eq,:sum,42.0,:const,:le
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:le
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:le
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:le
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:le
 ```
 
 ## legend
@@ -1665,23 +1665,23 @@ Compute a new time series where each interval has the value `(a < b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:lt
+Expr: name,sps,:eq,42,:lt
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:lt
+    1. name,sps,:eq,:sum,42.0,:const,:lt
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:lt
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:lt
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:lt
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:lt
 ```
 
 ## lw
@@ -1746,21 +1746,21 @@ Compute the max of all the time series that result from the previous expression.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:max
+Expr: name,sps,:eq,:sum,:max
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:max
+Expr: name,sps,:eq,:max,(,nf.cluster,),:by,:max
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. name,sps,:eq,:max,(,nf.cluster,),:by
 Out:
-    1. a,b,:eq,:max
+    1. name,sps,:eq,:max
 ```
 
 ## min
@@ -1789,21 +1789,21 @@ Compute the min of all the time series that result from the previous expression.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:min
+Expr: name,sps,:eq,:sum,:min
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:min
+Expr: name,sps,:eq,:max,(,nf.cluster,),:by,:min
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. name,sps,:eq,:max,(,nf.cluster,),:by
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:min
+    1. name,sps,:eq,:max,(,nf.cluster,),:by,:min
 ```
 
 ## mul
@@ -1816,23 +1816,23 @@ Compute a new time series where each interval has the value `(a * b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:mul
+Expr: name,sps,:eq,42,:mul
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:mul
+    1. name,sps,:eq,:sum,42.0,:const,:mul
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:mul
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:mul
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:mul
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:mul
 ```
 
 ## neg
@@ -2006,23 +2006,23 @@ Compute a new time series where each interval has the value `(a OR b)` where `a`
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:or
+Expr: name,sps,:eq,42,:or
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:or
+    1. name,sps,:eq,:sum,42.0,:const,:or
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:or
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:or
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:or
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:or
 ```
 
 ## over
@@ -2054,12 +2054,12 @@ Shorthand equivalent to writing: `:dup,:sum,:div,100,:mul`
 **Examples**
 
 ```
-Expr: a,b,:eq,(,name,),:by,:pct
+Expr: name,sps,:eq,(,nf.zone,),:by,:pct
 
  In:
-    1. a,b,:eq,:sum,(,name,),:by
+    1. name,sps,:eq,:sum,(,nf.zone,),:by
 Out:
-    1. a,b,:eq,:sum,(,name,),:by,a,b,:eq,:sum,:div,100.0,:const,:mul
+    1. name,sps,:eq,:sum,(,nf.zone,),:by,name,sps,:eq,:sum,:div,100.0,:const,:mul
 ```
 
 ## per-step
@@ -2541,23 +2541,23 @@ Compute a new time series where each interval has the value `(a subtractNaN b)` 
 **Examples**
 
 ```
-Expr: a,b,:eq,42,:sub
+Expr: name,sps,:eq,42,:sub
 
  In:
-    2. a,b,:eq
+    2. name,sps,:eq
     1. 42
 Out:
-    1. a,b,:eq,:sum,42.0,:const,:sub
+    1. name,sps,:eq,:sum,42.0,:const,:sub
 ```
 
 ```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:sub
+Expr: name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:sub
 
  In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
+    2. name,sps,:eq,:sum
+    1. name,requestsPerSecond,:eq,:max,(,name,),:by
 Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:sub
+    1. name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:sub
 ```
 
 ## sum
@@ -2587,21 +2587,21 @@ Compute the sum of all the time series that result from the previous expression.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,:sum
+Expr: name,sps,:eq,:sum,:sum
 
  In:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 Out:
-    1. a,b,:eq,:sum
+    1. name,sps,:eq,:sum
 ```
 
 ```
-Expr: a,b,:eq,:max,(,name,),:by,:sum
+Expr: name,sps,:eq,:max,(,nf.cluster,),:by,:sum
 
  In:
-    1. a,b,:eq,:max,(,name,),:by
+    1. name,sps,:eq,:max,(,nf.cluster,),:by
 Out:
-    1. a,b,:eq,:max,(,name,),:by,:sum
+    1. name,sps,:eq,:max,(,nf.cluster,),:by,:sum
 ```
 
 ## swap
