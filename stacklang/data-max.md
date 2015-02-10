@@ -4,11 +4,8 @@ Compute the sum of all the time series that match the query.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:max
-
- In:
-    1. a,b,:eq
-Out:
-    1. a,b,:eq,:max
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq,:max</td>
+</tr></tbody></table>

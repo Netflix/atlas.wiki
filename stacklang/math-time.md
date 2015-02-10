@@ -8,20 +8,15 @@ mode can also be one of the [ChronoField values]
 
 **Examples**
 
-```
-Expr: hourOfDay,:time
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>hourOfDay</td>
+<td>hourOfDay,:time</td>
+</tr></tbody></table>
 
- In:
-    1. hourOfDay
-Out:
-    1. hourOfDay,:time
-```
 
-```
-Expr: HOUR_OF_DAY,:time
-
- In:
-    1. HOUR_OF_DAY
-Out:
-    1. HOUR_OF_DAY,:time
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>HOUR_OF_DAY</td>
+<td>HOUR_OF_DAY,:time</td>
+</tr></tbody></table>

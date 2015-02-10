@@ -4,12 +4,12 @@ Apply a common group by to all aggregation functions in the expression.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:avg,(,a,b,),:by
-
- In:
-    2. a,b,:eq,:sum,a,b,:eq,:count,:div
-    1. List(a, b)
-Out:
-    1. a,b,:eq,:sum,(,a,b,),:by,a,b,:eq,:count,(,a,b,),:by,:div
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(a, b)</td>
+<td>a,b,:eq,:sum,(,a,b,),:by,a,b,:eq,:count,(,a,b,),:by,:div</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum,a,b,:eq,:count,:div</td>
+<td></td>
+</tr></tbody></table>

@@ -5,14 +5,16 @@ a value greater than 50.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:dup,:stat-max,50,:gt,:filter
-
- In:
-    3. a,b,:eq
-    2. a,b,:eq
-    1. :stat-max,50.0,:const,:gt
-Out:
-    2. a,b,:eq
-    1. a,b,:eq,:sum,a,b,:eq,:sum,max,:stat,50.0,:const,:gt,:filter
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>:stat-max,50.0,:const,:gt</td>
+<td>a,b,:eq,:sum,a,b,:eq,:sum,max,:stat,50.0,:const,:gt,:filter</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq</td>
+</tr><tr>
+<td>2</td>
+<td>a,b,:eq</td>
+<td></td>
+</tr></tbody></table>

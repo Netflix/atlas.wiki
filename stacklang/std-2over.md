@@ -4,15 +4,20 @@ Shorthand equivalent to writing: `:over,:over`
 
 **Examples**
 
-```
-Expr: a,b,:2over
-
- In:
-    2. a
-    1. b
-Out:
-    4. a
-    3. b
-    2. a
-    1. b
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>b</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td>a</td>
+</tr><tr>
+<td>2</td>
+<td></td>
+<td>b</td>
+</tr><tr>
+<td>3</td>
+<td></td>
+<td>a</td>
+</tr></tbody></table>

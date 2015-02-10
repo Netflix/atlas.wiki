@@ -10,22 +10,23 @@ Set the color for the line. The value should be one of:
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,ff0000,:color
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>ff0000</td>
+<td>a,b,:eq,:sum,ff0000,:color</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a,b,:eq,:sum
-    1. ff0000
-Out:
-    1. a,b,:eq,:sum,ff0000,:color
-```
 
-```
-Expr: a,b,:eq,:sum,f00,:color
-
- In:
-    2. a,b,:eq,:sum
-    1. f00
-Out:
-    1. a,b,:eq,:sum,f00,:color
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>f00</td>
+<td>a,b,:eq,:sum,f00,:color</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

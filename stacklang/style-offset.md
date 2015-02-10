@@ -8,12 +8,12 @@ each shift value in the list.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,(,0h,1d,1w,),:offset
-
- In:
-    2. a,b,:eq,:sum
-    1. List(0h, 1d, 1w)
-Out:
-    1. a,b,:eq,:sum,(,0h,1d,1w,),:offset
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(0h, 1d, 1w)</td>
+<td>a,b,:eq,:sum,(,0h,1d,1w,),:offset</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

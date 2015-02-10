@@ -7,11 +7,8 @@ behaviour when used with rollups. Most users should use [:by](#by) instead.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:all
-
- In:
-    1. a,b,:eq
-Out:
-    1. a,b,:eq,:all
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq,:all</td>
+</tr></tbody></table>

@@ -5,11 +5,8 @@ time series.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,:derivative
-
- In:
-    1. a,b,:eq,:sum
-Out:
-    1. a,b,:eq,:sum,:derivative
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum</td>
+<td>a,b,:eq,:sum,:derivative</td>
+</tr></tbody></table>

@@ -4,20 +4,15 @@ Query expression that matches time series with `tags.contains(k)`.
 
 **Examples**
 
-```
-Expr: a,:has
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a</td>
+<td>a,:has</td>
+</tr></tbody></table>
 
- In:
-    1. a
-Out:
-    1. a,:has
-```
 
-```
-Expr: ,:has
-
- In:
-
-Out:
-IllegalStateException: no matches for word ':has' with stack [], candidates: [k:String -- Query]
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td></td>
+<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':has' with stack [], candidates: [k:String -- Query]</td>
+</tr></tbody></table>

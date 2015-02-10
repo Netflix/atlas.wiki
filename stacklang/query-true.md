@@ -4,11 +4,8 @@ Query expression that matches all input time series.
 
 **Examples**
 
-```
-Expr: ,:true
-
- In:
-
-Out:
-    1. :true
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td></td>
+<td>:true</td>
+</tr></tbody></table>

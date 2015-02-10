@@ -5,29 +5,22 @@ series.
 
 **Examples**
 
-```
-Expr: 0,:abs
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>0</td>
+<td>0.0,:const,:abs</td>
+</tr></tbody></table>
 
- In:
-    1. 0
-Out:
-    1. 0.0,:const,:abs
-```
 
-```
-Expr: 64,:abs
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>64</td>
+<td>64.0,:const,:abs</td>
+</tr></tbody></table>
 
- In:
-    1. 64
-Out:
-    1. 64.0,:const,:abs
-```
 
-```
-Expr: -64,:abs
-
- In:
-    1. -64
-Out:
-    1. -64.0,:const,:abs
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>-64</td>
+<td>-64.0,:const,:abs</td>
+</tr></tbody></table>

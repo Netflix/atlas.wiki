@@ -32,12 +32,12 @@ call to `stat` on the first expression passed to `filter`.
 
 **Examples**
 
-```
-Expr: a,b,:eq,max,:stat
-
- In:
-    2. a,b,:eq
-    1. max
-Out:
-    1. a,b,:eq,:sum,max,:stat
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>max</td>
+<td>a,b,:eq,:sum,max,:stat</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq</td>
+<td></td>
+</tr></tbody></table>

@@ -4,12 +4,12 @@ Number of occurrences.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,5,:rolling-count
-
- In:
-    2. a,b,:eq,:sum
-    1. 5
-Out:
-    1. a,b,:eq,:sum,5,:rolling-count
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>5</td>
+<td>a,b,:eq,:sum,5,:rolling-count</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

@@ -5,29 +5,22 @@ input time series.
 
 **Examples**
 
-```
-Expr: 0,:sqrt
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>0</td>
+<td>0.0,:const,:sqrt</td>
+</tr></tbody></table>
 
- In:
-    1. 0
-Out:
-    1. 0.0,:const,:sqrt
-```
 
-```
-Expr: 64,:sqrt
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>64</td>
+<td>64.0,:const,:sqrt</td>
+</tr></tbody></table>
 
- In:
-    1. 64
-Out:
-    1. 64.0,:const,:sqrt
-```
 
-```
-Expr: -64,:sqrt
-
- In:
-    1. -64
-Out:
-    1. -64.0,:const,:sqrt
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>-64</td>
+<td>-64.0,:const,:sqrt</td>
+</tr></tbody></table>

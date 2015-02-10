@@ -6,29 +6,22 @@ interval.
 
 **Examples**
 
-```
-Expr: 0,:per-step
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>0</td>
+<td>0.0,:const,:per-step</td>
+</tr></tbody></table>
 
- In:
-    1. 0
-Out:
-    1. 0.0,:const,:per-step
-```
 
-```
-Expr: 64,:per-step
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>64</td>
+<td>64.0,:const,:per-step</td>
+</tr></tbody></table>
 
- In:
-    1. 64
-Out:
-    1. 64.0,:const,:per-step
-```
 
-```
-Expr: -64,:per-step
-
- In:
-    1. -64
-Out:
-    1. -64.0,:const,:per-step
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>-64</td>
+<td>-64.0,:const,:per-step</td>
+</tr></tbody></table>

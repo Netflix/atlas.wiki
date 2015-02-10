@@ -4,21 +4,19 @@ Represents the `min,:stat` line when used with the filter operation.
 
 **Examples**
 
-```
-Expr: ,:stat-min
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td></td>
+<td>:stat-min</td>
+</tr></tbody></table>
 
- In:
 
-Out:
-    1. :stat-min
-```
-
-```
-Expr: a,b,:eq,:stat-min
-
- In:
-    1. a,b,:eq
-Out:
-    2. a,b,:eq
-    1. :stat-min
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>:stat-min</td>
+</tr><tr>
+<td>1</td>
+<td></td>
+<td>a,b,:eq</td>
+</tr></tbody></table>

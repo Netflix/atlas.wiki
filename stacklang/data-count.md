@@ -5,11 +5,8 @@ interval.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:count
-
- In:
-    1. a,b,:eq
-Out:
-    1. a,b,:eq,:count
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq,:count</td>
+</tr></tbody></table>

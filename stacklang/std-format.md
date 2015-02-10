@@ -5,12 +5,12 @@ Format a string using a printf [style pattern]
 
 **Examples**
 
-```
-Expr: foo%s,(,bar,),:format
-
- In:
-    2. foo%s
-    1. List(bar)
-Out:
-    1. foobar
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(bar)</td>
+<td>foobar</td>
+</tr><tr>
+<td>1</td>
+<td>foo%s</td>
+<td></td>
+</tr></tbody></table>

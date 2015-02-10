@@ -4,13 +4,12 @@ Swap the top two items on the stack.
 
 **Examples**
 
-```
-Expr: a,b,:swap
-
- In:
-    2. a
-    1. b
-Out:
-    2. b
-    1. a
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>a</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td>b</td>
+</tr></tbody></table>

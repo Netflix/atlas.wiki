@@ -4,11 +4,8 @@ Shorthand equivalent to writing: `stack,:ls`
 
 **Examples**
 
-```
-Expr: 42,:stack
-
- In:
-    1. 42
-Out:
-    1. 42.0,:const,stack,:ls
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>42</td>
+<td>42.0,:const,stack,:ls</td>
+</tr></tbody></table>

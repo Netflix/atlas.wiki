@@ -4,11 +4,8 @@ Sum/count
 
 **Examples**
 
-```
-Expr: 42,:const
-
- In:
-    1. 42
-Out:
-    1. 42.0,:const
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>42</td>
+<td>42.0,:const</td>
+</tr></tbody></table>

@@ -5,22 +5,23 @@ Compute a new time series where each interval has the value `(a addNaN b)` where
 
 **Examples**
 
-```
-Expr: a,b,:eq,42,:add
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>42</td>
+<td>a,b,:eq,:sum,42.0,:const,:add</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a,b,:eq
-    1. 42
-Out:
-    1. a,b,:eq,:sum,42.0,:const,:add
-```
 
-```
-Expr: a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
-
- In:
-    2. a,b,:eq,:sum
-    1. a,b,:eq,:max,(,name,),:by
-Out:
-    1. a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:max,(,name,),:by</td>
+<td>a,b,:eq,:sum,a,b,:eq,:max,(,name,),:by,:add</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

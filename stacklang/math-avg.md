@@ -4,11 +4,8 @@ Shorthand equivalent to writing: `:dup,:sum,:swap,:count,:div`
 
 **Examples**
 
-```
-Expr: a,b,:eq,(,name,),:by,:avg
-
- In:
-    1. a,b,:eq,:sum,(,name,),:by
-Out:
-    1. a,b,:eq,:sum,a,b,:eq,:sum,(,name,),:by,:count,:div
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum,(,name,),:by</td>
+<td>a,b,:eq,:sum,a,b,:eq,:sum,(,name,),:by,:count,:div</td>
+</tr></tbody></table>

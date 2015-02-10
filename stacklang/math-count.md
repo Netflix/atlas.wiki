@@ -4,20 +4,15 @@ Compute the count of all the time series that result from the previous expressio
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,:count
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum</td>
+<td>a,b,:eq,:sum,:count</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:sum
-Out:
-    1. a,b,:eq,:sum,:count
-```
 
-```
-Expr: a,b,:eq,:max,(,name,),:by,:count
-
- In:
-    1. a,b,:eq,:max,(,name,),:by
-Out:
-    1. a,b,:eq,:max,(,name,),:by,:count
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:max,(,name,),:by</td>
+<td>a,b,:eq,:max,(,name,),:by,:count</td>
+</tr></tbody></table>

@@ -4,21 +4,19 @@ Represents the `avg,:stat` line when used with the filter operation.
 
 **Examples**
 
-```
-Expr: ,:stat-avg
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td></td>
+<td>:stat-avg</td>
+</tr></tbody></table>
 
- In:
 
-Out:
-    1. :stat-avg
-```
-
-```
-Expr: a,b,:eq,:stat-avg
-
- In:
-    1. a,b,:eq
-Out:
-    2. a,b,:eq
-    1. :stat-avg
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>:stat-avg</td>
+</tr><tr>
+<td>1</td>
+<td></td>
+<td>a,b,:eq</td>
+</tr></tbody></table>

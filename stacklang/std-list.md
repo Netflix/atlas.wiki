@@ -4,21 +4,19 @@ Pop all items off the stack and push them as a list.
 
 **Examples**
 
-```
-Expr: a,b,:list
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>List(b, a)</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. b
-Out:
-    1. List(b, a)
-```
 
-```
-Expr: ,:list
-
- In:
-
-Out:
-    1. List()
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td></td>
+<td>List()</td>
+</tr></tbody></table>

@@ -5,12 +5,12 @@ where `00` is transparent and `ff` is opague.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,40,:alpha
-
- In:
-    2. a,b,:eq,:sum
-    1. 40
-Out:
-    1. a,b,:eq,:sum,40,:alpha
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>40</td>
+<td>a,b,:eq,:sum,40,:alpha</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

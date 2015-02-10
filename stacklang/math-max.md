@@ -4,20 +4,15 @@ Compute the max of all the time series that result from the previous expression.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,:max
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum</td>
+<td>a,b,:eq,:sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:sum
-Out:
-    1. a,b,:eq,:sum
-```
 
-```
-Expr: a,b,:eq,:max,(,name,),:by,:max
-
- In:
-    1. a,b,:eq,:max,(,name,),:by
-Out:
-    1. a,b,:eq,:max
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:max,(,name,),:by</td>
+<td>a,b,:eq,:max</td>
+</tr></tbody></table>

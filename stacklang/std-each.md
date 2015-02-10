@@ -4,15 +4,20 @@ For each item in a list push it on the stack and apply a function.
 
 **Examples**
 
-```
-Expr: (,a,b,),(,:dup,),:each
-
- In:
-    2. List(a, b)
-    1. List(:dup)
-Out:
-    4. b
-    3. b
-    2. a
-    1. a
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(:dup)</td>
+<td>a</td>
+</tr><tr>
+<td>1</td>
+<td>List(a, b)</td>
+<td>a</td>
+</tr><tr>
+<td>2</td>
+<td></td>
+<td>b</td>
+</tr><tr>
+<td>3</td>
+<td></td>
+<td>b</td>
+</tr></tbody></table>

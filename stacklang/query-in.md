@@ -4,42 +4,45 @@ Query expression that matches time series with `vs.contains(tags[k])`.
 
 **Examples**
 
-```
-Expr: a,(,b,c,d,),:in
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(b, c, d)</td>
+<td>a,(,b,c,d,),:in</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. List(b, c, d)
-Out:
-    1. a,(,b,c,d,),:in
-```
 
-```
-Expr: a,(,b,),:in
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(b)</td>
+<td>a,b,:eq</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. List(b)
-Out:
-    1. a,b,:eq
-```
 
-```
-Expr: a,(,),:in
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List()</td>
+<td>:false</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. List()
-Out:
-    1. :false
-```
 
-```
-Expr: a,b,:in
-
- In:
-    2. a
-    1. b
-Out:
-IllegalStateException: no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>

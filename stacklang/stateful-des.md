@@ -4,14 +4,20 @@
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,5,0.1,0.5,:des
-
- In:
-    4. a,b,:eq,:sum
-    3. 5
-    2. 0.1
-    1. 0.5
-Out:
-    1. a,b,:eq,:sum,5,0.1,0.5,:des
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>0.5</td>
+<td>a,b,:eq,:sum,5,0.1,0.5,:des</td>
+</tr><tr>
+<td>1</td>
+<td>0.1</td>
+<td></td>
+</tr><tr>
+<td>2</td>
+<td>5</td>
+<td></td>
+</tr><tr>
+<td>3</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

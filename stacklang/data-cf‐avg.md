@@ -4,47 +4,36 @@ Consolidate using the average of the primary datapoints.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:cf-avg
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq,:sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq
-Out:
-    1. a,b,:eq,:sum
-```
 
-```
-Expr: a,b,:eq,:min,:cf-avg
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:min</td>
+<td>a,b,:eq,:min,:cf-avg</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:min
-Out:
-    1. a,b,:eq,:min,:cf-avg
-```
 
-```
-Expr: a,b,:eq,:max,:cf-avg
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:max</td>
+<td>a,b,:eq,:max,:cf-avg</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:max
-Out:
-    1. a,b,:eq,:max,:cf-avg
-```
 
-```
-Expr: a,b,:eq,:sum,:cf-avg
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum</td>
+<td>a,b,:eq,:sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:sum
-Out:
-    1. a,b,:eq,:sum
-```
 
-```
-Expr: a,b,:eq,:count,:cf-avg
-
- In:
-    1. a,b,:eq,:count
-Out:
-    1. a,b,:eq,:count
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:count</td>
+<td>a,b,:eq,:count</td>
+</tr></tbody></table>

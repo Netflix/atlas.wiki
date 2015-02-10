@@ -4,17 +4,20 @@ Rotate the stack so that the item at the top is now at the bottom.
 
 **Examples**
 
-```
-Expr: a,b,c,d,:-rot
-
- In:
-    4. a
-    3. b
-    2. c
-    1. d
-Out:
-    4. d
-    3. a
-    2. b
-    1. c
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>d</td>
+<td>c</td>
+</tr><tr>
+<td>1</td>
+<td>c</td>
+<td>b</td>
+</tr><tr>
+<td>2</td>
+<td>b</td>
+<td>a</td>
+</tr><tr>
+<td>3</td>
+<td>a</td>
+<td>d</td>
+</tr></tbody></table>

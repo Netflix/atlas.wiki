@@ -4,42 +4,45 @@ Query expression that will match if either sub query matches.
 
 **Examples**
 
-```
-Expr: :false,:false,:or
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>:false</td>
+<td>:false</td>
+</tr><tr>
+<td>1</td>
+<td>:false</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. :false
-    1. :false
-Out:
-    1. :false
-```
 
-```
-Expr: :false,:true,:or
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>:true</td>
+<td>:true</td>
+</tr><tr>
+<td>1</td>
+<td>:false</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. :false
-    1. :true
-Out:
-    1. :true
-```
 
-```
-Expr: :true,:false,:or
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>:false</td>
+<td>:true</td>
+</tr><tr>
+<td>1</td>
+<td>:true</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. :true
-    1. :false
-Out:
-    1. :true
-```
 
-```
-Expr: :true,:true,:or
-
- In:
-    2. :true
-    1. :true
-Out:
-    1. :true
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>:true</td>
+<td>:true</td>
+</tr><tr>
+<td>1</td>
+<td>:true</td>
+<td></td>
+</tr></tbody></table>

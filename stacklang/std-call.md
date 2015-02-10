@@ -4,11 +4,8 @@ Pop a list off the stack and execute it as a program.
 
 **Examples**
 
-```
-Expr: (,a,),:call
-
- In:
-    1. List(a)
-Out:
-    1. a
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>List(a)</td>
+<td>a</td>
+</tr></tbody></table>

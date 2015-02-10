@@ -4,22 +4,23 @@ Moving average.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:sum,PT5M,:trend
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>PT5M</td>
+<td>a,b,:eq,:sum,PT5M,:trend</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a,b,:eq,:sum
-    1. PT5M
-Out:
-    1. a,b,:eq,:sum,PT5M,:trend
-```
 
-```
-Expr: a,b,:eq,:sum,5m,:trend
-
- In:
-    2. a,b,:eq,:sum
-    1. 5m
-Out:
-    1. a,b,:eq,:sum,PT5M,:trend
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>5m</td>
+<td>a,b,:eq,:sum,PT5M,:trend</td>
+</tr><tr>
+<td>1</td>
+<td>a,b,:eq,:sum</td>
+<td></td>
+</tr></tbody></table>

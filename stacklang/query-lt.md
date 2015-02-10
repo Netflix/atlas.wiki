@@ -4,21 +4,19 @@ Query expression that matches time series with `tags[k] < v`.
 
 **Examples**
 
-```
-Expr: a,b,:lt
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>a,b,:lt</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. b
-Out:
-    1. a,b,:lt
-```
 
-```
-Expr: a,:lt
-
- In:
-    1. a
-Out:
-NumberFormatException: For input string: "a"
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a</td>
+<td>:bangbang: <b>NumberFormatException:</b> For input string: "a"</td>
+</tr></tbody></table>

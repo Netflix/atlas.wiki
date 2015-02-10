@@ -7,21 +7,19 @@ possible.
 
 **Examples**
 
-```
-Expr: a,b,:reic
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>b</td>
+<td>a,b,:reic</td>
+</tr><tr>
+<td>1</td>
+<td>a</td>
+<td></td>
+</tr></tbody></table>
 
- In:
-    2. a
-    1. b
-Out:
-    1. a,b,:reic
-```
 
-```
-Expr: a,:reic
-
- In:
-    1. a
-Out:
-IllegalStateException: no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a</td>
+<td>:bangbang: <b>IllegalStateException:</b> no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]</td>
+</tr></tbody></table>

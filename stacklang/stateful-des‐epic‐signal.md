@@ -4,17 +4,32 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 
 **Examples**
 
-```
-Expr: 42,10,0.1,0.5,0.2,0.2,4,:des-epic-signal
-
- In:
-    7. 42
-    6. 10
-    5. 0.1
-    4. 0.5
-    3. 0.2
-    2. 0.2
-    1. 4
-Out:
-    1. 42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:sub,:lt,42.0,:const,42.0,:const,10,0.1,0.5,:des,1.0,:const,0.2,:const,:sub,:mul,:lt,:and,42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:add,:gt,42.0,:const,42.0,:const,10,0.1,0.5,:des,2.0,:const,1.0,:const,0.2,:const,:sub,:sub,:mul,:gt,:and,:or
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>4</td>
+<td>42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:sub,:lt,42.0,:const,42.0,:const,10,0.1,0.5,:des,1.0,:const,0.2,:const,:sub,:mul,:lt,:and,42.0,:const,42.0,:const,10,0.1,0.5,:des,4.0,:const,:add,:gt,42.0,:const,42.0,:const,10,0.1,0.5,:des,2.0,:const,1.0,:const,0.2,:const,:sub,:sub,:mul,:gt,:and,:or</td>
+</tr><tr>
+<td>1</td>
+<td>0.2</td>
+<td></td>
+</tr><tr>
+<td>2</td>
+<td>0.2</td>
+<td></td>
+</tr><tr>
+<td>3</td>
+<td>0.5</td>
+<td></td>
+</tr><tr>
+<td>4</td>
+<td>0.1</td>
+<td></td>
+</tr><tr>
+<td>5</td>
+<td>10</td>
+<td></td>
+</tr><tr>
+<td>6</td>
+<td>42</td>
+<td></td>
+</tr></tbody></table>

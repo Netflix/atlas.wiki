@@ -4,47 +4,36 @@ Consolidate using the sum of the primary datapoints.
 
 **Examples**
 
-```
-Expr: a,b,:eq,:cf-sum
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq</td>
+<td>a,b,:eq,:sum,:cf-sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq
-Out:
-    1. a,b,:eq,:sum,:cf-sum
-```
 
-```
-Expr: a,b,:eq,:min,:cf-sum
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:min</td>
+<td>a,b,:eq,:min,:cf-sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:min
-Out:
-    1. a,b,:eq,:min,:cf-sum
-```
 
-```
-Expr: a,b,:eq,:max,:cf-sum
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:max</td>
+<td>a,b,:eq,:max,:cf-sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:max
-Out:
-    1. a,b,:eq,:max,:cf-sum
-```
 
-```
-Expr: a,b,:eq,:sum,:cf-sum
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:sum</td>
+<td>a,b,:eq,:sum,:cf-sum</td>
+</tr></tbody></table>
 
- In:
-    1. a,b,:eq,:sum
-Out:
-    1. a,b,:eq,:sum,:cf-sum
-```
 
-```
-Expr: a,b,:eq,:count,:cf-sum
-
- In:
-    1. a,b,:eq,:count
-Out:
-    1. a,b,:eq,:count,:cf-sum
-```
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>a,b,:eq,:count</td>
+<td>a,b,:eq,:count,:cf-sum</td>
+</tr></tbody></table>
