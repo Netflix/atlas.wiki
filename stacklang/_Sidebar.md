@@ -92,3 +92,16 @@
 * [des-slower](stateful-des‐slower)
 * [des-slow](stateful-des‐slow)
 * [des-epic-signal](stateful-des‐epic‐signal)
+
+**style**
+* [alpha](style-alpha)
+* [color](style-color)
+* [ls](style-ls)
+* [lw](style-lw)
+* [legend](style-legend)
+* [axis](style-axis)
+* [offset](style-offset)
+* [area](style-area)
+* [line](style-line)
+* [stack](style-stack)
+* [vspan](style-vspan)

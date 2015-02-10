@@ -137,13 +137,13 @@ where `00` is transparent and `ff` is opague.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,40,:alpha
+Expr: name,sps,:eq,:sum,:stack,40,:alpha
 
  In:
-    2. a,b,:eq,:sum
+    2. name,sps,:eq,:sum,stack,:ls
     1. 40
 Out:
-    1. a,b,:eq,:sum,40,:alpha
+    1. name,sps,:eq,:sum,40,:alpha,stack,:ls
 ```
 
 ## and
@@ -266,13 +266,13 @@ Specify which Y-axis to use for the line.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,1,:axis
+Expr: name,sps,:eq,:sum,1,:axis
 
  In:
-    2. a,b,:eq,:sum
+    2. name,sps,:eq,:sum
     1. 1
 Out:
-    1. a,b,:eq,:sum,1,:axis
+    1. name,sps,:eq,:sum,1,:axis
 ```
 
 ## by
@@ -594,23 +594,23 @@ Set the color for the line. The value should be one of:
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,ff0000,:color
+Expr: name,sps,:eq,:sum,ff0000,:color
 
  In:
-    2. a,b,:eq,:sum
+    2. name,sps,:eq,:sum
     1. ff0000
 Out:
-    1. a,b,:eq,:sum,ff0000,:color
+    1. name,sps,:eq,:sum,ff0000,:color
 ```
 
 ```
-Expr: a,b,:eq,:sum,f00,:color
+Expr: name,sps,:eq,:sum,f00,:color
 
  In:
-    2. a,b,:eq,:sum
+    2. name,sps,:eq,:sum
     1. f00
 Out:
-    1. a,b,:eq,:sum,f00,:color
+    1. name,sps,:eq,:sum,f00,:color
 ```
 
 ## const
@@ -1548,13 +1548,13 @@ Set the legend text.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,(,name,),:by,$name,:legend
+Expr: name,sps,:eq,:sum,(,name,),:by,$name,:legend
 
  In:
-    2. a,b,:eq,:sum,(,name,),:by
+    2. name,sps,:eq,:sum,(,name,),:by
     1. $name
 Out:
-    1. a,b,:eq,:sum,(,name,),:by,$name,:legend
+    1. name,sps,:eq,:sum,(,name,),:by,$name,:legend
 ```
 
 ## line
@@ -1610,13 +1610,13 @@ Set the line style. The value should be one of `line`, `area`, `stack`, or `vspa
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,(,name,),:by,area,:ls
+Expr: name,sps,:eq,:sum,(,name,),:by,area,:ls
 
  In:
-    2. a,b,:eq,:sum,(,name,),:by
+    2. name,sps,:eq,:sum,(,name,),:by
     1. area
 Out:
-    1. a,b,:eq,:sum,(,name,),:by,area,:ls
+    1. name,sps,:eq,:sum,(,name,),:by,area,:ls
 ```
 
 ## lt
@@ -1694,13 +1694,13 @@ The width of the stroke used when drawing the line.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,(,name,),:by,2,:lw
+Expr: name,sps,:eq,:sum,(,name,),:by,2,:lw
 
  In:
-    2. a,b,:eq,:sum,(,name,),:by
+    2. name,sps,:eq,:sum,(,name,),:by
     1. 2
 Out:
-    1. a,b,:eq,:sum,(,name,),:by,2,:lw
+    1. name,sps,:eq,:sum,(,name,),:by,2,:lw
 ```
 
 ## map
@@ -1940,13 +1940,13 @@ each shift value in the list.
 **Examples**
 
 ```
-Expr: a,b,:eq,:sum,(,0h,1d,1w,),:offset
+Expr: name,sps,:eq,:sum,(,0h,1d,1w,),:offset
 
  In:
-    2. a,b,:eq,:sum
+    2. name,sps,:eq,:sum
     1. List(0h, 1d, 1w)
 Out:
-    1. a,b,:eq,:sum,(,0h,1d,1w,),:offset
+    1. name,sps,:eq,:sum,(,0h,1d,1w,),:offset
 ```
 
 ## or

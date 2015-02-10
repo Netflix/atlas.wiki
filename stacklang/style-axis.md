@@ -1,0 +1,19 @@
+## Signature
+
+`TimeSeriesExpr String -- StyleExpr`
+
+## Summary
+
+Specify which Y-axis to use for the line.
+
+## Examples
+
+### `name,sps,:eq,:sum,1,:axis`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>2</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2b59266d.png"/></td>
+<td></td>
+<s/tr><tr>
+<td>1</td>
+<td>1</td>
+<td>name,sps,:eq,:sum,1,:axis</td>
+<s/tr></tbody></table>
