@@ -9,11 +9,23 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 ## Examples
 
 ### `42,10,0.1,0.5,0.2,0.2,4,:des-epic-signal`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>0</td>
-<td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4d5d21a9.png"/></td>
+<td>7</td>
+<td>42</td>
+<td></td>
 <s/tr><tr>
-<td>1</td>
+<td>6</td>
+<td>10</td>
+<td></td>
+<s/tr><tr>
+<td>5</td>
+<td>0.1</td>
+<td></td>
+<s/tr><tr>
+<td>4</td>
+<td>0.5</td>
+<td></td>
+<s/tr><tr>
+<td>3</td>
 <td>0.2</td>
 <td></td>
 <s/tr><tr>
@@ -21,19 +33,7 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 <td>0.2</td>
 <td></td>
 <s/tr><tr>
-<td>3</td>
-<td>0.5</td>
-<td></td>
-<s/tr><tr>
+<td>1</td>
 <td>4</td>
-<td>0.1</td>
-<td></td>
-<s/tr><tr>
-<td>5</td>
-<td>10</td>
-<td></td>
-<s/tr><tr>
-<td>6</td>
-<td>42</td>
-<td></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4d5d21a9.png"/></td>
 <s/tr></tbody></table>
