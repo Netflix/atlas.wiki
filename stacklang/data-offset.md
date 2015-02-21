@@ -11,21 +11,21 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 
 ### `name,sps,:eq,(,name,),:by,1w,:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/19e3000c.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/64a1fe3a.png"/></td>
 <td></td>
 <s/tr><tr>
 <td>1</td>
 <td>1w</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e7b52c2f.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ef4b28b3.png"/></td>
 <s/tr></tbody></table>
 
 
 ### `name,sps,:eq,:max,PT1H,:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ade43236.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8eed948d.png"/></td>
 <td></td>
 <s/tr><tr>
 <td>1</td>
 <td>PT1H</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/61c711e8.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2307c044.png"/></td>
 <s/tr></tbody></table>

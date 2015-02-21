@@ -35,5 +35,5 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 <s/tr><tr>
 <td>1</td>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4d5d21a9.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/27341acc.png"/></td>
 <s/tr></tbody></table>

@@ -15,7 +15,7 @@ Query expression that matches time series with `tags[k] >= v`.
 <s/tr><tr>
 <td>1</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fbf284db.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/85ebc10b.png"/></td>
 <s/tr></tbody></table>
 
 
@@ -26,7 +26,7 @@ Query expression that matches time series with `tags[k] >= v`.
 <s/tr><tr>
 <td>1</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/943c4064.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/58fd11f8.png"/></td>
 <s/tr></tbody></table>
 
 
