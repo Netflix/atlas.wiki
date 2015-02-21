@@ -34,7 +34,7 @@ Create a list with the top N items on the stack.
 <s/tr><tr>
 <td>1</td>
 <td>2</td>
-<td>List(c, b)</td>
+<td>List(b, c)</td>
 <s/tr></tbody></table>
 
 
@@ -53,7 +53,7 @@ Create a list with the top N items on the stack.
 <s/tr><tr>
 <td>1</td>
 <td>4</td>
-<td>List(c, b, a)</td>
+<td>List(a, b, c)</td>
 <s/tr></tbody></table>
 
 
