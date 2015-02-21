@@ -9,48 +9,48 @@ Pick an item in the stack and put a copy on the top.
 ## Examples
 
 ### `a,0,:pick`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>2</td>
-<td>a</td>
+<td>0</td>
+<td>0</td>
 <td>a</td>
 <s/tr><tr>
 <td>1</td>
-<td>0</td>
+<td>a</td>
 <td>a</td>
 <s/tr></tbody></table>
 
 
 ### `a,b,0,:pick`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>3</td>
-<td>a</td>
-<td>a</td>
-<s/tr><tr>
-<td>2</td>
-<td>b</td>
+<td>0</td>
+<td>0</td>
 <td>b</td>
 <s/tr><tr>
 <td>1</td>
-<td>0</td>
 <td>b</td>
+<td>b</td>
+<s/tr><tr>
+<td>2</td>
+<td>a</td>
+<td>a</td>
 <s/tr></tbody></table>
 
 
 ### `a,b,1,:pick`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>3</td>
+<td>0</td>
+<td>1</td>
 <td>a</td>
-<td>a</td>
+<s/tr><tr>
+<td>1</td>
+<td>b</td>
+<td>b</td>
 <s/tr><tr>
 <td>2</td>
-<td>b</td>
-<td>b</td>
-<s/tr><tr>
-<td>1</td>
-<td>1</td>
+<td>a</td>
 <td>a</td>
 <s/tr></tbody></table>
 
 
 ### `ERROR:a,:pick`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>1</td>
+<td>0</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':pick' with stack [String], candidates: [aN ... a0 N -- aN ... a0 aN]</td>
 <s/tr></tbody></table>

@@ -10,11 +10,11 @@ where `00` is transparent and `ff` is opague.
 ## Examples
 
 ### `name,sps,:eq,:sum,:stack,40,:alpha`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f845bebb.png"/></td>
-<td></td>
-<s/tr><tr>
-<td>1</td>
+<td>0</td>
 <td>40</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/14170d3a.png"/></td>
+<s/tr><tr>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f845bebb.png"/></td>
+<td></td>
 <s/tr></tbody></table>
