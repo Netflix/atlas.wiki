@@ -13,14 +13,14 @@ mode can also be one of the [ChronoField values]
 ## Examples
 
 ### `hourOfDay,:time`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>1</td>
+<td>0</td>
 <td>hourOfDay</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ff52bcee.png"/></td>
 <s/tr></tbody></table>
 
 
 ### `HOUR_OF_DAY,:time`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>1</td>
+<td>0</td>
 <td>HOUR_OF_DAY</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/296d3cae.png"/></td>
 <s/tr></tbody></table>

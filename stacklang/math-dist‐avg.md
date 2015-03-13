@@ -4,16 +4,12 @@
 
 ## Summary
 
-Shorthand equivalent to writing: `statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div`
+Shorthand equivalent to writing: `statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div,:swap,:cq`
 
 ## Examples
 
-### `:dist-avg,name,sps,:eq,:cq,(,name,),:by,:dist-avg`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>2</td>
-<td></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/086d719f.png"/></td>
-<s/tr><tr>
-<td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/086d719f.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/51efdf38.png"/></td>
+### `name,sps,:eq,:dist-avg`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d2dd300f.png"/></td>
 <s/tr></tbody></table>

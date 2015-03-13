@@ -15,22 +15,22 @@ Set the color for the line. The value should be one of:
 ## Examples
 
 ### `name,sps,:eq,:sum,ff0000,:color`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
-<td></td>
-<s/tr><tr>
-<td>1</td>
+<td>0</td>
 <td>ff0000</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c8edf552.png"/></td>
+<s/tr><tr>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
+<td></td>
 <s/tr></tbody></table>
 
 
 ### `name,sps,:eq,:sum,f00,:color`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
-<td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
-<td></td>
-<s/tr><tr>
-<td>1</td>
+<td>0</td>
 <td>f00</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/67d14ec5.png"/></td>
+<s/tr><tr>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
+<td></td>
 <s/tr></tbody></table>
