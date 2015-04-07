@@ -4,7 +4,7 @@
 
 ## Summary
 
-Sum/count
+Generates a line where each datapoint is a random value between 0.0 and 1.0.
 
 ## Examples
 

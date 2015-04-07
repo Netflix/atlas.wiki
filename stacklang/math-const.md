@@ -4,7 +4,7 @@
 
 ## Summary
 
-Sum/count
+Generates a line where each datapoint is a constant value.
 
 ## Examples
 
