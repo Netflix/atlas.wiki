@@ -49,6 +49,7 @@
 * [min](data-min)
 * [max](data-max)
 * [by](data-by)
+* [head](data-head)
 * [offset](data-offset)
 * [cf-avg](data-cf‐avg)
 * [cf-sum](data-cf‐sum)
