@@ -86,6 +86,7 @@
 * [avg](math-avg)
 * [pct](math-pct)
 * [dist-avg](math-dist‐avg)
+* [dist-max](math-dist‐max)
 * [dist-stddev](math-dist‐stddev)
 
 **stateful**

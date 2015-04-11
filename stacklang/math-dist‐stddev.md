@@ -8,8 +8,8 @@ Shorthand equivalent to writing: `statistic,count,:eq,:sum,statistic,totalOfSqua
 
 ## Examples
 
-### `name,sps,:eq,:dist-stddev`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,playback.startLatency,:eq,:dist-stddev`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/47c333c6.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/9a56ef6a.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/73b09354.png"/></td>
 <s/tr></tbody></table>
