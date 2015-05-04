@@ -120,10 +120,42 @@ There are two helper macros, [des-epic-signal](stateful-des‐epic‐signal) and
 
 Examples:
 
+<pre>
+/api/v1/graph?
+  e=2012-01-01T09:00
+  &h=150
+  &l=0
+  &q=
+    nf.cluster,alerttest,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
+    name,requestsPerSecond,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
+    10,0.1,0.02,0.15,0.15,10,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#des-epic-viz">:des-epic-viz</a>
+  &s=e-6h
+  &tz=UTC
+  &w=750
+</pre>
+
 ![cd7253aa.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cd7253aa.png)
 
 
 Example with no lower bound:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-02T09:00
+  &h=150
+  &l=0
+  &q=
+    nf.cluster,alerttest,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
+    name,requestsPerSecond,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
+    10,0.1,0.02,0.15,NaN,10,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#des-epic-viz">:des-epic-viz</a>
+  &s=e-6h
+  &tz=UTC
+  &w=750
+</pre>
 
 ![1dfef7be.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1dfef7be.png)
 
