@@ -108,11 +108,11 @@ The vertical spans show when the expression would have triggered with due to the
 
 ## Epic Macros
 
-There are two helper macros, [des-epic-signal](stateful-des-epic-signal) and [des-epic-viz](style-des-epic-viz), that match the behavior of the previous epic DES alarms. The first generates a signal line for the alarm. The second creates a visualization to make it easier to see what is happening. Both take the following arguments:
+There are two helper macros, [des-epic-signal](stateful-des‐epic‐signal) and [des-epic-viz](style-des‐epic‐viz), that match the behavior of the previous epic DES alarms. The first generates a signal line for the alarm. The second creates a visualization to make it easier to see what is happening. Both take the following arguments:
 
 * `line` - input line
 * `trainingSize` - training size parameter for DES
-* `alpha` - alpha parameter for DES 
+* `alpha` - alpha parameter for DES
 * `beta` - beta parameter for DES
 * `maxPercent` - percentage offset to use for the upper bound. Can be set to NaN to disable the upper bound check.
 * `minPercent` - percentage offset to use for the lower bound. Can be set to NaN to disable the lower bound check.
