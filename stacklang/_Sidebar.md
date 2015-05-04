@@ -114,3 +114,4 @@
 * [line](style-line)
 * [stack](style-stack)
 * [vspan](style-vspan)
+* [des-epic-viz](style-des‐epic‐viz)

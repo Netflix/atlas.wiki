@@ -8,10 +8,10 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 
 ## Examples
 
-### `42,10,0.1,0.5,0.2,0.2,4,:des-epic-signal`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,10,0.1,0.5,0.2,0.2,4,:des-epic-signal`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/27341acc.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ff555ca0.png"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>0.2</td>
@@ -34,6 +34,6 @@ Shorthand equivalent to writing: `noise,:sset,minPercent,:sset,maxPercent,:sset,
 <td></td>
 <s/tr><tr>
 <td>6</td>
-<td>42</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
 <td></td>
 <s/tr></tbody></table>
