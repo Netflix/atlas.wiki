@@ -5,15 +5,15 @@ The graphs for this example are not pinned to a fixed end time, so the default o
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#area">:area</a>
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-area">:area</a>
   &s=e-1d
 </pre>
 
@@ -26,15 +26,15 @@ Same graph, but with the timezone set to `UTC`:
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#sum">:sum</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#area">:area</a>
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-area">:area</a>
   &s=e-1d
   &tz=UTC
 </pre>
