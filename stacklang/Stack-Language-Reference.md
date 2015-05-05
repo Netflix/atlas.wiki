@@ -3,417 +3,417 @@ Reference for operations available in the stack language. Use the sidebar to nav
 
 ### -rot
 
-* [* a b -- b * a](‐rot)
+* [* a b -- b * a](std-‐rot)
 
 ### 2over
 
-* [? -- ?](2over)
+* [? -- ?](std-2over)
 
 ### abs
 
-* [TimeSeriesExpr -- TimeSeriesExpr](abs)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-abs)
 
 ### add
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](add)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-add)
 
 ### all
 
-* [Query -- DataExpr](all)
+* [Query -- DataExpr](data-all)
 
 ### alpha
 
-* [TimeSeriesExpr String -- StyleExpr](alpha)
+* [TimeSeriesExpr String -- StyleExpr](style-alpha)
 
 ### and
 
-* [Query Query -- Query](and)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](and)
+* [Query Query -- Query](query-and)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-and)
 
 ### area
 
-* [? -- ?](area)
+* [? -- ?](style-area)
 
 ### avg
 
-* [? -- ?](avg)
+* [? -- ?](math-avg)
 
 ### axis
 
-* [TimeSeriesExpr String -- StyleExpr](axis)
+* [TimeSeriesExpr String -- StyleExpr](style-axis)
 
 ### by
 
-* [af:AggregateFunction keys:List -- DataExpr](by)
-* [TimeSeriesExpr keys:List -- TimeSeriesExpr](by)
+* [af:AggregateFunction keys:List -- DataExpr](data-by)
+* [TimeSeriesExpr keys:List -- TimeSeriesExpr](math-by)
 
 ### call
 
-* [? List -- ?](call)
+* [? List -- ?](std-call)
 
 ### cf-avg
 
-* [AggregateFunction -- DataExpr](cf‐avg)
+* [AggregateFunction -- DataExpr](data-cf‐avg)
 
 ### cf-max
 
-* [AggregateFunction -- DataExpr](cf‐max)
+* [AggregateFunction -- DataExpr](data-cf‐max)
 
 ### cf-min
 
-* [AggregateFunction -- DataExpr](cf‐min)
+* [AggregateFunction -- DataExpr](data-cf‐min)
 
 ### cf-sum
 
-* [AggregateFunction -- DataExpr](cf‐sum)
+* [AggregateFunction -- DataExpr](data-cf‐sum)
 
 ### clear
 
-* [* -- <empty>](clear)
+* [* -- <empty>](std-clear)
 
 ### color
 
-* [TimeSeriesExpr String -- StyleExpr](color)
+* [TimeSeriesExpr String -- StyleExpr](style-color)
 
 ### const
 
-* [Double -- TimeSeriesExpr](const)
+* [Double -- TimeSeriesExpr](math-const)
 
 ### count
 
-* [Query -- DataExpr](count)
-* [TimeSeriesExpr -- TimeSeriesExpr](count)
+* [Query -- DataExpr](data-count)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-count)
 
 ### cq
 
-* [Expr Query -- Expr](cq)
+* [Expr Query -- Expr](math-cq)
 
 ### depth
 
-* [ -- N](depth)
+* [ -- N](std-depth)
 
 ### derivative
 
-* [TimeSeriesExpr -- TimeSeriesExpr](derivative)
+* [TimeSeriesExpr -- TimeSeriesExpr](stateful-derivative)
 
 ### des
 
-* [TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr](des)
+* [TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr](stateful-des)
 
 ### des-epic-signal
 
-* [? -- ?](des‐epic‐signal)
+* [? -- ?](stateful-des‐epic‐signal)
 
 ### des-epic-viz
 
-* [? -- ?](des‐epic‐viz)
+* [? -- ?](style-des‐epic‐viz)
 
 ### des-fast
 
-* [? -- ?](des‐fast)
+* [? -- ?](stateful-des‐fast)
 
 ### des-simple
 
-* [? -- ?](des‐simple)
+* [? -- ?](stateful-des‐simple)
 
 ### des-slow
 
-* [? -- ?](des‐slow)
+* [? -- ?](stateful-des‐slow)
 
 ### des-slower
 
-* [? -- ?](des‐slower)
+* [? -- ?](stateful-des‐slower)
 
 ### dist-avg
 
-* [? -- ?](dist‐avg)
+* [? -- ?](math-dist‐avg)
 
 ### dist-max
 
-* [? -- ?](dist‐max)
+* [? -- ?](math-dist‐max)
 
 ### dist-stddev
 
-* [? -- ?](dist‐stddev)
+* [? -- ?](math-dist‐stddev)
 
 ### div
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](div)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-div)
 
 ### drop
 
-* [a -- ](drop)
+* [a -- ](std-drop)
 
 ### dup
 
-* [a -- a a](dup)
+* [a -- a a](std-dup)
 
 ### each
 
-* [items:List f:List -- f(items[0]) ... f(items[N])](each)
+* [items:List f:List -- f(items[0]) ... f(items[N])](std-each)
 
 ### eq
 
-* [k:String v:String -- Query](eq)
+* [k:String v:String -- Query](query-eq)
 
 ### fadd
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](fadd)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-fadd)
 
 ### false
 
-* [ -- Query](false)
+* [ -- Query](query-false)
 
 ### fcall
 
-* [? -- ?](fcall)
+* [? -- ?](std-fcall)
 
 ### fdiv
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](fdiv)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-fdiv)
 
 ### filter
 
-* [TimeSeriesExpr TimeSeriesExpr -- FilterExpr](filter)
+* [TimeSeriesExpr TimeSeriesExpr -- FilterExpr](filter-filter)
 
 ### fmul
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](fmul)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-fmul)
 
 ### format
 
-* [pattern:String args:List -- str:String](format)
+* [pattern:String args:List -- str:String](std-format)
 
 ### fsub
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](fsub)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-fsub)
 
 ### ge
 
-* [k:String v:String -- Query](ge)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](ge)
+* [k:String v:String -- Query](query-ge)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-ge)
 
 ### get
 
-* [k -- vars[k]](get)
+* [k -- vars[k]](std-get)
 
 ### gt
 
-* [k:String v:String -- Query](gt)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](gt)
+* [k:String v:String -- Query](query-gt)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-gt)
 
 ### has
 
-* [k:String -- Query](has)
+* [k:String -- Query](query-has)
 
 ### head
 
-* [DataExpr Int -- DataExpr](head)
+* [DataExpr Int -- DataExpr](data-head)
 
 ### in
 
-* [k:String vs:List -- Query](in)
+* [k:String vs:List -- Query](query-in)
 
 ### integral
 
-* [TimeSeriesExpr -- TimeSeriesExpr](integral)
+* [TimeSeriesExpr -- TimeSeriesExpr](stateful-integral)
 
 ### le
 
-* [k:String v:String -- Query](le)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](le)
+* [k:String v:String -- Query](query-le)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-le)
 
 ### legend
 
-* [TimeSeriesExpr String -- StyleExpr](legend)
+* [TimeSeriesExpr String -- StyleExpr](style-legend)
 
 ### line
 
-* [? -- ?](line)
+* [? -- ?](style-line)
 
 ### list
 
-* [* -- List(*)](list)
+* [* -- List(*)](std-list)
 
 ### ls
 
-* [TimeSeriesExpr String -- StyleExpr](ls)
+* [TimeSeriesExpr String -- StyleExpr](style-ls)
 
 ### lt
 
-* [k:String v:String -- Query](lt)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](lt)
+* [k:String v:String -- Query](query-lt)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-lt)
 
 ### lw
 
-* [TimeSeriesExpr String -- StyleExpr](lw)
+* [TimeSeriesExpr String -- StyleExpr](style-lw)
 
 ### map
 
-* [items:List f:List -- List(f(items[0]) ... f(items[N]))](map)
+* [items:List f:List -- List(f(items[0]) ... f(items[N]))](std-map)
 
 ### max
 
-* [Query -- DataExpr](max)
-* [TimeSeriesExpr -- TimeSeriesExpr](max)
+* [Query -- DataExpr](data-max)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-max)
 
 ### min
 
-* [Query -- DataExpr](min)
-* [TimeSeriesExpr -- TimeSeriesExpr](min)
+* [Query -- DataExpr](data-min)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-min)
 
 ### mul
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](mul)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-mul)
 
 ### ndrop
 
-* [aN ... a0 N -- aN](ndrop)
+* [aN ... a0 N -- aN](std-ndrop)
 
 ### neg
 
-* [TimeSeriesExpr -- TimeSeriesExpr](neg)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-neg)
 
 ### nip
 
-* [? -- ?](nip)
+* [? -- ?](std-nip)
 
 ### nlist
 
-* [aN ... a0 N -- aN List(aN-1 ... a0)](nlist)
+* [aN ... a0 N -- aN List(aN-1 ... a0)](std-nlist)
 
 ### not
 
-* [Query -- Query](not)
+* [Query -- Query](query-not)
 
 ### offset
 
-* [TimeSeriesExpr Duration -- TimeSeriesExpr](offset)
-* [TimeSeriesExpr List -- StyleExpr](offset)
+* [TimeSeriesExpr Duration -- TimeSeriesExpr](data-offset)
+* [TimeSeriesExpr List -- StyleExpr](style-offset)
 
 ### or
 
-* [Query Query -- Query](or)
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](or)
+* [Query Query -- Query](query-or)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-or)
 
 ### over
 
-* [a b -- a b a](over)
+* [a b -- a b a](std-over)
 
 ### pct
 
-* [? -- ?](pct)
+* [? -- ?](math-pct)
 
 ### per-step
 
-* [TimeSeriesExpr -- TimeSeriesExpr](per‐step)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-per‐step)
 
 ### pick
 
-* [aN ... a0 N -- aN ... a0 aN](pick)
+* [aN ... a0 N -- aN ... a0 aN](std-pick)
 
 ### random
 
-* [ -- TimeSeriesExpr](random)
+* [ -- TimeSeriesExpr](math-random)
 
 ### re
 
-* [k:String v:String -- Query](re)
+* [k:String v:String -- Query](query-re)
 
 ### reic
 
-* [k:String v:String -- Query](reic)
+* [k:String v:String -- Query](query-reic)
 
 ### roll
 
-* [aN ... a0 N -- aN-1 ... a0 aN](roll)
+* [aN ... a0 N -- aN-1 ... a0 aN](std-roll)
 
 ### rolling-count
 
-* [TimeSeriesExpr n:Int -- TimeSeriesExpr](rolling‐count)
+* [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-rolling‐count)
 
 ### rot
 
-* [a ... b -- ... b a](rot)
+* [a ... b -- ... b a](std-rot)
 
 ### set
 
-* [k v -- ](set)
+* [k v -- ](std-set)
 
 ### sqrt
 
-* [TimeSeriesExpr -- TimeSeriesExpr](sqrt)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-sqrt)
 
 ### sset
 
-* [? -- ?](sset)
+* [? -- ?](std-sset)
 
 ### stack
 
-* [? -- ?](stack)
+* [? -- ?](style-stack)
 
 ### stat
 
-* [TimeSeriesExpr String -- FilterExpr](stat)
+* [TimeSeriesExpr String -- FilterExpr](filter-stat)
 
 ### stat-avg
 
-* [ -- FilterExpr](stat‐avg)
+* [ -- FilterExpr](filter-stat‐avg)
 
 ### stat-avg-mf
 
-* [? -- ?](stat‐avg‐mf)
+* [? -- ?](filter-stat‐avg‐mf)
 
 ### stat-max
 
-* [ -- FilterExpr](stat‐max)
+* [ -- FilterExpr](filter-stat‐max)
 
 ### stat-max-mf
 
-* [? -- ?](stat‐max‐mf)
+* [? -- ?](filter-stat‐max‐mf)
 
 ### stat-min
 
-* [ -- FilterExpr](stat‐min)
+* [ -- FilterExpr](filter-stat‐min)
 
 ### stat-min-mf
 
-* [? -- ?](stat‐min‐mf)
+* [? -- ?](filter-stat‐min‐mf)
 
 ### stat-total
 
-* [ -- FilterExpr](stat‐total)
+* [ -- FilterExpr](filter-stat‐total)
 
 ### sub
 
-* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](sub)
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-sub)
 
 ### sum
 
-* [Query -- DataExpr](sum)
-* [TimeSeriesExpr -- TimeSeriesExpr](sum)
+* [Query -- DataExpr](data-sum)
+* [TimeSeriesExpr -- TimeSeriesExpr](math-sum)
 
 ### swap
 
-* [a b -- b a](swap)
+* [a b -- b a](std-swap)
 
 ### time
 
-* [String -- TimeSeriesExpr](time)
+* [String -- TimeSeriesExpr](math-time)
 
 ### trend
 
-* [TimeSeriesExpr window:Duration -- TimeSeriesExpr](trend)
+* [TimeSeriesExpr window:Duration -- TimeSeriesExpr](stateful-trend)
 
 ### true
 
-* [ -- Query](true)
+* [ -- Query](query-true)
 
 ### tuck
 
-* [? -- ?](tuck)
+* [? -- ?](std-tuck)
 
 ### vspan
 
-* [? -- ?](vspan)
+* [? -- ?](style-vspan)
 
