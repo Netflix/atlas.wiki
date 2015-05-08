@@ -102,6 +102,17 @@
 * [rolling-count](stateful-rolling‐count)
 * [trend](stateful-trend)
 
+**filter**
+* [filter](filter-filter)
+* [stat](filter-stat)
+* [stat-avg](filter-stat‐avg)
+* [stat-avg-mf](filter-stat‐avg‐mf)
+* [stat-max](filter-stat‐max)
+* [stat-max-mf](filter-stat‐max‐mf)
+* [stat-min](filter-stat‐min)
+* [stat-min-mf](filter-stat‐min‐mf)
+* [stat-total](filter-stat‐total)
+
 **style**
 * [alpha](style-alpha)
 * [area](style-area)
