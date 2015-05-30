@@ -7,6 +7,11 @@
 Compute the sum of all the time series that match the query. Sum is the default aggregate
 used if a query is specified with no explicit aggregate function.
 
+ Sum     | 3.0 | 4.0 | NaN |
+---------|-----|-----|-----|
+ Input 1 | 2.0 | 4.0 | NaN |
+ Input 2 | 1.0 | NaN | NaN |
+
 ## Examples
 
 ### `name,sps,:eq,:sum`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>

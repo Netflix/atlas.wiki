@@ -4,7 +4,13 @@
 
 ## Summary
 
-Compute the sum of all the time series that match the query.
+For each interval compute the max of the values from all the time series that match
+the query.
+
+ Max     | 2.0 | 4.0 | NaN |
+---------|-----|-----|-----|
+ Input 1 | 2.0 | 4.0 | NaN |
+ Input 2 | 1.0 | NaN | NaN |
 
 ## Examples
 
