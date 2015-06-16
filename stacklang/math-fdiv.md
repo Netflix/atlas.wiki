@@ -4,9 +4,20 @@
 
 ## Summary
 
-Compute a new time series where each interval has the value `(a / b)` where `a`
- and `b` are the corresponding intervals in the input time series. If `b` is 0, then
- NaN will be returned as the value for the interval.
+Floating point division operator. Compute a new time series where each interval has the
+ value `(a / b)` where `a` and `b` are the corresponding intervals in the input time
+ series. If `b` is 0, then NaN will be returned as the value for the interval.
+
+ :fdiv   | 2.0 | NaN | Inf | NaN | NaN |
+---------|-----|-----|-----|-----|-----|
+ Input 1 | 2.0 | 0.0 | 1.0 | 1.0 | NaN |
+ Input 2 | 1.0 | 0.0 | 0.0 | NaN | NaN |
+
+Note in many cases `NaN` will appear in data, e.g., if a node was brought up and started
+reporting in the middle of the time window for the graph. Zero divided by zero can also
+occur due to lack of activity in some windows. Unless you really need strict floating
+point behavior, use the [div](math-div) operator to get behavior more appropriate for
+graphs.
 
 ## Examples
 

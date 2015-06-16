@@ -7,7 +7,7 @@
 Compute a new time series where each interval has the value `(a / b)` where `a`
  and `b` are the corresponding intervals in the input time series. If `a` and `b` are 0,
  then 0 will be returned for the interval. If only `b` is 0, then NaN will be returned as
- the value for the interval.
+ the value for the interval. Sample data:
 
  :div    | 0.5 | 0.0 | NaN | NaN | NaN |
 ---------|-----|-----|-----|-----|-----|

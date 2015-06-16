@@ -7,6 +7,13 @@
 Compute a new time series where each interval has the value `(a subtractNaN b)` where `a`
  and `b` are the corresponding intervals in the input time series.
 
+ :sub    | 1.0 | 0.0 | 1.0 | 1.0 | NaN |
+---------|-----|-----|-----|-----|-----|
+ Input 1 | 2.0 | 0.0 | 1.0 | 1.0 | NaN |
+ Input 2 | 1.0 | 0.0 | 0.0 | NaN | NaN |
+
+Use the [fsub](math-fsub) operator to get strict floating point behavior.
+
 ## Examples
 
 ### `name,sps,:eq,42,:sub`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
