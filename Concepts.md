@@ -33,4 +33,3 @@ In Atlas this usually refers to normalizing data points to step boundaries.
 Metadata plus a set of data points reported at a regular interval. In Atlas the metadata is a set of string key value pairs called tags. A data point is a pair consisting of a timestamp and value. For Atlas the value is typically a double. 
 
 
-

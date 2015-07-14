@@ -59,4 +59,3 @@ Query expression used to select a set of metrics and manipulate them for
 presentation in a graph. The query expression can use query
 and std commands described in the reference. 
 
-

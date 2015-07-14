@@ -1,3 +1,22 @@
 
-/api/v1/graph?s=e-1w&e=2012-01-01T00:00&q=name,sps,:eq,nf.cluster,nccp-silverlight,:eq,:and,:sum,000000,:color,silverlight,:legend,name,sps,:eq,nf.cluster,nccp-xbox,:eq,:and,:sum,ccccff,:color,xbox,:legend
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    000000,<a href="https://github.com/Netflix/atlas/wiki/style-color">:color</a>,
+    silverlight,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    ccccff,<a href="https://github.com/Netflix/atlas/wiki/style-color">:color</a>,
+    xbox,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+  &s=e-1w
+</pre>
+
+![7a3e55ca.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7a3e55ca.png)
 
