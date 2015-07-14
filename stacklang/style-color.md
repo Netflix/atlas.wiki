@@ -34,3 +34,14 @@ Set the color for the line. The value should be one of:
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png"/></td>
 <td></td>
 <s/tr></tbody></table>
+
+
+### `name,sps,:eq,:sum,40,:alpha,f00,:color`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td>f00</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/67d14ec5.png"/></td>
+<s/tr><tr>
+<td>1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/331dcc71.png"/></td>
+<td></td>
+<s/tr></tbody></table>
