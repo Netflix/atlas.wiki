@@ -3,7 +3,11 @@
 (DES) is a simple technique for generating a smooth trend line from another time series. This
 technique is often used to generate a dynamic threshold for alerting.
 
-> :warning: Alerts on dynamic thresholds should be expected to be noisy. They are looking for strange behavior rather than an actual problem causing impact. Make sure you will actually spend the time to tune and investigate the alarms before using this approach. See the [alerting philosophy](Alerting-Philosophy) guide for more information on best practices.  
+> :warning: Alerts on dynamic thresholds should be expected to be noisy. They are looking
+for strange behavior rather than an actual problem causing impact. Make sure you will
+actually spend the time to tune and investigate the alarms before using this approach.
+See the [alerting philosophy](Alerting-Philosophy) guide for more information on best
+practices.
 
 ## Tuning
 
@@ -16,39 +20,40 @@ The [:des](Stack-Language-Reference#des) operator takes 4 parameters:
 
 ### Training
 
-The training parameter defines how many intervals to allow the DES to warmup. In the graph below the gaps from the start of the chart to the smooted lines reflects the training window used:
+The training parameter defines how many intervals to allow the DES to warmup. In the graph
+below the gaps from the start of the chart to the smooted lines reflects the training window
+used:
 
-```wiki.script
-graph.image("/api/v1/graph?q=:true,800,:fadd,input,:legend,:true,400,:fadd,30,0.1,1,:des,training+%3D+30,:legend,:true,90,0.1,1,:des,training+%3D+90,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0&s=e-2d", false)
-```
+![5a35a758.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5a35a758.png)
 
-Typically a training window of 10 has been sufficient as DES will adjust to the input fairly quick. 
-However, in some cases if there is a massive change in the input it can cause DES to oscillate, for example:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-01T09:00&s=e-6h&w=750&h=150&q=nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:sum,:dup,10,0.1,0.5,:des,0.9,:mul,:2over,:lt,:rot,$name,:legend,:rot,prediction,:legend,:rot,:vspan,60,:alpha,alert+triggered,:legend", false)
-```
- 
+Typically a training window of 10 has been sufficient as DES will adjust to the input fairly
+quick. However, in some cases if there is a massive change in the input it can cause DES to
+oscillate, for example:
+
+![fa5f443a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fa5f443a.png)
+
 
 ### Alpha
 
-Alpha is the data smoothing factor. A value of 1 means no smoothing. The closer the value gets to 0 the smoother the line should get. Example:
+Alpha is the data smoothing factor. A value of 1 means no smoothing. The closer the value
+gets to 0 the smoother the line should get. Example:
 
-```wiki.script
-graph.image("/api/v1/graph?q=:true,1200,:fadd,input,:legend,:true,10,1,1,:des,800,:fadd,alpha+%3D+1,:legend,:true,10,0.1,1,:des,400,:fadd,alpha+%3D+0.1,:legend,:true,10,0.01,1,:des,alpha+%3D+0.01,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0&s=e-2d", false)
-```
+![d11fd279.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d11fd279.png)
+
 
 ### Beta
 
-Beta is a trend smoothing factor. Visually it is most apparent when alpha is small. Example with `alpha = 0.01`:
+Beta is a trend smoothing factor. Visually it is most apparent when alpha is small. Example
+with `alpha = 0.01`:
 
-```wiki.script
-graph.image("/api/v1/graph?q=:true,1200,:fadd,input,:legend,:true,10,0.01,1,:des,800,:fadd,beta+%3D+1,:legend,:true,10,0.01,0.1,:des,400,:fadd,beta+%3D+0.1,:legend,:true,10,0.01,0.01,:des,beta+%3D+0.01,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0&s=e-2d", false)
-```
+![4fd334b8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/4fd334b8.png)
+
 
 ## Recommended Values
 
-Experimentally we have converged on 3 sets of values based on how quickly it should adjust to changing levels in the input signal.
+Experimentally we have converged on 3 sets of values based on how quickly it should adjust
+to changing levels in the input signal.
 
 | Helper                                             | Alpha  | Beta  |
 |----------------------------------------------------|--------|-------|
@@ -59,21 +64,20 @@ Experimentally we have converged on 3 sets of values based on how quickly it sho
 
 Here is an example of how they behave for a sharp drop and recovery:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-01T09:00&s=e-6h&w=750&h=150&q=:true,input,:legend,:true,:des-fast,des-fast,:legend,:true,:des-slower,des-slower,:legend,:true,:des-slow,des-slow,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each", false)
-```
+![f2d7a074.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f2d7a074.png)
+
 
 For a more gradual drop:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-02T09:00&s=e-6h&w=750&h=150&q=:true,input,:legend,:true,:des-fast,des-fast,:legend,:true,:des-slower,des-slower,:legend,:true,:des-slow,des-slow,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0", false)
-```
+![d9edd36f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d9edd36f.png)
+
 
 If the drop is smooth enough then DES can adjust without ever triggering.
 
 ## Alerting
 
-For alerting purposes the DES line will typically get multiplied by a fraction and then checked to see whether the input line drops below the DES value for a given interval. 
+For alerting purposes the DES line will typically get multiplied by a fraction and then
+checked to see whether the input line drops below the DES value for a given interval.
 
 ```
 # Query to generate the input line
@@ -104,19 +108,21 @@ name,requestsPerSecond,:eq,:and,
 :rot,$name,:legend,
 ```
 
-The vertical spans show when the expression would have triggered with due to the input dropping below the DES line at 85%:
+The vertical spans show when the expression would have triggered with due to the input
+dropping below the DES line at 85%:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-01T09:00&s=e-6h&w=750&h=150&q=:true,:true,0.85,:mul,:des-fast,:2over,:lt,:vspan,40,:alpha,:rot,input,:legend,:rot,des-fast,:legend,:rot,triggered,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0", false)
-```
+![b0a33c92.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b0a33c92.png)
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-02T09:00&s=e-6h&w=750&h=150&q=:true,:true,0.85,:mul,:des-fast,:2over,:lt,:vspan,40,:alpha,:rot,input,:legend,:rot,des-fast,:legend,:rot,triggered,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0", false)
-```
+
+![fcff822d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fcff822d.png)
+
 
 ## Epic Macros
 
-There are two helper macros, [des-epic-signal](stateful-des‐epic‐signal) and [des-epic-viz](style-des‐epic‐viz), that match the behavior of the previous epic DES alarms. The first generates a signal line for the alarm. The second creates a visualization to make it easier to see what is happening. Both take the following arguments:
+There are two helper macros, [des-epic-signal](stateful-des‐epic‐signal) and
+[des-epic-viz](style-des‐epic‐viz), that match the behavior of the previous epic DES alarms.
+The first generates a signal line for the alarm. The second creates a visualization to make
+it easier to see what is happening. Both take the following arguments:
 
 * `line` - input line
 * `trainingSize` - training size parameter for DES
@@ -128,13 +134,43 @@ There are two helper macros, [des-epic-signal](stateful-des‐epic‐signal) and
 
 Examples:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-01T09:00&s=e-6h&w=750&h=150&q=nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:sum,10,0.1,0.02,0.15,0.15,10,:des-epic-viz&l=0", true)
-```
+<pre>
+/api/v1/graph?
+  e=2012-01-01T09:00
+  &h=150
+  &l=0
+  &q=
+    nf.cluster,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    name,requestsPerSecond,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    10,0.1,0.02,0.15,0.15,10,<a href="https://github.com/Netflix/atlas/wiki/style-des‐epic‐viz">:des-epic-viz</a>
+  &s=e-6h
+  &tz=UTC
+  &w=750
+</pre>
+
+![cd7253aa.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cd7253aa.png)
+
 
 Example with no lower bound:
 
-```wiki.script
-graph.image("/api/v1/graph?tz=UTC&e=2012-01-02T09:00&s=e-6h&w=750&h=150&q=nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:sum,10,0.1,0.02,0.15,NaN,10,:des-epic-viz&l=0", true)
-```
+<pre>
+/api/v1/graph?
+  e=2012-01-02T09:00
+  &h=150
+  &l=0
+  &q=
+    nf.cluster,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    name,requestsPerSecond,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    10,0.1,0.02,0.15,NaN,10,<a href="https://github.com/Netflix/atlas/wiki/style-des‐epic‐viz">:des-epic-viz</a>
+  &s=e-6h
+  &tz=UTC
+  &w=750
+</pre>
 
+![1dfef7be.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1dfef7be.png)
+
+    
