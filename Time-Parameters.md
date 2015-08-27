@@ -10,7 +10,7 @@ Time zone can be any valid [time zone id](Time-Zones) string.
 
 ## Absolute Times
 
-Absolute times can be specified by [name](#namedtimes) or as a [timestamp](#timestamp). 
+Absolute times can be specified by [name](#named-times) or as a [timestamp](#timestamp). 
 
 ### Named Times
 
@@ -44,7 +44,7 @@ treated as a timestamp in milliseconds. So times from the epoch to
 1970-01-25T20:31:23 cannot be represented in the millisecond form. In practice,
 this limitation has not been a problem.
 
-The first three formats above can also be used with an [explicit time zone](#zoneoffsets).
+The first three formats above can also be used with an [explicit time zone](#zone-offsets).
 
 ### Zone Offsets
 
