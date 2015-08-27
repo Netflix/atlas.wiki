@@ -10,7 +10,7 @@ Time zone can be any valid [time zone id](Time-Zones) string.
 
 ## Absolute Times
 
-Absolute times can be specified by [name](#named-times) or as a [timestamp](#timestamp). 
+Absolute times can be specified by [name](#named-times) or as a [timestamp](#timestamps). 
 
 ### Named Times
 
