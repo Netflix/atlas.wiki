@@ -26,7 +26,7 @@ executed. For example, with graphs it is common to set the end time to `now`.
 
 ### Timestamps
 
-Explicit timestamps can use the following formats:
+Explicit timestamps can use the following [formats](http://pubs.opengroup.org/onlinepubs/009695399/functions/strftime.html):
 
 | Format | Description |
 |--------|-------------|
