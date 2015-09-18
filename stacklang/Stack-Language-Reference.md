@@ -336,9 +336,29 @@ Reference for operations available in the stack language. Use the sidebar to nav
 
 * [a ... b -- ... b a](std-rot)
 
+#### sdes-fast
+
+* [? -- ?](stateful-sdes‐fast)
+
+#### sdes-simple
+
+* [? -- ?](stateful-sdes‐simple)
+
+#### sdes-slow
+
+* [? -- ?](stateful-sdes‐slow)
+
+#### sdes-slower
+
+* [? -- ?](stateful-sdes‐slower)
+
 #### set
 
 * [k v -- ](std-set)
+
+#### sliding-des
+
+* [TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr](stateful-sliding‐des)
 
 #### sqrt
 
