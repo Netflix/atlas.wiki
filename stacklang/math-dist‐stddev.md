@@ -1,10 +1,11 @@
 ## Signature
 
-`? -- ?`
+`Query -- TimeSeriesExpr`
 
 ## Summary
 
-Shorthand equivalent to writing: `statistic,count,:eq,:sum,statistic,totalOfSquares,:eq,:sum,:mul,statistic,(,totalAmount,totalTime,),:in,:sum,:dup,:mul,:sub,statistic,count,:eq,:sum,:dup,:mul,:div,:sqrt,:swap,:cq`
+Compute standard deviation for [timers](https://github.com/Netflix/spectator/wiki/Timer-Usage)
+and [distribution summaries](https://github.com/Netflix/spectator/wiki/Distribution-Summary-Usage).
 
 ## Examples
 
