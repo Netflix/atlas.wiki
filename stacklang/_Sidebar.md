@@ -100,11 +100,11 @@
 * [des-slower](stateful-des‐slower)
 * [integral](stateful-integral)
 * [rolling-count](stateful-rolling‐count)
+* [sdes](stateful-sdes)
 * [sdes-fast](stateful-sdes‐fast)
 * [sdes-simple](stateful-sdes‐simple)
 * [sdes-slow](stateful-sdes‐slow)
 * [sdes-slower](stateful-sdes‐slower)
-* [sliding-des](stateful-sliding‐des)
 * [trend](stateful-trend)
 
 **filter**
