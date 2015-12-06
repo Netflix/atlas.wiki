@@ -6,6 +6,8 @@
 
 Create a list with the top N items on the stack.
 
+Since: 1.5.0
+
 ## Examples
 
 ### `a,0,:nlist`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>

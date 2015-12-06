@@ -7,6 +7,8 @@
 Restrict the output to the first `N` lines from the input expression. The lines will be
 chosen based on a lexical ordering of the group by keys.
 
+Since: 1.5.0
+
 ## Examples
 
 ### `name,sps,:eq,4,:head`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>

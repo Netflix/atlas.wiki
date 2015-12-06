@@ -6,6 +6,8 @@
 
 Push the depth of the stack.
 
+Since: 1.5.0
+
 ## Examples
 
 ### `,:depth`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
