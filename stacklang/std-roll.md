@@ -6,8 +6,6 @@
 
 Rotate an item in the stack and put it on the top.
 
-Since: 1.5.0
-
 ## Examples
 
 ### `a,0,:roll`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>

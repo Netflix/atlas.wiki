@@ -6,8 +6,6 @@
 
 Pick an item in the stack and put a copy on the top.
 
-Since: 1.5.0
-
 ## Examples
 
 ### `a,0,:pick`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>

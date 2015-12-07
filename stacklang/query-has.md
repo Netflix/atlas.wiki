@@ -4,7 +4,21 @@
 
 ## Summary
 
-Query expression that matches time series with `tags.contains(k)`.
+Query expression that matches time series that have a key with the specified name.
+Suppose you have three time series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=http.requests, status=400, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=server`
+
+The query `status,:has` would match:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=http.requests, status=400, nf.app=server`
+
+The query `type,:has` would match:
+
+* `name=sys.cpu, type=user, nf.app=server`
 
 ## Examples
 
