@@ -4,7 +4,16 @@
 
 ## Summary
 
-Query expression that will match iff both sub queries match.
+Query expression that matches if both sub queries match. Suppose you have three time
+series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
+
+The query `name,sys.cpu,:eq,nf.app,foo,:eq,:and` would match:
+
+* `name=sys.cpu, type=user, nf.app=foo`
 
 ## Examples
 

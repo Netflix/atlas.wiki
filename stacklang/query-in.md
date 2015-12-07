@@ -4,7 +4,17 @@
 
 ## Summary
 
-Query expression that matches time series with `vs.contains(tags[k])`.
+Query expression that matches time series where the value for a given key is in the
+provided set. Suppose you have three time series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
+
+The query `nf.app,(,foo,bar,),:in` would match:
+
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
 
 ## Examples
 

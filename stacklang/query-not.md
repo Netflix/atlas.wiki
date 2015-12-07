@@ -4,7 +4,16 @@
 
 ## Summary
 
-Query expression that will match if the sub query doesn't match.
+Query expression that matches if the sub query does not matches.
+Suppose you have three time series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
+
+The query `name,sys.cpu,:eq,:not` would match:
+
+* `name=http.requests, status=200, nf.app=server`
 
 ## Examples
 

@@ -4,10 +4,24 @@
 
 ## Summary
 
-Query expression that matches time series with `tags[k] =~ /^v/i`.
+Query expression that matches time series with a value that matches the provided regular
+expression with case insensitive matching enabled.
 
-> :warning: This operation requires a full scan and should be avoided it at all
-possible.
+> :warning: This operation always requires a full scan and should be avoided if at all
+possible. Queries using this operation may be de-priortized.
+
+See the [java regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)
+
+Suppose you have three time series:
+
+* `name=http.numRequests, status=200, nf.app=server`
+* `name=http.numrequests, status=400, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=server`
+
+The query `name,http.numrequests,:reic` would match:
+
+* `name=http.numRequests, status=200, nf.app=server`
+* `name=http.numrequests, status=400, nf.app=server`
 
 ## Examples
 

@@ -4,7 +4,20 @@
 
 ## Summary
 
-Query expression that will match if either sub query matches.
+Query expression that matches if either sub query matches. Suppose you have three time
+series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
+
+The query `nf.app,foo,:eq,nf.app,bar,:eq,:or` would match:
+
+* `name=sys.cpu, type=user, nf.app=foo`
+* `name=sys.cpu, type=user, nf.app=bar`
+
+Note for the example above where both sides are for the same key, [:in](query-in) is a
+better option.
 
 ## Examples
 

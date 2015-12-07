@@ -4,10 +4,26 @@
 
 ## Summary
 
-Query expression that matches time series with `tags[k] =~ /^v/`.
+Query expression that matches time series with a value that matches the provided regular
+expression.
 
 > :warning: Regular expressions without a clear prefix force a full scan and should be
 avoided.
+
+See the [java regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)
+docs for more information about supported patterns. The regex will be anchored to the start
+and should have a clear prefix.
+
+Suppose you have four time series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=http.requests, status=400, nf.app=server`
+* `name=http.requests, status=404, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=server`
+
+The query `status,4(?!04),:re` would match 4xx status codes other than 404:
+
+* `name=http.requests, status=400, nf.app=server`
 
 ## Examples
 
