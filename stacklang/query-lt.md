@@ -4,7 +4,20 @@
 
 ## Summary
 
-Query expression that matches time series with `tags[k] < v`.
+Query expression that matches time series where the value for a given key is less than
+the provided value. Suppose you have three time series:
+
+* `name=http.requests, status=200, nf.app=server`
+* `name=http.requests, status=400, nf.app=server`
+* `name=sys.cpu, type=user, nf.app=server`
+
+The query `status,400,:lt` would be equivalent to an infix query like
+`status < 400` and would match:
+
+* `name=http.requests, status=200, nf.app=server`
+
+Note that all tag values are strings and will be compared lexically not numerically. So
+for example 100 would be less than 2.
 
 ## Examples
 
