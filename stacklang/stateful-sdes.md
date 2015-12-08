@@ -7,6 +7,8 @@
 Experimental alternative to DES. Should only be used for testing and may change or be
 removed in the future with no notice.
 
+Since: 1.5.0
+
 ## Examples
 
 ### `name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:sdes`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
