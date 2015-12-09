@@ -1,10 +1,21 @@
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr
+training:Int
+alpha:Double
+beta:Double
+maxPercent:Double
+minPercent:Double
+noise:Double         -- TimeSeriesExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `:des-epic-signal,:vspan,40,:alpha,triggered,:legend,line,:get,line,:legend,minPredNoiseBound,:get,minPredNoiseBound,:legend,minPredPercentBound,:get,minPredPercentBound,:legend,maxPredNoiseBound,:get,maxPredNoiseBound,:legend,maxPredPercentBound,:get,maxPredPercentBound,:legend`
+Helper for configuring [[DES]] in a manner compatible with legacy epic alerts. For more
+information see the [epic macros](DES#epic-macros) section of the DES page.
 
 ## Examples
 
