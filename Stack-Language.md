@@ -61,7 +61,7 @@ it is important to note that not all time series will have the same set of tag k
 The tags are used to identify a time series, which conceptually is a set of timestamp value pairs.
 Here is a simplifed data set shown as a table:
 
-|* name      *|* app *|* node *|* values                       *|
+| name        | app   | node   | values                         |
 |-------------|-------|--------|--------------------------------|
 | cpuUsage    | www   | i-01   | [(05:00, 33.0), (05:01, 31.0)] |
 | cpuUsage    | www   | i-02   | [(05:00, 20.0), (05:01, 37.0)] |
@@ -101,7 +101,7 @@ select * from time_series where node = 'i-01';
 
 Using the [example data set](#data-model) this query would return the following subset:
 
-|* name      *|* app *|* node *|* values                       *|
+| name        | app   | node   | values                         |
 |-------------|-------|--------|--------------------------------|
 | cpuUsage    | www   | i-01   | [(05:00, 33.0), (05:01, 31.0)] |
 | diskUsage   | www   | i-01   | [(05:00,  9.0), (05:01,  9.0)] |
@@ -114,7 +114,7 @@ node,i-01,:eq,name,cpuUsage,:eq,:and
 
 This would result in:
 
-|* name      *|* app *|* node *|* values                       *|
+| name        | app   | node   | values                         |
 |-------------|-------|--------|--------------------------------|
 | cpuUsage    | www   | i-01   | [(05:00, 33.0), (05:01, 31.0)] |
 
