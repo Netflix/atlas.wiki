@@ -65,6 +65,7 @@ Here is a simplifed data set shown as a table:
 |-------------|-------|--------|--------------------------------|
 | cpuUsage    | www   | i-01   | [(05:00, 33.0), (05:01, 31.0)] |
 | cpuUsage    | www   | i-02   | [(05:00, 20.0), (05:01, 37.0)] |
+| cpuUsage    | db    | i-03   | [(05:00, 57.0), (05:01, 62.0)] |
 | diskUsage   | www   | i-01   | [(05:00,  9.0), (05:01,  9.0)] |
 | diskUsage   | www   | i-02   | [(05:00,  7.0), (05:01,  8.0)] |
 | requestRate | www   |        | [(05:00, 33.0), (05:01, 31.0)] |
@@ -121,22 +122,37 @@ This would result in:
 ### Aggregation
 
 An aggregation function maps a set of time series that matched the query to a single time series.
-The following aggregates are supported:
+Atlas supports four aggregate functions: [sum](data-sum), [min](data-min), [max](data-max), and
+[count](data-count). If no aggregate is specified on an expression, then [sum](data-sum) will be
+used implicitly.
+
+Using the [example data set](#data-model), these two expressions would be equivalent:
 
 ```
-app,web,:eq,name,cpu,:eq,:and,:sum
+app,www,:eq,name,cpuUsage,:eq,:and
+app,www,:eq,name,cpuUsage,:eq,:and,:sum
 ```
 
+And would result in a single output time series:
+
+| name        | app   | values                         |
+|-------------|-------|--------------------------------|
+| cpuUsage    | www   | [(05:00, 53.0), (05:01, 68.0)] |
+
+Note that the node is not present in the output. The set of tags on the output will be ones
+with exact matches in the query clause or explicitly listed in the [group by](#group-by).
+
+If you wanted the max cpu for the application, then you would write:
+
 ```
-app,web,:eq,name,cpu,:eq,:and,:avg
+app,www,:eq,name,cpuUsage,:eq,:and,:max
 ```
 
-TODO: Group by
-
-### Math
+What if we want the average? The [count](data-count) aggregate is used to determine how many time
+series had a value for a given time. To get the average we divide the sum by the count. 
 
 ```
-app,web,:eq,name,cpu,:eq,:and,
+app,www,:eq,name,cpuUsage,:eq,:and,
 :dup,
 :sum,
 :swap,
@@ -144,14 +160,80 @@ app,web,:eq,name,cpu,:eq,:and,
 :div
 ```
 
+There is a helper macro [:avg](math-avg) that will do this for you, so you can write:
+
 ```
-SUM(q1) / COUNT(q1)
+app,www,:eq,name,cpuUsage,:eq,:and,:avg
 ```
+
+### Group By
+
+In many cases we want to group the results that were selected and return one aggregate per
+group. As an example suppose I want to see maximum cpu usage by application:
+
+```
+name,cpuUsage,:eq,:max,(,app,),:by
+```
+
+Using the [example data set](#data-model), this would result in a two output time series:
+
+| name        | app   | values                         |
+|-------------|-------|--------------------------------|
+| cpuUsage    | www   | [(05:00, 33.0), (05:01, 37.0)] |
+| cpuUsage    | db    | [(05:00, 57.0), (05:01, 62.0)] |
+
+### Math
+
+Once you have a set of lines, it can be useful to manipulate them. The supported operations
+generally fall into two categories: unary operations to alter a single time series and binary
+operations that combine two time series.
+ 
+Examples of unary operations are [negate](math-neg) and [absolute value](math-abs). To apply
+the absolute value:
+
+```
+app,web,:eq,name,cpu,:eq,:and,:sum,:abs
+```
+
+Multiple operations can be applied, for example, negating the line then applying the absolute
+value:
+
+```
+app,web,:eq,name,cpu,:eq,:and,:sum,:neg,:abs
+```
+
+Common binary operations are [add](math-add), [subtract](math-sub), [multiply](math-mul), and
+[divide](math-div). The [aggregation section](#aggregation) has an example of using divide to
+compute the average.
+
+For a complete list see the [math section](Stack-Language-Reference) of the reference page.
 
 ### Presentation
 
-* legend
-* color
-* line width
+Once you have a final expression, you can apply presentation settings to alter how a time
+series is displayed in the chart. One of the most common examples is setting the label
+to use for the [legend](style-legend):
 
-## Manipulating the Stack
+```
+app,www,:eq,name,cpuUsage,:eq,:and,:avg,
+average cpu usage,:legend
+```
+
+You can also use tag keys as variables in the legend text, for example, setting the legend to
+the application:
+
+```
+app,www,:eq,name,cpuUsage,:eq,:and,:avg,(,app,),:by,
+$(app),:legend
+```
+
+It is also common to adjust the how the lines are shown. For example, to stack each of the lines
+we can use the [:stack](style-stack) command to adjust the line style:
+
+```
+app,www,:eq,name,cpuUsage,:eq,:and,:avg,(,app,),:by,
+:stack,
+$(app),:legend
+```
+
+For a complete list see the [style section](Stack-Language-Reference) of the reference page.
