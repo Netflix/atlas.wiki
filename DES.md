@@ -24,7 +24,7 @@ The training parameter defines how many intervals to allow the DES to warmup. In
 below the gaps from the start of the chart to the smoothed lines reflects the training window
 used:
 
-![5a35a758.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5a35a758.png)
+![bfc8f139.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/bfc8f139.png)
 
 
 Typically a training window of 10 has been sufficient as DES will adjust to the input fairly
@@ -39,7 +39,7 @@ oscillate, for example:
 Alpha is the data smoothing factor. A value of 1 means no smoothing. The closer the value
 gets to 0 the smoother the line should get. Example:
 
-![d11fd279.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d11fd279.png)
+![16c8869d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/16c8869d.png)
 
 
 ### Beta
@@ -47,7 +47,7 @@ gets to 0 the smoother the line should get. Example:
 Beta is a trend smoothing factor. Visually it is most apparent when alpha is small. Example
 with `alpha = 0.01`:
 
-![4fd334b8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/4fd334b8.png)
+![7632e077.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7632e077.png)
 
 
 ## Recommended Values
