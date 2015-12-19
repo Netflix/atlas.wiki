@@ -608,7 +608,7 @@ At Netflix the most common ids in use are:
 ## By Display Name
 
 Short display names are used in some views, such as multi-timezone plots. This table
-provides a reference of the diplay name to the id.
+provides a reference of the display name to the id.
 
 
  Short Display Name | Zone Ids |

@@ -21,7 +21,7 @@ The [:des](Stack-Language-Reference#des) operator takes 4 parameters:
 ### Training
 
 The training parameter defines how many intervals to allow the DES to warmup. In the graph
-below the gaps from the start of the chart to the smooted lines reflects the training window
+below the gaps from the start of the chart to the smoothed lines reflects the training window
 used:
 
 ![5a35a758.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/5a35a758.png)
