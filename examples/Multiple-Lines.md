@@ -16,5 +16,5 @@ This updates the single line example and adds another line representing the numb
     <a href="https://github.com/Netflix/atlas/wiki/style-area">:area</a>
 </pre>
 
-![b5f94054.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b5f94054.png)
+![b5f94054.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b5f94054.png)
 

@@ -11,5 +11,5 @@ Sample graph showing a single line representing the number of starts per second 
     <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>
 </pre>
 
-![6ae771f3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6ae771f3.png)
+![6ae771f3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6ae771f3.png)
 

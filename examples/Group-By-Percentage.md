@@ -13,5 +13,5 @@
   &stack=1
 </pre>
 
-![41d6a026.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/41d6a026.png)
+![41d6a026.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/41d6a026.png)
 

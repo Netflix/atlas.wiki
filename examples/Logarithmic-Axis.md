@@ -22,7 +22,7 @@ Linear axis:
     count,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
 </pre>
 
-![f177a5ec.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f177a5ec.png)
+![f177a5ec.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f177a5ec.png)
 
 
 Add `o=1` to set axis to logarithmic:
@@ -49,5 +49,5 @@ Add `o=1` to set axis to logarithmic:
     count,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
 </pre>
 
-![6484015b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/6484015b.png)
+![6484015b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6484015b.png)
 

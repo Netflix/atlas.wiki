@@ -15,7 +15,7 @@ A common use-case is to compare a given line with a shifted line to compare week
     1w,<a href="https://github.com/Netflix/atlas/wiki/data-offset">:offset</a>
 </pre>
 
-![d257131e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d257131e.png)
+![d257131e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d257131e.png)
 
 
 The `$(atlas.offset)` variable can be used to show the offset in a custom legend:
@@ -35,5 +35,5 @@ The `$(atlas.offset)` variable can be used to show the offset in a custom legend
     ),<a href="https://github.com/Netflix/atlas/wiki/std-each">:each</a>
 </pre>
 
-![94373b2a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/94373b2a.png)
+![94373b2a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/94373b2a.png)
 

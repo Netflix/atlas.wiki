@@ -16,5 +16,5 @@ Graph with a custom title, y-axis label, and suppressed legend.
   &ylabel=Starts per second
 </pre>
 
-![0a8af54a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0a8af54a.png)
+![0a8af54a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0a8af54a.png)
 

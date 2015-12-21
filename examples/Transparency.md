@@ -13,7 +13,7 @@
     400000ff,<a href="https://github.com/Netflix/atlas/wiki/style-color">:color</a>
 </pre>
 
-![a5f7867c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/a5f7867c.png)
+![a5f7867c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a5f7867c.png)
 
 
 <pre>
@@ -30,5 +30,5 @@
     40,<a href="https://github.com/Netflix/atlas/wiki/style-alpha">:alpha</a>
 </pre>
 
-![c4246583.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/c4246583.png)
+![c4246583.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c4246583.png)
 

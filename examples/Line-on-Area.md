@@ -15,5 +15,5 @@ Area must be drawn first or line will be covered up.
     <a href="https://github.com/Netflix/atlas/wiki/std-swap">:swap</a>
 </pre>
 
-![d7cf8448.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d7cf8448.png)
+![d7cf8448.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d7cf8448.png)
 

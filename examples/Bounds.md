@@ -14,5 +14,5 @@
   &u=500000
 </pre>
 
-![0e0f9bf9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0e0f9bf9.png)
+![0e0f9bf9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0e0f9bf9.png)
 

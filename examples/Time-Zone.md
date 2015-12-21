@@ -17,7 +17,7 @@ The graphs for this example are not pinned to a fixed end time, so the default o
   &s=e-1d
 </pre>
 
-![916d24ce.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/916d24ce.png)
+![916d24ce.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/916d24ce.png)
 
 
 Same graph, but with the timezone set to `UTC`:
@@ -39,5 +39,5 @@ Same graph, but with the timezone set to `UTC`:
   &tz=UTC
 </pre>
 
-![b345b540.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b345b540.png)
+![b345b540.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b345b540.png)
 
