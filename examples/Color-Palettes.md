@@ -7,6 +7,7 @@ The follow color palettes are supported:
 * [oranges](#oranges)
 * [purples](#purples)
 * [reds](#reds)
+* [custom](#custom)
 
 ## Armytage
 
@@ -137,3 +138,24 @@ Shades of red.
 </pre>
 
 ![7fd3455d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7fd3455d.png)
+
+
+## Custom
+
+A custom color palette can be provided for a graph by using a prefix of `colors:` followed by
+a comma separated list of [hex color](style-color) values. This is mainly used to customize the
+colors for the result of a group by where you cannot set the color for each line using
+[:color](style-color).
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T09:00
+  &no_legend=1
+  &palette=colors:1a9850,91cf60,d9ef8b,fee08b,fc8d59,d73027
+  &q=
+    1,1,1,1,1,1
+  &stack=1
+  &tz=UTC
+</pre>
+
+![2db4c35c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2db4c35c.png)
