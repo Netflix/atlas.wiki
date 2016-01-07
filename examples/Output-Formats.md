@@ -9,7 +9,7 @@ The following output formats are supported by default for [graphing](Graph):
 
 ## png
 
-This is the default and creates a PNG image for the graph.
+This is the default and creates a PNG image for the graph. The mime type is `image/png`.
 
 <pre>
 /api/v1/graph?
@@ -17,17 +17,18 @@ This is the default and creates a PNG image for the graph.
   &format=png
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
-  &s=e-5m
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
+  &s=e-3m
   &tz=UTC
 </pre>
 
-![95dc3644.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/95dc3644.png)
+![87d234a3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/87d234a3.png)
 
 
 ## csv
 
-Comma separated value output.
+Comma separated value output. The mime type is `text/csv`.
 
 <pre>
 /api/v1/graph?
@@ -35,23 +36,28 @@ Comma separated value output.
   &format=csv
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
   &s=e-5m
   &tz=UTC
 </pre>
 
 ```
-"timestamp","hourOfDay","minuteOfHour"
-2012-01-01T08:56:00Z,8.000000,56.000000
-2012-01-01T08:57:00Z,8.000000,57.000000
-2012-01-01T08:58:00Z,8.000000,58.000000
-2012-01-01T08:59:00Z,8.000000,59.000000
-2012-01-01T09:00:00Z,9.000000,0.000000
+"timestamp","hourOfDay","minuteOfHour","NaN"
+2012-01-01T08:56:00Z,8.000000,56.000000,NaN
+2012-01-01T08:57:00Z,8.000000,57.000000,NaN
+2012-01-01T08:58:00Z,8.000000,58.000000,NaN
+2012-01-01T08:59:00Z,8.000000,59.000000,NaN
+2012-01-01T09:00:00Z,9.000000,0.000000,NaN
 
 ```
 
 
 ## txt
+
+Same as [csv](#csv) except that the separator is a tab character instead of a comma. The mime
+type will be `text/plain` so it is more likely to render directly in the browser rather than
+trigger a download.
 
 <pre>
 /api/v1/graph?
@@ -59,23 +65,27 @@ Comma separated value output.
   &format=txt
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
   &s=e-5m
   &tz=UTC
 </pre>
 
 ```
-"timestamp"	"hourOfDay"	"minuteOfHour"
-2012-01-01T08:56:00Z	8.000000	56.000000
-2012-01-01T08:57:00Z	8.000000	57.000000
-2012-01-01T08:58:00Z	8.000000	58.000000
-2012-01-01T08:59:00Z	8.000000	59.000000
-2012-01-01T09:00:00Z	9.000000	0.000000
+"timestamp"	"hourOfDay"	"minuteOfHour"	"NaN"
+2012-01-01T08:56:00Z	8.000000	56.000000	NaN
+2012-01-01T08:57:00Z	8.000000	57.000000	NaN
+2012-01-01T08:58:00Z	8.000000	58.000000	NaN
+2012-01-01T08:59:00Z	8.000000	59.000000	NaN
+2012-01-01T09:00:00Z	9.000000	0.000000	NaN
 
 ```
 
 
 ## json
+
+JSON output representing the data. Note that it is not [standard json](http://json.org) as numeric
+values like `NaN` will not get quoted.
 
 <pre>
 /api/v1/graph?
@@ -83,7 +93,8 @@ Comma separated value output.
   &format=json
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
   &s=e-5m
   &tz=UTC
 </pre>
@@ -92,15 +103,18 @@ Comma separated value output.
 {
   "start" : 1325408160000,
   "step" : 60000,
-  "legend" : [ "hourOfDay", "minuteOfHour" ],
+  "legend" : [ "hourOfDay", "minuteOfHour", "NaN" ],
   "metrics" : [ {
     "atlas.offset" : "0w",
     "name" : "hourOfDay"
   }, {
     "atlas.offset" : "0w",
     "name" : "minuteOfHour"
+  }, {
+    "atlas.offset" : "0w",
+    "name" : "NaN"
   } ],
-  "values" : [ [ 8.0, 56.0 ], [ 8.0, 57.0 ], [ 8.0, 58.0 ], [ 8.0, 59.0 ], [ 9.0, 0.0 ] ],
+  "values" : [ [ 8.0, 56.0, NaN ], [ 8.0, 57.0, NaN ], [ 8.0, 58.0, NaN ], [ 8.0, 59.0, NaN ], [ 9.0, 0.0, NaN ] ],
   "notices" : [ ]
 }
 ```
@@ -108,13 +122,17 @@ Comma separated value output.
 
 ## std.json
 
+Same as [json](#json) except that numeric values which are not recognized by
+[standard json](http://json.org) will be quoted. The mime type is `application/json`.
+
 <pre>
 /api/v1/graph?
   e=2012-01-01T09:00
   &format=std.json
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
   &s=e-5m
   &tz=UTC
 </pre>
@@ -123,15 +141,18 @@ Comma separated value output.
 {
   "start" : 1325408160000,
   "step" : 60000,
-  "legend" : [ "hourOfDay", "minuteOfHour" ],
+  "legend" : [ "hourOfDay", "minuteOfHour", "NaN" ],
   "metrics" : [ {
     "atlas.offset" : "0w",
     "name" : "hourOfDay"
   }, {
     "atlas.offset" : "0w",
     "name" : "minuteOfHour"
+  }, {
+    "atlas.offset" : "0w",
+    "name" : "NaN"
   } ],
-  "values" : [ [ 8.0, 56.0 ], [ 8.0, 57.0 ], [ 8.0, 58.0 ], [ 8.0, 59.0 ], [ 9.0, 0.0 ] ],
+  "values" : [ [ 8.0, 56.0, "NaN" ], [ 8.0, 57.0, "NaN" ], [ 8.0, 58.0, "NaN" ], [ 8.0, 59.0, "NaN" ], [ 9.0, 0.0, "NaN" ] ],
   "notices" : [ ]
 }
 ```
@@ -139,13 +160,17 @@ Comma separated value output.
 
 ## stats.json
 
+Provides the summary stats for each line, but not all of the data points. The mime type is
+`application/json`.
+
 <pre>
 /api/v1/graph?
   e=2012-01-01T09:00
   &format=stats.json
   &q=
     hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    NaN
   &s=e-5m
   &tz=UTC
 </pre>
@@ -155,13 +180,16 @@ Comma separated value output.
   "start" : 1325408160000,
   "end" : 1325408460000,
   "step" : 60000,
-  "legend" : [ "hourOfDay", "minuteOfHour" ],
+  "legend" : [ "hourOfDay", "minuteOfHour", "NaN" ],
   "metrics" : [ {
     "atlas.offset" : "0w",
     "name" : "hourOfDay"
   }, {
     "atlas.offset" : "0w",
     "name" : "minuteOfHour"
+  }, {
+    "atlas.offset" : "0w",
+    "name" : "NaN"
   } ],
   "stats" : [ {
     "count" : 5,
@@ -177,6 +205,13 @@ Comma separated value output.
     "max" : 59.0,
     "min" : 0.0,
     "last" : 0.0
+  }, {
+    "count" : 0,
+    "avg" : NaN,
+    "total" : NaN,
+    "max" : NaN,
+    "min" : NaN,
+    "last" : NaN
   } ],
   "notices" : [ ]
 }
