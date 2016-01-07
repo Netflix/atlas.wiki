@@ -5,6 +5,12 @@ There are four [line styles](style-ls) available:
 * [Stack](#stack)
 * [Vertical Span](#vertical-span)
 
+Multiple styles can be used in the same chart or combined with other operations.
+
+* [Stacked Percentage](#stacked-percentage)
+* [Combinations](#combinations)
+* [Layering](#layering)
+
 ## Line
 
 The default style is line.
@@ -118,6 +124,9 @@ percentage chart for a group by:
 
 ## Vertical Span
 
+The vertical span style converts non-zero to spans. This is often used to highlight some portion of
+another line.
+
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
@@ -134,4 +143,47 @@ percentage chart for a group by:
 
 ## Combinations
 
+Line styles can be combined, e.g., to highlight the portion of a line that is above a
+threshold:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &no_legend=1
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/std-dup">:dup</a>,
+    500e3,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-vspan">:vspan</a>,
+    40,<a href="https://github.com/Netflix/atlas/wiki/style-alpha">:alpha</a>,
+    500e3
+  &s=e-1w
+</pre>
+
+![895218f6.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/895218f6.png)
+
+
 ## Layering
+
+The z-order is based on the order of the expression on the stack.
+
+<pre>
+/api/v1/graph?
+  e=2015-03-10T13:13
+  &no_legend=1
+  &q=
+    t,name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/std-set">:set</a>,
+    t,<a href="https://github.com/Netflix/atlas/wiki/std-get">:get</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-stack">:stack</a>,
+    t,<a href="https://github.com/Netflix/atlas/wiki/std-get">:get</a>,
+    1.1,<a href="https://github.com/Netflix/atlas/wiki/math-mul">:mul</a>,
+    6h,<a href="https://github.com/Netflix/atlas/wiki/data-offset">:offset</a>,
+    t,<a href="https://github.com/Netflix/atlas/wiki/std-get">:get</a>,
+    4,<a href="https://github.com/Netflix/atlas/wiki/math-div">:div</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-stack">:stack</a>
+  &s=e-2d
+</pre>
+
+![76adab2a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/76adab2a.png)
