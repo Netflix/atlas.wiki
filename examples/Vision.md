@@ -12,7 +12,7 @@ Permitted values are:
 * [achromatopsia](#achromatopsia)
 * [achromatomaly](#achromatomaly)
 
-# Normal
+## Normal
 
 <pre>
 /api/v1/graph?
@@ -28,7 +28,7 @@ Permitted values are:
 ![81409553.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/81409553.png)
 
 
-# Protanopia
+## Protanopia
 
 <pre>
 /api/v1/graph?
@@ -44,7 +44,7 @@ Permitted values are:
 ![33fc3642.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/33fc3642.png)
 
 
-# Protanomaly
+## Protanomaly
 
 <pre>
 /api/v1/graph?
@@ -60,7 +60,7 @@ Permitted values are:
 ![c0445771.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c0445771.png)
 
 
-# Deuteranopia
+## Deuteranopia
 
 <pre>
 /api/v1/graph?
@@ -76,7 +76,7 @@ Permitted values are:
 ![57c6af2c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/57c6af2c.png)
 
 
-# Deuteranomaly
+## Deuteranomaly
 
 <pre>
 /api/v1/graph?
@@ -92,7 +92,7 @@ Permitted values are:
 ![b764f790.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b764f790.png)
 
 
-# Tritanopia
+## Tritanopia
 
 <pre>
 /api/v1/graph?
@@ -108,7 +108,7 @@ Permitted values are:
 ![2345ccab.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2345ccab.png)
 
 
-# Tritanomaly
+## Tritanomaly
 
 <pre>
 /api/v1/graph?
@@ -124,7 +124,7 @@ Permitted values are:
 ![473924f1.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/473924f1.png)
 
 
-# Achromatopsia
+## Achromatopsia
 
 <pre>
 /api/v1/graph?
@@ -140,7 +140,7 @@ Permitted values are:
 ![c86baece.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c86baece.png)
 
 
-# Achromatomaly
+## Achromatomaly
 
 <pre>
 /api/v1/graph?
