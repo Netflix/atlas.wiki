@@ -1,10 +1,10 @@
-Options for the legend:
+Options for adjusting legend:
 
-* [automatic](#automatic)
-* [explicit](#explicit)
-* [variables](#variables)
-* [disable](#disable)
-* [disable-stats](#disable-stats)
+* [Automatic](#automatic)
+* [Explicit](#explicit)
+* [Variables](#variables)
+* [Disable](#disable)
+* [Disable Stats](#disable-stats)
 
 ## Automatic
 
