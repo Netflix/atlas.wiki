@@ -20,14 +20,14 @@ to distinguish from a white background when used for a single pixel line. So ove
 /api/v1/graph?
   e=2012-01-01T09:00
   &no_legend=1
-  &palettes=armytage
+  &palette=armytage
   &q=
     1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
   &stack=1
   &tz=UTC
 </pre>
 
-![0cd744ea.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0cd744ea.png)
+![b1a163f2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b1a163f2.png)
 
 
 ## Epic
@@ -39,14 +39,14 @@ for backwards compatibility, but not recommended.
 /api/v1/graph?
   e=2012-01-01T09:00
   &no_legend=1
-  &palettes=epic
+  &palette=epic
   &q=
     1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
   &stack=1
   &tz=UTC
 </pre>
 
-![52ac0a40.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/52ac0a40.png)
+![d6f49f12.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d6f49f12.png)
 
 
 ## Blues
