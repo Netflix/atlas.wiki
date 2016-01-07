@@ -1,31 +1,29 @@
 
-Linear axis:
+There are currently two scales that can be used for an axis:
+
+* [Linear](#linear)
+* [Logarithmic](#logarithmic)
+
+## Linear
+
+Linear is the default scale for an axis.
 
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-dup">:dup</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-swap">:swap</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-count">:count</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-over">:over</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-over">:over</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/math-div">:div</a>,
-    average,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
-    sum,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
-    count,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+    42
 </pre>
 
-![f177a5ec.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f177a5ec.png)
+![d51f86fe.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d51f86fe.png)
 
 
-Add `o=1` to set axis to logarithmic:
+## Logarithmic
+
+Add `o=1` to set axis to logarithmic. This is often used if two lines with significantly
+different magnitudes are on the same axis. In many cases, using a separate [Y-axis](Multi-Y)
+can be a better option that doesn't distort the line as much.
 
 <pre>
 /api/v1/graph?
@@ -33,21 +31,8 @@ Add `o=1` to set axis to logarithmic:
   &o=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-dup">:dup</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-swap">:swap</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-count">:count</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-over">:over</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-over">:over</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/math-div">:div</a>,
-    average,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
-    sum,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
-    count,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+    42
 </pre>
 
-![6484015b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6484015b.png)
+![65fc3820.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/65fc3820.png)
 
