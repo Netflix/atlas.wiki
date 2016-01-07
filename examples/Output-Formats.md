@@ -4,8 +4,8 @@ The following output formats are supported by default for [graphing](Graph):
 * [csv](#csv)
 * [txt](#txt)
 * [json](#json)
-* [std.json](#std.json)
-* [stats.json](#stats.json)
+* [std.json](#stdjson)
+* [stats.json](#statsjson)
 
 ## png
 
