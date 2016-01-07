@@ -1,22 +1,114 @@
+Options for the legend:
+
+* [automatic](#automatic)
+* [explicit](#explicit)
+* [variables](#variables)
+* [disable](#disable)
+* [disable-stats](#disable-stats)
+
+## Automatic
+
+If no [explicit](#explicit) legend is specified, then the system will generate an automatic
+legend that summarizes the expression. There is no particular guarantee about what it will contain
+and in some cases it is difficult to generate a usable legend automatically. Example:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    100,<a href="https://github.com/Netflix/atlas/wiki/math-mul">:mul</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>
+  &s=e-1w
+</pre>
+
+![ed484739.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ed484739.png)
+
+
+## Explicit
+
+The legend for a line can be explicitly set using the [:legend](style-legend) operator.
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    hourOfDay,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    100,<a href="https://github.com/Netflix/atlas/wiki/math-mul">:mul</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    time value,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+  &s=e-1w
+</pre>
+
+![05432587.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/05432587.png)
+
+
+## Variables
+
+Tag keys can be used as variables to plug values into the legend. This is useful when working
+with group by operations to customize the legend for each output. The variable can be expressed
+as a `$` followed by the tag key if it is the only part of the legend:
 
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    nf.cluster,nccp-silverlight,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
-    000000,<a href="https://github.com/Netflix/atlas/wiki/style-color">:color</a>,
-    silverlight,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    nf.cluster,nccp-xbox,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
-    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
-    ccccff,<a href="https://github.com/Netflix/atlas/wiki/style-color">:color</a>,
-    xbox,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    $nf.cluster,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
   &s=e-1w
 </pre>
 
-![7a3e55ca.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7a3e55ca.png)
+![0cb540cc.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0cb540cc.png)
 
+
+Or as `$(` the tag key and a closing `)` if combined with other text:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    cluster $(nf.cluster) sps,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+  &s=e-1w
+</pre>
+
+![00c14352.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/00c14352.png)
+
+
+## Disable
+
+Legends can be disabled using the `no_legend` graph parameter.
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &no_legend=1
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
+  &s=e-1w
+</pre>
+
+![9758b779.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9758b779.png)
+
+
+## Disable Stats
+
+You can also save veritical space and keep the legend by disabling the summary stats shown in the
+legend using the `no_legend_stats` graph parameter.
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &no_legend_stats=1
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
+  &s=e-1w
+</pre>
+
+![a97fe295.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a97fe295.png)
