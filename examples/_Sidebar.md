@@ -19,6 +19,7 @@
 * [[Line Styles]]
 * [[Line Attributes]]
 * [[Color Palettes]]
+* [Color Blindness](Vision)
 * [[Axis Bounds]]
 * [[Axis Scale]]
 * [[Multi Y]]
