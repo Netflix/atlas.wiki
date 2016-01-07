@@ -1,18 +1,5 @@
 ###[Home](Home) > [[Examples]]
 
-* [[Single Line]]
-* [[Multiple Lines]]
-* [[Group By Percentage]]
-* [[Legends]]
-* [[Line Colors]]
-* [[Stack]]
-* [[Line on Area]]
-* [[Logarithmic Axis]]
-* [[Time Zone]]
-* [[Time Shift]]
-
-**wip**
-
 * [[Basics]]
 * [[Legends]]
 * [[Graph Layout]]
