@@ -117,12 +117,12 @@ percentage chart for a group by:
   e=2012-01-01T00:00
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    100e3,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
+    500e3,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
     <a href="https://github.com/Netflix/atlas/wiki/style-vspan">:vspan</a>
   &s=e-1w
 </pre>
 
-![ea2b750e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ea2b750e.png)
+![350603f4.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/350603f4.png)
 
 
 ## Combinations
