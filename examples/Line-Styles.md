@@ -12,6 +12,7 @@ The default style is line.
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -19,7 +20,7 @@ The default style is line.
   &s=e-1w
 </pre>
 
-![6b721706.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6b721706.png)
+![dc5a5e0b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png)
 
 
 ## Area
@@ -30,6 +31,7 @@ is just used to help visualize the overlap.
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -38,7 +40,7 @@ is just used to help visualize the overlap.
   &s=e-1w
 </pre>
 
-![6db6f5cf.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6db6f5cf.png)
+![efb8cdd5.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/efb8cdd5.png)
 
 
 Similarly for negative values:
@@ -46,6 +48,7 @@ Similarly for negative values:
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -55,7 +58,7 @@ Similarly for negative values:
   &s=e-1w
 </pre>
 
-![7d93abda.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7d93abda.png)
+![64dbd6e9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/64dbd6e9.png)
 
 
 ## Stack
@@ -65,6 +68,7 @@ Stack is similar to [area](#area), but will stack the filled areas on top of eac
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -72,7 +76,7 @@ Stack is similar to [area](#area), but will stack the filled areas on top of eac
   &s=e-1w
 </pre>
 
-![61f98443.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/61f98443.png)
+![f48f3cfe.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f48f3cfe.png)
 
 
 Similarly for negative values:
@@ -80,6 +84,7 @@ Similarly for negative values:
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -88,7 +93,7 @@ Similarly for negative values:
   &s=e-1w
 </pre>
 
-![6707c282.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6707c282.png)
+![d4b1b77b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d4b1b77b.png)
 
 
 ## Stacked Percentage
@@ -99,6 +104,7 @@ percentage chart for a group by:
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
@@ -107,7 +113,7 @@ percentage chart for a group by:
   &s=e-1w
 </pre>
 
-![624757da.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/624757da.png)
+![3cae22de.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3cae22de.png)
 
 
 ## Vertical Span
@@ -115,6 +121,7 @@ percentage chart for a group by:
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
+  &no_legend=1
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     500e3,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
@@ -122,7 +129,7 @@ percentage chart for a group by:
   &s=e-1w
 </pre>
 
-![350603f4.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/350603f4.png)
+![3d0044d2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3d0044d2.png)
 
 
 ## Combinations
