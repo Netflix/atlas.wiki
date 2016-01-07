@@ -17,7 +17,7 @@ specified using the [:axis](style-axis) operation.
 
 ## Explicit Bounds
 
-By default all axes will pick up [axis settings](Graph#axis) with no qualifier:
+By default all axes will pick up [axis settings](Graph#y-axis) with no qualifier:
 
 <pre>
 /api/v1/graph?
@@ -56,12 +56,12 @@ There is a convenience operation to plot each line on a separate axis.
   &e=2012-01-01T00:00
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    nf.cluster,p,<a href="https://github.com/Netflix/atlas/wiki/query-re">:re</a>,
+    nf.cluster,nccp-p,<a href="https://github.com/Netflix/atlas/wiki/query-re">:re</a>,
     <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
 </pre>
 
-![34c0f950.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/34c0f950.png)
+![80ef445a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/80ef445a.png)
 
 
 If there are too many lines and it would be over the max Y-axis limit, then a warning will be shown:
