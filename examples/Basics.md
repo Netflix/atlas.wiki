@@ -1,6 +1,7 @@
 This section gives some examples to get started quickly creating simple graphs.
 
 * [Single Line](#single-line)
+* [Adding a Title](#adding-a-title)
 * [Multiple Lines](#multiple-lines)
 * [Group By](#group-by)
 * [Simple Math](#simple-math)
@@ -25,6 +26,24 @@ Putting it all together:
 </pre>
 
 ![1e6256c1.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1e6256c1.png)
+
+
+## Adding a Title
+
+The graph title can be set using the `title` parameter. Similarly, a Y-axis label can be set
+using the `ylabel` parameter.
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>
+  &s=e-2d
+  &title=Starts Per Second
+  &ylabel=sps
+</pre>
+
+![e3acf04f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/e3acf04f.png)
 
 
 ## Multiple Lines
