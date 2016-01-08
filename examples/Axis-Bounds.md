@@ -23,7 +23,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &tz=UTC
 </pre>
 
-![976b232d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/976b232d.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/976b232d.png" alt="976b232d.png" width="786px" height="477px"/>
 
 
 ## Default Lower Stack
@@ -42,7 +42,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &tz=UTC
 </pre>
 
-![395170af.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/395170af.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/395170af.png" alt="395170af.png" width="786px" height="477px"/>
 
 
 ## Default Upper
@@ -61,7 +61,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &tz=UTC
 </pre>
 
-![100d95f5.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/100d95f5.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/100d95f5.png" alt="100d95f5.png" width="786px" height="477px"/>
 
 
 ## Default Upper Stack
@@ -81,7 +81,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &tz=UTC
 </pre>
 
-![36cea8f8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/36cea8f8.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/36cea8f8.png" alt="36cea8f8.png" width="786px" height="477px"/>
 
   
 ## Explicit Bounds
@@ -102,7 +102,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &u=200e3
 </pre>
 
-![0bd954a7.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0bd954a7.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0bd954a7.png" alt="0bd954a7.png" width="786px" height="477px"/>
 
 
 ## Auto Lower
@@ -122,7 +122,7 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &tz=UTC
 </pre>
 
-![3a3fbccc.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3a3fbccc.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3a3fbccc.png" alt="3a3fbccc.png" width="786px" height="477px"/>
 
 
 ## Auto Upper
@@ -143,4 +143,4 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
   &u=auto-data
 </pre>
 
-![58b20e81.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/58b20e81.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/58b20e81.png" alt="58b20e81.png" width="786px" height="477px"/>

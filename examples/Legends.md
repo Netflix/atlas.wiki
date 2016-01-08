@@ -23,7 +23,7 @@ and in some cases it is difficult to generate a usable legend automatically. Exa
   &s=e-1w
 </pre>
 
-![ed484739.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ed484739.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ed484739.png" alt="ed484739.png" width="786px" height="421px"/>
 
 
 ## Explicit
@@ -42,7 +42,7 @@ The legend for a line can be explicitly set using the [:legend](style-legend) op
   &s=e-1w
 </pre>
 
-![05432587.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/05432587.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/05432587.png" alt="05432587.png" width="786px" height="421px"/>
 
 
 ## Variables
@@ -61,7 +61,7 @@ as a `$` followed by the tag key if it is the only part of the legend:
   &s=e-1w
 </pre>
 
-![0cb540cc.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0cb540cc.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/0cb540cc.png" alt="0cb540cc.png" width="786px" height="701px"/>
 
 
 Or as `$(` the tag key and a closing `)` if combined with other text:
@@ -76,7 +76,7 @@ Or as `$(` the tag key and a closing `)` if combined with other text:
   &s=e-1w
 </pre>
 
-![00c14352.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/00c14352.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/00c14352.png" alt="00c14352.png" width="786px" height="701px"/>
 
 
 ## Disable
@@ -93,7 +93,7 @@ Legends can be disabled using the `no_legend` graph parameter.
   &s=e-1w
 </pre>
 
-![9758b779.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9758b779.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9758b779.png" alt="9758b779.png" width="786px" height="328px"/>
 
 
 ## Disable Stats
@@ -111,4 +111,4 @@ legend using the `no_legend_stats` graph parameter.
   &s=e-1w
 </pre>
 
-![a97fe295.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a97fe295.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a97fe295.png" alt="a97fe295.png" width="786px" height="467px"/>

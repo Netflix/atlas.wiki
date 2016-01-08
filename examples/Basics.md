@@ -25,7 +25,7 @@ Putting it all together:
   &s=e-2d
 </pre>
 
-![1e6256c1.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1e6256c1.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1e6256c1.png" alt="1e6256c1.png" width="786px" height="421px"/>
 
 
 ## Adding a Title
@@ -43,7 +43,7 @@ using the `ylabel` parameter.
   &ylabel=sps
 </pre>
 
-![e3acf04f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/e3acf04f.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/e3acf04f.png" alt="e3acf04f.png" width="786px" height="438px"/>
 
 
 ## Multiple Lines
@@ -60,7 +60,7 @@ a query expression along with a constant value:
   &s=e-2d
 </pre>
 
-![f69ec5f8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f69ec5f8.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f69ec5f8.png" alt="f69ec5f8.png" width="786px" height="477px"/>
 
 
 ## Group By
@@ -76,7 +76,7 @@ Multiple lines can also be a result of a single expression via [group by](data-b
   &s=e-2d
 </pre>
 
-![1b33c844.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1b33c844.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1b33c844.png" alt="1b33c844.png" width="786px" height="701px"/>
 
 
 ## Simple Math
@@ -94,7 +94,7 @@ Example that [negates](math-neg) the value of a line:
   &s=e-2d
 </pre>
 
-![1c89d1e4.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1c89d1e4.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1c89d1e4.png" alt="1c89d1e4.png" width="786px" height="421px"/>
 
 
 Example that [negates](math-neg) and then applies [absolute value](math-abs) to get the
@@ -110,7 +110,7 @@ original value back (since all values were positive in the input):
   &s=e-2d
 </pre>
 
-![8cf10030.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8cf10030.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8cf10030.png" alt="8cf10030.png" width="786px" height="421px"/>
 
 
 ## Binary Operations
@@ -127,7 +127,7 @@ Example using [divide](math-div):
   &s=e-2d
 </pre>
 
-![786cd24f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/786cd24f.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/786cd24f.png" alt="786cd24f.png" width="786px" height="421px"/>
 
 
 If used with a group by, then either:
@@ -152,7 +152,7 @@ Dividing by self with both sides grouped:
   &s=e-2d
 </pre>
 
-![c87fbd04.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c87fbd04.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c87fbd04.png" alt="c87fbd04.png" width="786px" height="701px"/>
 
   
 ### One Side Grouped
@@ -169,7 +169,7 @@ Dividing a grouped expression by a constant:
   &s=e-2d
 </pre>
 
-![905e3e3b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/905e3e3b.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/905e3e3b.png" alt="905e3e3b.png" width="786px" height="701px"/>
 
 
 Equivalent to the previous expression, but the right-hand side is grouped and it uses multiply
@@ -185,4 +185,4 @@ instead of divide:
   &s=e-2d
 </pre>
 
-![2b9a0043.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2b9a0043.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2b9a0043.png" alt="2b9a0043.png" width="786px" height="701px"/>

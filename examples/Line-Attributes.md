@@ -20,7 +20,7 @@ color for a line can also be set explicitly using the [:color](style-color) oper
   &s=e-1w
 </pre>
 
-![882ec9f7.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/882ec9f7.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/882ec9f7.png" alt="882ec9f7.png" width="786px" height="328px"/>
 
 
 Note, that for a group by all results will get the same attributes, so in this case all would
@@ -37,7 +37,7 @@ end up being the same color:
   &s=e-1w
 </pre>
 
-![8a777724.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8a777724.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8a777724.png" alt="8a777724.png" width="786px" height="328px"/>
 
 
 ## Transparency
@@ -58,7 +58,7 @@ setting the alpha channel as part of the [color](style-color).
   &s=e-2d
 </pre>
 
-![c1b73f6f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c1b73f6f.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c1b73f6f.png" alt="c1b73f6f.png" width="786px" height="328px"/>
 
 
 Setting the alpha explicitly as part of the color:
@@ -76,7 +76,7 @@ Setting the alpha explicitly as part of the color:
   &s=e-2d
 </pre>
 
-![916aced2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/916aced2.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/916aced2.png" alt="916aced2.png" width="786px" height="328px"/>
 
 
 ## Line Width
@@ -95,5 +95,5 @@ Adjust the stroke width used for a line:
   &s=e-1w
 </pre>
 
-![c1b7b8a8.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c1b7b8a8.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c1b7b8a8.png" alt="c1b7b8a8.png" width="786px" height="328px"/>
 

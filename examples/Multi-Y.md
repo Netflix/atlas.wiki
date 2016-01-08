@@ -18,7 +18,7 @@ specified using the [:axis](style-axis) operation.
     42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![c2ac3727.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c2ac3727.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c2ac3727.png" alt="c2ac3727.png" width="824px" height="510px"/>
 
 
 ## Explicit Bounds
@@ -34,7 +34,7 @@ By default all axes will pick up [axis settings](Graph#y-axis) with no qualifier
     42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![70f4dd6e.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/70f4dd6e.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/70f4dd6e.png" alt="70f4dd6e.png" width="824px" height="510px"/>
 
 
 Bounds and other axis settings can be set per axis, e.g., this graph moves the constant line for
@@ -49,7 +49,7 @@ Bounds and other axis settings can be set per axis, e.g., this graph moves the c
     42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![9a38138d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9a38138d.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9a38138d.png" alt="9a38138d.png" width="824px" height="510px"/>
 
 
 ## Axis Per Line
@@ -67,7 +67,7 @@ There is a convenience operation to plot each line on a separate axis.
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
 </pre>
 
-![80ef445a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/80ef445a.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/80ef445a.png" alt="80ef445a.png" width="824px" height="510px"/>
 
 
 If there are too many lines and it would be over the max Y-axis limit, then a warning will be shown:
@@ -81,7 +81,7 @@ If there are too many lines and it would be over the max Y-axis limit, then a wa
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
 </pre>
 
-![8374da09.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8374da09.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8374da09.png" alt="8374da09.png" width="786px" height="746px"/>
 
 
 ## Palettes
@@ -102,7 +102,7 @@ only have one line per axis is using multi-Y. Example:
     1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![09a98cd9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/09a98cd9.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/09a98cd9.png" alt="09a98cd9.png" width="824px" height="790px"/>
 
 
 Though it should be avoided, a color palette can be specified for a specific axis so lines will
@@ -123,4 +123,4 @@ red/blue:
     1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![7ea8210a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7ea8210a.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7ea8210a.png" alt="7ea8210a.png" width="824px" height="790px"/>

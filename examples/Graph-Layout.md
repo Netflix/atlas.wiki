@@ -57,7 +57,7 @@ There are four supported layout modes that can be used with the [layout query pa
   &w=400
 </pre>
 
-![a7fa4185.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a7fa4185.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a7fa4185.png" alt="a7fa4185.png" width="486px" height="576px"/>
 
 
 ### Image
@@ -76,7 +76,7 @@ There are four supported layout modes that can be used with the [layout query pa
   &w=400
 </pre>
 
-![1baa8506.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1baa8506.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/1baa8506.png" alt="1baa8506.png" width="400px" height="175px"/>
 
 
 ### Image Width
@@ -95,7 +95,7 @@ There are four supported layout modes that can be used with the [layout query pa
   &w=400
 </pre>
 
-![5653ed26.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5653ed26.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5653ed26.png" alt="5653ed26.png" width="400px" height="576px"/>
 
 
 ### Image Height
@@ -114,4 +114,4 @@ There are four supported layout modes that can be used with the [layout query pa
   &w=400
 </pre>
 
-![d985f762.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d985f762.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d985f762.png" alt="d985f762.png" width="486px" height="175px"/>

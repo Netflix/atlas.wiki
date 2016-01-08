@@ -16,7 +16,7 @@ Linear is the default scale for an axis.
     42
 </pre>
 
-![d51f86fe.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d51f86fe.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d51f86fe.png" alt="d51f86fe.png" width="786px" height="477px"/>
 
 
 ## Logarithmic
@@ -34,5 +34,5 @@ can be a better option that doesn't distort the line as much.
     42
 </pre>
 
-![65fc3820.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/65fc3820.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/65fc3820.png" alt="65fc3820.png" width="786px" height="477px"/>
 

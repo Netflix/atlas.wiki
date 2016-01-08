@@ -24,7 +24,7 @@ for example 100 would be less than 2.
 ### `a,b,:lt`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7243171e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7243171e.png" alt="7243171e.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>a</td>
@@ -35,7 +35,7 @@ for example 100 would be less than 2.
 ### `nf.node,silverlight-003e,:lt`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/652dc1dc.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/652dc1dc.png" alt="652dc1dc.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>nf.node</td>

@@ -28,7 +28,7 @@ to distinguish from a white background when used for a single pixel line. So ove
   &tz=UTC
 </pre>
 
-![b1a163f2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b1a163f2.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b1a163f2.png" alt="b1a163f2.png" width="786px" height="328px"/>
 
 
 ## Epic
@@ -47,7 +47,7 @@ for backwards compatibility, but not recommended.
   &tz=UTC
 </pre>
 
-![d6f49f12.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d6f49f12.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d6f49f12.png" alt="d6f49f12.png" width="786px" height="328px"/>
 
 
 ## Blues
@@ -65,7 +65,7 @@ Shades of blue.
   &tz=UTC
 </pre>
 
-![dce5ec64.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dce5ec64.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dce5ec64.png" alt="dce5ec64.png" width="786px" height="328px"/>
 
 
 ## Greens
@@ -83,7 +83,7 @@ Shades of green.
   &tz=UTC
 </pre>
 
-![2fe3c963.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2fe3c963.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2fe3c963.png" alt="2fe3c963.png" width="786px" height="328px"/>
 
 
 ## Oranges
@@ -101,7 +101,7 @@ Shades of orange.
   &tz=UTC
 </pre>
 
-![a6584990.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a6584990.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a6584990.png" alt="a6584990.png" width="786px" height="328px"/>
 
 
 ## Purples
@@ -119,7 +119,7 @@ Shades of purple.
   &tz=UTC
 </pre>
 
-![b06ec95b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b06ec95b.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b06ec95b.png" alt="b06ec95b.png" width="786px" height="328px"/>
 
 
 ## Reds
@@ -137,7 +137,7 @@ Shades of red.
   &tz=UTC
 </pre>
 
-![7fd3455d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7fd3455d.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7fd3455d.png" alt="7fd3455d.png" width="786px" height="328px"/>
 
 
 ## Custom
@@ -158,4 +158,4 @@ colors for the result of a group by where you cannot set the color for each line
   &tz=UTC
 </pre>
 
-![2db4c35c.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2db4c35c.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2db4c35c.png" alt="2db4c35c.png" width="786px" height="328px"/>

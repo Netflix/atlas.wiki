@@ -23,7 +23,7 @@ This is the default and creates a PNG image for the graph. The mime type is `ima
   &tz=UTC
 </pre>
 
-![87d234a3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/87d234a3.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/87d234a3.png" alt="87d234a3.png" width="786px" height="533px"/>
 
 
 ## csv

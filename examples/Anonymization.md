@@ -15,7 +15,7 @@ the actual values disable tick labels using `no_tick_labels` and either
   &s=e-1w
 </pre>
 
-![52979374.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/52979374.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/52979374.png" alt="52979374.png" width="786px" height="467px"/>
 
 
 If you also want to suppress the time axis, then use the `only_graph` option:
@@ -30,4 +30,4 @@ If you also want to suppress the time axis, then use the `only_graph` option:
   &s=e-1w
 </pre>
 
-![7f45b9bf.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7f45b9bf.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7f45b9bf.png" alt="7f45b9bf.png" width="786px" height="701px"/>

@@ -18,7 +18,7 @@ another zone such as `UTC` use the `tz` query parameter:
   &tz=UTC
 </pre>
 
-![a5863ef3.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a5863ef3.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a5863ef3.png" alt="a5863ef3.png" width="786px" height="421px"/>
 
 
 ## Multi Zone
@@ -37,7 +37,7 @@ zone. Start and end times will be based on the first time zone listed.
   &tz=UTC
 </pre>
 
-![7d446887.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7d446887.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7d446887.png" alt="7d446887.png" width="786px" height="467px"/>
 
 
 ## Daylight Savings Time
@@ -55,7 +55,7 @@ hours on the time axis labels during the transition period. For example, a dupli
   &tz=US/Pacific
 </pre>
 
-![01f9c4a9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/01f9c4a9.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/01f9c4a9.png" alt="01f9c4a9.png" width="786px" height="444px"/>
 
 
 A missing hour:
@@ -70,7 +70,7 @@ A missing hour:
   &tz=US/Pacific
 </pre>
 
-![63e02f80.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/63e02f80.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/63e02f80.png" alt="63e02f80.png" width="786px" height="444px"/>
 
 
 If looking at a longer time frame, then it can also throw off the alignment so ticks will not
@@ -86,4 +86,4 @@ be on significant time boundaries, e.g.:
   &tz=US/Pacific
 </pre>
 
-![59629a79.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/59629a79.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/59629a79.png" alt="59629a79.png" width="786px" height="444px"/>

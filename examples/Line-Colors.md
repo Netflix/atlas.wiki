@@ -18,5 +18,5 @@
   &s=e-1w
 </pre>
 
-![7a3e55ca.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7a3e55ca.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7a3e55ca.png" alt="7a3e55ca.png" width="786px" height="477px"/>
 

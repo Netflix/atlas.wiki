@@ -28,7 +28,7 @@ The query `name,http.numrequests,:reic` would match:
 ### `name,DiscoveryStatus_(UP|DOWN),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/55e2660e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/55e2660e.png" alt="55e2660e.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>
@@ -39,7 +39,7 @@ The query `name,http.numrequests,:reic` would match:
 ### `name,discoverystatus_(Up|Down),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>discoverystatus_(Up|Down)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e5fc112e.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e5fc112e.png" alt="e5fc112e.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>

@@ -26,7 +26,8 @@ The default style is line.
   &s=e-1w
 </pre>
 
-![dc5a5e0b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png" alt="dc5a5e0b.png" width="786px" height="328px"/>
+
 
 ## Area
 
@@ -45,7 +46,7 @@ is just used to help visualize the overlap.
   &s=e-1w
 </pre>
 
-![efb8cdd5.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/efb8cdd5.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/efb8cdd5.png" alt="efb8cdd5.png" width="786px" height="328px"/>
 
 
 Similarly for negative values:
@@ -63,7 +64,7 @@ Similarly for negative values:
   &s=e-1w
 </pre>
 
-![64dbd6e9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/64dbd6e9.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/64dbd6e9.png" alt="64dbd6e9.png" width="786px" height="328px"/>
 
 
 ## Stack
@@ -81,7 +82,7 @@ Stack is similar to [area](#area), but will stack the filled areas on top of eac
   &s=e-1w
 </pre>
 
-![f48f3cfe.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f48f3cfe.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f48f3cfe.png" alt="f48f3cfe.png" width="786px" height="328px"/>
 
 
 Similarly for negative values:
@@ -98,7 +99,7 @@ Similarly for negative values:
   &s=e-1w
 </pre>
 
-![d4b1b77b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d4b1b77b.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d4b1b77b.png" alt="d4b1b77b.png" width="786px" height="328px"/>
 
 
 ## Stacked Percentage
@@ -118,7 +119,7 @@ percentage chart for a group by:
   &s=e-1w
 </pre>
 
-![3cae22de.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3cae22de.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3cae22de.png" alt="3cae22de.png" width="786px" height="328px"/>
 
 
 ## Vertical Span
@@ -137,7 +138,7 @@ another line.
   &s=e-1w
 </pre>
 
-![3d0044d2.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3d0044d2.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3d0044d2.png" alt="3d0044d2.png" width="786px" height="328px"/>
 
 
 ## Combinations
@@ -159,7 +160,7 @@ threshold:
   &s=e-1w
 </pre>
 
-![895218f6.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/895218f6.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/895218f6.png" alt="895218f6.png" width="786px" height="328px"/>
 
 
 ## Layering
@@ -185,4 +186,4 @@ The z-order is based on the order of the expression on the stack.
   &s=e-2d
 </pre>
 
-![76adab2a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/76adab2a.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/76adab2a.png" alt="76adab2a.png" width="786px" height="328px"/>

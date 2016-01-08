@@ -24,14 +24,14 @@ The training parameter defines how many intervals to allow the DES to warmup. In
 below the gaps from the start of the chart to the smoothed lines reflects the training window
 used:
 
-![bfc8f139.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/bfc8f139.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/bfc8f139.png" alt="bfc8f139.png" width="786px" height="533px"/>
 
 
 Typically a training window of 10 has been sufficient as DES will adjust to the input fairly
 quick. However, in some cases if there is a massive change in the input it can cause DES to
 oscillate, for example:
 
-![fa5f443a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fa5f443a.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fa5f443a.png" alt="fa5f443a.png" width="836px" height="383px"/>
 
 
 ### Alpha
@@ -39,7 +39,7 @@ oscillate, for example:
 Alpha is the data smoothing factor. A value of 1 means no smoothing. The closer the value
 gets to 0 the smoother the line should get. Example:
 
-![16c8869d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/16c8869d.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/16c8869d.png" alt="16c8869d.png" width="786px" height="589px"/>
 
 
 ### Beta
@@ -47,7 +47,7 @@ gets to 0 the smoother the line should get. Example:
 Beta is a trend smoothing factor. Visually it is most apparent when alpha is small. Example
 with `alpha = 0.01`:
 
-![7632e077.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7632e077.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/7632e077.png" alt="7632e077.png" width="786px" height="589px"/>
 
 
 ## Recommended Values
@@ -64,12 +64,12 @@ to changing levels in the input signal.
 
 Here is an example of how they behave for a sharp drop and recovery:
 
-![f2d7a074.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f2d7a074.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/f2d7a074.png" alt="f2d7a074.png" width="836px" height="439px"/>
 
 
 For a more gradual drop:
 
-![d9edd36f.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d9edd36f.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/d9edd36f.png" alt="d9edd36f.png" width="836px" height="439px"/>
 
 
 If the drop is smooth enough then DES can adjust without ever triggering.
@@ -111,10 +111,10 @@ name,requestsPerSecond,:eq,:and,
 The vertical spans show when the expression would have triggered with due to the input
 dropping below the DES line at 85%:
 
-![b0a33c92.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b0a33c92.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/b0a33c92.png" alt="b0a33c92.png" width="836px" height="383px"/>
 
 
-![fcff822d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fcff822d.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/fcff822d.png" alt="fcff822d.png" width="836px" height="383px"/>
 
 
 ## Epic Macros
@@ -150,7 +150,7 @@ Examples:
   &w=750
 </pre>
 
-![cd7253aa.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cd7253aa.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/cd7253aa.png" alt="cd7253aa.png" width="836px" height="551px"/>
 
 
 Example with no lower bound:
@@ -171,6 +171,6 @@ Example with no lower bound:
   &w=750
 </pre>
 
-![1dfef7be.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1dfef7be.png)
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/1dfef7be.png" alt="1dfef7be.png" width="836px" height="551px"/>
 
     
