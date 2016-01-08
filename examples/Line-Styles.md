@@ -28,7 +28,7 @@ The default style is line.
 
 ![dc5a5e0b.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png)
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png" width="1000px">
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/dc5a5e0b.png" width="10px">
 
 
 ## Area
