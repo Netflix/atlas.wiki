@@ -3,6 +3,7 @@ Examples for using multiple Y-axes:
 * [Explicit](#explicit)
 * [Explicit Bounds](#explicit-bounds)
 * [Axis Per Line](#axis-per-line)
+* [Palettes](#palettes)
 
 ## Explicit
 
@@ -81,3 +82,42 @@ If there are too many lines and it would be over the max Y-axis limit, then a wa
 </pre>
 
 ![8374da09.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/8374da09.png)
+
+
+## Palettes
+
+By default, all lines on a given axis will get the same color. That color will also get used to
+render the axis. The intention is to make it easy to understand which axis a line is associated
+with and in an image dynamic clues like hover cannot be used. Generally it is recommended to
+only have one line per axis is using multi-Y. Example:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &l=0
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
+</pre>
+
+![70ba54f9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/70ba54f9.png)
+
+
+Though it should be avoided, a color palette can be specified for a specific axis so lines will
+get different colors, e.g., the graph below sets the palette for each axis to use shades of
+red/blue:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &l=0
+  &palette.0=reds
+  &palette.1=blues
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
+</pre>
+
+![5f4650da.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5f4650da.png)
