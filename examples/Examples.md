@@ -36,8 +36,8 @@
 </tr>
 <tr>
 <td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#line"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9771982a.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d6c56da1.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stack"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/67fb544c.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/4c1af244.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stack"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6dea3fe6.png"/></a></td>
 <td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stacked-percentage"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a4573a32.png"/></a></td>
 </tr>
 <tr>
