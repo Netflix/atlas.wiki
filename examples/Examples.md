@@ -1,19 +1,6 @@
 
-* [[Basics]]
-* [[Legends]]
-* [[Graph Layout]]
-* [[Line Styles]]
-* [[Line Attributes]]
-* [[Color Palettes]]
-* [Color Blindness](Vision)
-* [[Axis Bounds]]
-* [[Axis Scale]]
-* [[Multi Y]]
-* [[Time Zones]]
-* [[Time Shifts]]
-* [[Anonymization]]
-
-## Line Styles
+Browse the sidebar to get a good overview of graph options. It is recommended to at least go
+through the [basics](Basics) section. There is also a quick visual index below:
 
 <table>
 <tr>
@@ -35,10 +22,10 @@
 <td>Palettes</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#line"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/366eedb2.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/330bbc2f.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stack"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ebacb4bd.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stacked-percentage"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/14432465.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#vertical-span"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/366eedb2.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Attributes#transparency"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/330bbc2f.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Attributes#line-width"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ebacb4bd.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Color-Palettes"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/14432465.png"/></a></td>
 </tr>
 <tr>
 <td>Bounds</td>
@@ -47,9 +34,9 @@
 <td>Time Zones</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#line"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/bbd24e6a.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2389e96b.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stack"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/774ce93b.png"/></a></td>
-<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stacked-percentage"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f5705a44.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Axis-Bounds#line"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/bbd24e6a.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Axis-Scale#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2389e96b.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Multi-Y"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/774ce93b.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Time-Zone"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f5705a44.png"/></a></td>
 </tr>
 </table>
