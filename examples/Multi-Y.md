@@ -117,7 +117,8 @@ red/blue:
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-stack">:stack</a>,
     42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![5f4650da.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5f4650da.png)
+![b0633b8d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b0633b8d.png)
