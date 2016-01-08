@@ -13,11 +13,13 @@
 * [[Time Shifts]]
 * [[Anonymization]]
 
+## Line Styles
+
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f90e6f16.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/972e2f25.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6c7c90cd.png"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f3ad45ed.png"/></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#line"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f90e6f16.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#area"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/972e2f25.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stack"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6c7c90cd.png"/></a></td>
+<td><a href="https://github.com/Netflix/atlas/wiki/Line-Styles#stacked-percentage"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f3ad45ed.png"/></a></td>
 </tr>
 </table>
