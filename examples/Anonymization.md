@@ -30,4 +30,4 @@ If you also want to suppress the time axis, then use the `only_graph` option:
   &s=e-1w
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7f45b9bf.png" alt="7f45b9bf.png" width="786px" height="701px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7f45b9bf.png" alt="7f45b9bf.png" width="700px" height="305px"/>
