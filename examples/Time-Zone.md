@@ -42,7 +42,8 @@ zone. Start and end times will be based on the first time zone listed.
 
 ## Daylight Savings Time
 
-If using a time zone that honors daylight savings time, the 
+If using a time zone that changes for daylight savings time, then you will see duplicate or missing
+hours on the time axis labels during the transition period. For example, a duplicate hour:
 
 <pre>
 /api/v1/graph?
@@ -57,6 +58,8 @@ If using a time zone that honors daylight savings time, the
 ![01f9c4a9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/01f9c4a9.png)
 
 
+A missing hour:
+
 <pre>
 /api/v1/graph?
   e=2015-03-08T08:00
@@ -69,6 +72,9 @@ If using a time zone that honors daylight savings time, the
 
 ![63e02f80.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/63e02f80.png)
 
+
+If looking at a longer time frame, then it can also throw off the alignment so ticks will not
+be on significant time boundaries, e.g.:
 
 <pre>
 /api/v1/graph?
