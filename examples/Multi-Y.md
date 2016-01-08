@@ -98,10 +98,11 @@ only have one line per axis is using multi-Y. Example:
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
-    42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![70ba54f9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/70ba54f9.png)
+![09a98cd9.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/09a98cd9.png)
 
 
 Though it should be avoided, a color palette can be specified for a specific axis so lines will
@@ -118,7 +119,8 @@ red/blue:
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
     <a href="https://github.com/Netflix/atlas/wiki/style-stack">:stack</a>,
-    42,1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1,<a href="https://github.com/Netflix/atlas/wiki/style-axis">:axis</a>
 </pre>
 
-![b0633b8d.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/b0633b8d.png)
+![7ea8210a.png](https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/7ea8210a.png)
