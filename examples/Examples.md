@@ -15,8 +15,8 @@
 
 <table>
 <tr>
-<td><img src="<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/4b996d0c.png"/>"/></td>
-<td><img src="<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/43cd4804.png"/>"/></td>
-<td><img src="<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9a6fdd90.png"/>"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/4b996d0c.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/43cd4804.png"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/9a6fdd90.png"/></td>
 </tr>
 </table>
