@@ -257,6 +257,10 @@ Reference for operations available in the stack language. Use the sidebar to nav
 * [Query -- DataExpr](data-max)
 * [TimeSeriesExpr -- TimeSeriesExpr](math-max)
 
+#### median
+
+* [? -- ?](math-median)
+
 #### min
 
 * [Query -- DataExpr](data-min)
@@ -307,6 +311,10 @@ Reference for operations available in the stack language. Use the sidebar to nav
 #### per-step
 
 * [TimeSeriesExpr -- TimeSeriesExpr](math-per‐step)
+
+#### percentiles
+
+* [DataExpr percentiles:List -- Expr](math-percentiles)
 
 #### pick
 
