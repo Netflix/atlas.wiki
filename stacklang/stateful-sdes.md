@@ -33,7 +33,10 @@ then start training, `T1`, and after the training window the first predicted val
 will get generated. The ouput line will alternate between the predictions from both
 DES functions.
 
-/api/v1/graph?tz=UTC&e=2012-01-02T09:00&s=e-6h&w=750&h=150&q=:true,input,:legend,:true,:des-slow,des-slow,:legend,:true,:sdes-slow,sdes-slow,:legend,:list,(,nf.cluster,alerttest,:eq,name,requestsPerSecond,:eq,:and,:cq,),:each&l=0
+The alternation between functions can cause the prediction line to look choppier than
+DES, e.g., on a gradual drop:
+
+![Gradual Drop](images/sdes-gradual-example.png)
 
 Experimental alternative to DES. Should only be used for testing and may change or be
 removed in the future with no notice.
