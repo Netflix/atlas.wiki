@@ -17,9 +17,9 @@ name,cpuUser,:eq,:avg,80,:gt,
 ```
 
 The window size, `n`, is the number of datapoints to consider including the current
-value. Note that it is based on datapoints in the output so if the input is consolidated
-each datapoint will be a larger span of time. As a result the number of occurrences will
-be reduced in a graph if transitioning to a larger time frame that causes consolidation.
+value. Note that it is based on datapoints not a specific amount of time. As a result the
+number of occurrences will be reduced when transitioning to a larger time frame that
+causes consolidation.
 
 ## Examples
 
