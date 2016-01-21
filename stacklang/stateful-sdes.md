@@ -38,7 +38,7 @@ DES, e.g., on a gradual drop:
 
 ![Gradual Drop](images/sdes-gradual-example.png)
 
-Further, since it each prediction only has a narrow training window it will adjust to
+Further, since each prediction only considers data for a narrow window it will adjust to
 sharp changes faster. For example:
 
 ![Sharp Drop](images/sdes-sharp-example.png)
