@@ -38,8 +38,10 @@ DES, e.g., on a gradual drop:
 
 ![Gradual Drop](images/sdes-gradual-example.png)
 
-Experimental alternative to DES. Should only be used for testing and may change or be
-removed in the future with no notice.
+Further, since it each prediction only has a narrow training window it will adjust to
+sharp changes faster. For example:
+
+![Sharp Drop](images/sdes-sharp-example.png)
 
 Since: 1.5.0
 
