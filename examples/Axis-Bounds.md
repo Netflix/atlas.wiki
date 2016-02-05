@@ -10,8 +10,8 @@ The upper and lower bounds for an axis can be set to an explicit floating point 
 
 When selecting bounds it is important to think about how it can impact the perception of what
 is shown. Automatic bounds can be useful for zooming in on the data, but can also lead to
-mis-perceptions for someone quickly scanning a dashboard. Consider these two graphs showing
-percent CPU usage on an instance:
+[mis-perceptions](https://en.wikipedia.org/wiki/Misleading_graph#Axis_changes) for someone quickly
+scanning a dashboard. Consider these two graphs showing percent CPU usage on an instance:
 
 <table>
 <tr>
