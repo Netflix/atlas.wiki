@@ -26,7 +26,7 @@ For example:
 For a [counter](https://github.com/Netflix/spectator/wiki/Counter-Usage), each data point
 represents the average rate per second over the step interval. To compute the total
 amount incremented, the value first needs to be converted to a rate per step interval.
-This conversion can be performed using the [:per-step](math-per-step) operation.
+This conversion can be performed using the [:per-step](math-per‐step) operation.
 
 ## Examples
 
