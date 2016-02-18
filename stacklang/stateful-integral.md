@@ -5,7 +5,9 @@
 ## Summary
 
 Sum the values across the evaluation context. This is typically used to approximate the
-distinct number of events that occurred. Missing values, `NaN`, will be treated as zeroes.
+distinct number of events that occurred. If the input is non-negative, then each datapoint
+for the output line will represent the area under the input line from the start of the
+graph to the time for that datapoint. Missing values, `NaN`, will be treated as zeroes.
 For example:
 
  Input | :integral |
