@@ -129,7 +129,7 @@ are normalized using a weighted average. For example:
                 ┌─────────┐
                 │    8    │                                    ┌─────────┐
                 │         ├───────                             │    7    │
-                │         │     6                    ┌─────────┤         │
+                │         │    6                     ┌─────────┤         │
 ──────┐         │         │                          │    5    │         │
  4    │         │         │                ┌─────────┤         │         │
       ├─────────┤         │           to   │    3    │         │         │
@@ -147,19 +147,66 @@ represents the average rate per second for 50% of the minute.
 | 1:02 | 2 * 0.5 + 8 * 0.5 = 1 + 4 = 5 |
 | 1:03 | 8 * 0.5 + 6 * 0.5 = 4 + 3 = 7 |
 
-If many samples are received for a given interval, then they will be weighted based on the fraction
-of the interval they represent.
+If many samples are received for a given interval, then they will each be weighted based on the
+fraction of the interval they represent. When no previous sample exists, value will be treated
+as the average rate per second over the previous step. This behavior is important to avoid
+under counting the contribution from a previous interval. The example below shows what happens
+if there is no previous or next sample:
+
+```
+                ┌─────────┐
+                │    8    │                                    
+                │         │                                   
+                │         │                          ┌─────────┐
+                │         │                          │    5    ├─────────┐
+                │         │                          │         │    4    │
+      ┌─────────┤         │           to        1    │         │         │
+      │    2    │         │                ┌─────────┤         │         │
+ ├─────────┼─────────┼─────────┤           ├─────────┼─────────┼─────────┤
+1:00      1:01      1:02      1:03        1:00      1:01      1:02      1:03
+```
+
+Why perform weighted averaging for rates instead of the simpler last value approach used with
+gauges? Because it gives us a better summary of what we actually know from the measurements
+received. In practical terms:
+
+* It avoids dropping information if samples are more frequent than the step. Suppose we have
+  a 1 minute step, but data is actually betting reported every 10s. For this example, assume
+  we get 1, 5, 90, 5, 4, and 2. The last value normalization used with gauges would end up
+  with a value of 2. The rate normalization will give 17.833. Each value is a rate per second,
+  so if you take the `(1 + 5 + 90 + 5 + 4 + 2) * 10 = 1070` actual events measured during the
+  interval. That is equivalent to `17.833 * 60` indicating we have an accurate average rate
+  for the step size.
+* Avoids skewing the data causing misleading spikes or drops in the aggregates. Using Atlas
+  you will typically be looking at an aggregate of time series rather than an individual time
+  series that was reported. With last value it can have the effect of skewing samples to a later
+  interval. Suppose the client is reporting once a minute at 5s after the minute. That value
+  indicates more about the previous interval than it does the current one. During traffic
+  transitions, such as moving traffic over to a new cluster or even some auto-scaling events,
+  differences in this skew can result in the appearance of a drop because there will be many
+  new time series getting reported with a delayed start. For existing time series it is still
+  skewed, but tends to be less noticeable. The weighted averaging avoids these problems for
+  the most part.
 
 #### Counter
 
+Counter is similar to rate, except that the value reported is monotonically increasing and will
+be converted to a rate by the backend. The conversion is done by computing the delta between the
+current sample and the previous sample and dividing by the time between the samples. After that
+it is the same as a [rate](#rate).
 
-### Aggregation Function
+Note, that unless the input is a montonically increasing counter it is generally better to have
+the client perform rate conversion. Since, the starting value is unknown, at least two samples
+must be received before the first delta can be computed. This means that new time series relying
+on counter type will be delayed by one interval.
+
+## Aggregation Function
 
 Combines a set of time series into a single time series. A conceptual measurement such as cpu
 usage or requests per second. A metric will usually end up getting reported as a set of time
 series, for example a cpu usage time series for each node.
 
-### Consolidation Function
+## Consolidation Function
 
 Converts a time series from a primary step size to a larger step size that is a multiple of the
 primary. For example, if you have a time series with data points each minute and you want a time
@@ -168,7 +215,7 @@ series with data points every 5 minutes.
 In most cases you won't use a consolidation function directly. The system will automatically apply
 consolidation to ensure there is at least one pixel per datapoint on the rendered images.
 
-### NaN Aware Operations
+## NaN Aware Operations
 
 This typically refers to how binary operations treat NaN values in the data. A NaN value means
 that the value is unknown for a given interval. NaN aware operations will keep the value as NaN
@@ -182,7 +229,7 @@ avoid gaps in the graph if a subset of time series used in an aggregate have gap
 | NaN   | v2    | op(0.0, v2)  |
 | v1    | v2    | op(v1, v2)   |
 
-### Naming Conventions
+## Naming Conventions
 
 See [naming conventions](https://github.com/Netflix/spectator/wiki/Conventions).
 
