@@ -35,7 +35,7 @@ Usage of tags will typically fall into two categories:
    For example, using the sample above consider computing the sum of all metrics for
    application `fooserver`. That number would be meaningless. Properly modelled data should try
    to make the aggregates meaningful by selecting the `name`. The sum of all metrics with
-   `name = server.requestCount` is the overall request count for the service. 
+   `name = server.requestCount` is the overall request count for the service.
 2. _Dimensions:_ these are tags used to drill down into the data, for example, see the number of
    requests with `status = 200` or for a particular node. Most tags should fall into this
    category.
@@ -102,6 +102,10 @@ indicated by the value of the `atlas.dstype` tag. In general, you should not nee
 that, client libraries like [spectator](https://github.com/Netflix/spectator/wiki) will
 automatically handle tagging based on the data source type.
 
+It is recommended to at least skim through the normalization for [gauges](#gauge) and
+[rates](#rates) to better understand how the values you see actually relate to measured
+data.
+
 #### Gauge
 
 A value that is sampled from some source and the value is used as is. The last value received will
@@ -155,8 +159,8 @@ if there is no previous or next sample:
 
 ```
                 ┌─────────┐
-                │    8    │                                    
-                │         │                                   
+                │    8    │
+                │         │
                 │         │                          ┌─────────┐
                 │         │                          │    5    ├─────────┐
                 │         │                          │         │    4    │

@@ -1,7 +1,7 @@
 ###[Home](Home)
 * [[Overview]]
-* [[Concepts]]
 * [[Getting Started]]
+* [[Concepts]]
 * [[Presentations]]
 * [[Examples]]
 * API
