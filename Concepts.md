@@ -87,11 +87,71 @@ stored would be:
 
 The amount of time between two successive data points in a [time series](#time-series). For Atlas
 the datapoints will always be on even boundaries of the step size. If data is not reported on step
-boundaries, it will get [normalized](#normalized) to the boundary.
+boundaries, it will get [normalized](#normalization) to the boundary.
 
-### Normalization
+## Normalization
 
-In Atlas this usually refers to normalizing data points to step boundaries.
+In Atlas this usually refers to normalizing data points to step boundaries. Suppose that values
+are actually getting reported at 30 seconds after the minute instead of exactly on the minute.
+The values will get normalized to the minute boundary so that all time series in the system are
+consistent.
+
+
+How a normalized value is computed depends on the data source type. Atlas supports three types
+indicated by the value of the `atlas.dstype` tag. In general, you should not need to worry about
+that, client libraries like [spectator](https://github.com/Netflix/spectator/wiki) will
+automatically handle tagging based on the data source type.
+
+#### Gauge
+
+A value that is sampled from some source and the value is used as is. The last value received will
+be the value used for the interval. For example:
+
+```
+                ┌─────────┐                                    ┌─────────┐
+                │    8    │	                                   │    8    │	
+                │	        ├───────	                           │         │  
+                │         │    6                               │         │
+──────┐         │         │                ┌─────────┐         │         │ 
+ 4    │         │         │	               │    4    │         │         │	
+      ├─────────┤         │           to   │         ├─────────┤         │
+      │    2    │         │                │         │    2    │         │ 
+ ├─────────┼─────────┼─────────┤           ├─────────┼─────────┼─────────┤
+1:00      1:01      1:02      1:03        1:00      1:01      1:02      1:03
+```
+
+#### Rate
+
+A rate is a value representing the rate per second since the last reported value. Rate values
+are normalized using a weighted average. For example:
+
+```
+                ┌─────────┐
+                │    8    │	                                   ┌─────────┐
+                │	        ├───────	                           │    7    │
+                │	        │	   6                     ┌─────────┤         │
+──────┐         │         │                          │    5    │         │
+ 4    │         │         │	               ┌─────────┤         │         │
+      ├─────────┤         │           to   │    3    │         │         │
+      │    2    │         │                │         │         │         │
+ ├─────────┼─────────┼─────────┤           ├─────────┼─────────┼─────────┤
+1:00      1:01      1:02      1:03        1:00      1:01      1:02      1:03
+```
+
+In this example, the data is reported at exactly 30s after the minute boundary. So each value
+represents the average rate per second for 50% of the minute.
+
+| Time | Value                         |
+|------|-------------------------------|
+| 1:01 | 4 * 0.5 + 2 * 0.5 = 2 + 1 = 3 |
+| 1:02 | 2 * 0.5 + 8 * 0.5 = 1 + 4 = 5 |
+| 1:03 | 8 * 0.5 + 6 * 0.5 = 4 + 3 = 7 |
+
+If many samples are received for a given interval, then they will be weighted based on the fraction
+of the interval they represent.
+
+#### Counter
+
 
 ### Aggregation Function
 

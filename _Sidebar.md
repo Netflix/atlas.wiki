@@ -1,9 +1,9 @@
 ###[Home](Home)
 * [[Overview]]
+* [[Concepts]]
 * [[Getting Started]]
 * [[Presentations]]
 * [[Examples]]
-* [[Concepts]]
 * API
   * [[Graph]]
   * [[Tags]]
