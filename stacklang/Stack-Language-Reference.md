@@ -1,7 +1,54 @@
 
 > [[Home]] ▸ Stack Language Reference
 
-Reference for operations available in the stack language. Use the sidebar to navigate.
+Reference for operations available in the stack language. Operations can be browsed by
+[category](#categories) or [alphabetically by name](#alphabetical-listing).
+
+## Categories
+
+### [std](Reference-std)
+
+
+Standard operations for manipulating the stack.
+      ### [query](Reference-query)
+
+
+Query expression used to select a set of time series. For more information see the
+[stack language tutorial](Stack-Language#query).
+      ### [data](Reference-data)
+
+
+Expression for how to get data from the underlying storage. This is the minimal set that
+a storage layer would need to support. For more information see the
+[stack language tutorial](Stack-Language#aggregation).
+      ### [math](Reference-math)
+
+
+Defines mathematical operators to transform or combine time series. The base set can be
+supported in a global or online streaming context. For more information see the
+[stack language tutorial](Stack-Language#math).
+      ### [stateful](Reference-stateful)
+
+
+Mathematical operations that require state, i.e., data from previous time intervals to
+compute the result. May not be supported in all contexts.
+      ### [filter](Reference-filter)
+
+
+Mathematical operations that require all data across the time being considered to
+compute. These are typically used for filtering after the fact. Only supported in a
+global evaluation context.
+      ### [style](Reference-style)
+
+
+Applies presentation attributes to the data. For more information see the
+[stack language tutorial](Stack-Language#presentation).
+      
+
+## Alphabetical Listing
+
+Alphabetical listing of all operations. This can be useful if you know the name, but
+are unsure of the category.
 
 #### -rot
 
