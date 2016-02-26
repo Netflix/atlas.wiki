@@ -1,4 +1,5 @@
 > [[Home]] ▸ [[Stack Language Reference]] ▸ __data__
+
 ## Signature
 
 `Query -- DataExpr`

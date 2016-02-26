@@ -1,4 +1,5 @@
 > [[Home]] ▸ [[Stack Language Reference]] ▸ __stateful__
+
 ## Signature
 
 `TimeSeriesExpr n:Int -- TimeSeriesExpr`

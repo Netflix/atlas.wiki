@@ -1,4 +1,5 @@
 > [[Home]] ▸ [[Stack Language Reference]] ▸ __filter__
+
 ## Signature
 
 ` -- FilterExpr`
