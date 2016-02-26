@@ -6,8 +6,8 @@
 
 ## Summary
 
-Opposite of [:integral](#integral). Computes the rate of change per step of the input
-time series.
+Opposite of [:integral](stateful-integral). Computes the rate of change per step of the
+input time series.
 
 ## Examples
 
