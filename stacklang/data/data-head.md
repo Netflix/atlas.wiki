@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __data__
 ## Signature
 
 `DataExpr Int -- DataExpr`

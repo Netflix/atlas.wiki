@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __math__
 ## Signature
 
 `Double -- TimeSeriesExpr`

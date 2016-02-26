@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __std__
 ## Signature
 
 `aN ... a0 N -- aN-1 ... a0 aN`

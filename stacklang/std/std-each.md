@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __std__
 ## Signature
 
 `items:List f:List -- f(items[0]) ... f(items[N])`

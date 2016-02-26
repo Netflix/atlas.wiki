@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __style__
 ## Signature
 
 `TimeSeriesExpr List -- StyleExpr`

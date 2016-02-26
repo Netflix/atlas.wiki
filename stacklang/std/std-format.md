@@ -1,3 +1,4 @@
+> [[Home]] ▸ [[Stack Language Reference]] ▸ __std__
 ## Signature
 
 `pattern:String args:List -- str:String`
