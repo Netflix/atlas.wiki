@@ -1,5 +1,3 @@
-###[Home](Home) > Stack Language Reference
-
 
 **std**
 * [-rot](std-‐rot)
