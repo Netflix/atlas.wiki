@@ -2,11 +2,16 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- TimeSeriesExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `10,0.1,0.02,:sdes`
+Helper for computing sliding DES using settings to quickly adjust to the input line. See
+[recommended values](DES#recommended-values) for more information.
 
 ## Examples
 
