@@ -2,11 +2,18 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- TimeSeriesExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `10,0.1,0.5,:des`
+Helper for computing DES using default values.
+
+> :warning: The values used by this operation are prone to wild oscillations. See
+[recommended values](DES#recommended-values) for better options.
 
 ## Examples
 
