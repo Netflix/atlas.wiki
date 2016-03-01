@@ -69,7 +69,7 @@ At Netflix the most common ids in use are:
  Africa/Tripoli | EET |
  Africa/Tunis | CET |
  Africa/Windhoek | WAT |
- America/Adak | HT |
+ America/Adak | HAT |
  America/Anchorage | AKT |
  America/Anguilla | AT |
  America/Antigua | AT |
@@ -90,7 +90,7 @@ At Netflix the most common ids in use are:
  America/Aruba | AT |
  America/Asuncion | PYT |
  America/Atikokan | ET |
- America/Atka | HT |
+ America/Atka | HAT |
  America/Bahia | BRT |
  America/Bahia_Banderas | CT |
  America/Barbados | AT |
@@ -126,7 +126,6 @@ At Netflix the most common ids in use are:
  America/Eirunepe | ACT |
  America/El_Salvador | CT |
  America/Ensenada | PT |
- America/Fort_Nelson | MT |
  America/Fort_Wayne | ET |
  America/Fortaleza | BRT |
  America/Glace_Bay | AT |
@@ -588,7 +587,7 @@ At Netflix the most common ids in use are:
  Turkey | EET |
  UCT | UTC |
  US/Alaska | AKT |
- US/Aleutian | HT |
+ US/Aleutian | HAT |
  US/Arizona | MT |
  US/Central | CT |
  US/East-Indiana | ET |
@@ -693,9 +692,10 @@ provides a reference of the display name to the id.
  GMT | GMT, Etc/GMT-0, Atlantic/St_Helena, Etc/GMT+0, Africa/Banjul, Etc/GMT, Africa/Freetown, Africa/Bamako, Africa/Conakry, Africa/Sao_Tome, Africa/Nouakchott, Africa/Abidjan, Africa/Accra, GMT0, Africa/Ouagadougou, Atlantic/Reykjavik, Iceland, Africa/Lome, Greenwich, Etc/GMT0, America/Danmarkshavn, Africa/Dakar, Africa/Bissau, Etc/Greenwich, Africa/Timbuktu, Africa/Monrovia |
  GT | Asia/Dubai, Atlantic/South_Georgia, Asia/Muscat |
  GYT | America/Guyana |
+ HAT | America/Atka, America/Adak, US/Aleutian |
  HKT | Asia/Hong_Kong, Hongkong |
  HOVT | Asia/Hovd |
- HT | Pacific/Honolulu, Pacific/Johnston, America/Atka, US/Hawaii, SystemV/HST10, America/Adak, US/Aleutian |
+ HT | Pacific/Honolulu, Pacific/Johnston, US/Hawaii, SystemV/HST10 |
  ICT | Asia/Phnom_Penh, Asia/Ho_Chi_Minh, Asia/Bangkok, Asia/Vientiane, Asia/Saigon |
  IOT | Indian/Chagos |
  IRKT | Asia/Chita, Asia/Irkutsk |
@@ -715,7 +715,7 @@ provides a reference of the display name to the id.
  MHT | Pacific/Kwajalein, Kwajalein, Pacific/Majuro |
  MIST | Antarctica/Macquarie |
  MMT | Asia/Rangoon |
- MT | US/Arizona, Mexico/BajaSur, America/Dawson_Creek, America/Denver, Europe/Moscow, America/Yellowknife, Europe/Simferopol, America/Inuvik, America/Mazatlan, SystemV/MST7, America/Boise, MST7MDT, America/Chihuahua, America/Ojinaga, US/Mountain, America/Creston, America/Edmonton, Europe/Minsk, America/Hermosillo, Canada/Mountain, America/Cambridge_Bay, Europe/Volgograd, Navajo, America/Phoenix, SystemV/MST7MDT, W-SU, America/Fort_Nelson, America/Shiprock |
+ MT | US/Arizona, Mexico/BajaSur, America/Dawson_Creek, America/Denver, Europe/Moscow, America/Yellowknife, Europe/Simferopol, America/Inuvik, America/Mazatlan, SystemV/MST7, America/Boise, MST7MDT, America/Chihuahua, America/Ojinaga, US/Mountain, America/Creston, America/Edmonton, Europe/Minsk, America/Hermosillo, Canada/Mountain, America/Cambridge_Bay, Europe/Volgograd, Navajo, America/Phoenix, SystemV/MST7MDT, W-SU, America/Shiprock |
  MUT | Indian/Mauritius |
  MVT | Indian/Maldives |
  MYT | Asia/Kuching, Asia/Kuala_Lumpur |

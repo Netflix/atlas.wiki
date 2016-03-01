@@ -6,7 +6,8 @@
 
 ## Summary
 
-[Double exponential smoothing](DES).
+[Double exponential smoothing](DES). For most use-cases [sliding DES](stateful-sdes)
+should be used instead to ensure a deterministic prediction.
 
 ## Examples
 
