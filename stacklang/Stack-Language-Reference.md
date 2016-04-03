@@ -238,6 +238,7 @@ are unsure of the category.
 #### filter
 
 * [TimeSeriesExpr TimeSeriesExpr -- FilterExpr](filter-filter)
+* [StyleExpr TimeSeriesExpr -- StyleExpr](style-filter)
 
 #### fmul
 

@@ -10,6 +10,7 @@
     * [axis](style-axis)
     * [color](style-color)
     * [des-epic-viz](style-des‐epic‐viz)
+    * [filter](style-filter)
     * [legend](style-legend)
     * [line](style-line)
     * [ls](style-ls)
