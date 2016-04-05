@@ -107,7 +107,7 @@ only have one line per axis when using multi-Y. Example:
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/09a98cd9.png" alt="09a98cd9.png" width="824px" height="790px"/>
 
 
-Though it should be avoided, a color palette can be specified for a specific axis so lines will
+Though it should be avoided, a [color palette](Color-Palettes) can be specified for a specific axis so lines will
 get different colors, e.g., the graph below sets the palette for each axis to use shades of
 red/blue:
 
