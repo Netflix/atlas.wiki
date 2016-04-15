@@ -12,7 +12,9 @@ Since: 1.5.0
 
 ## Examples
 
-### `a,0,:roll`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,0,:roll`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>0</td>
 <td>a</td>
@@ -23,7 +25,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `a,b,0,:roll`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,0,:roll`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>0</td>
 <td>b</td>
@@ -38,7 +42,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `a,b,1,:roll`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,1,:roll`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>1</td>
 <td>a</td>
@@ -53,7 +59,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `ERROR:a,:roll`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:a,:roll`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':roll' with stack [String], candidates: [aN ... a0 N -- aN-1 ... a0 aN]</td>

@@ -12,7 +12,9 @@ where `00` is transparent and `ff` is opague. This setting will be ignored if th
 
 ## Examples
 
-### `name,sps,:eq,:sum,:stack,40,:alpha`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,:stack,40,:alpha`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>40</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/825c8ed1.png" alt="825c8ed1.png" width="286px" height="233px"/></td>
@@ -23,7 +25,9 @@ where `00` is transparent and `ff` is opague. This setting will be ignored if th
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,:stack,f00,:color,40,:alpha`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,:stack,f00,:color,40,:alpha`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>40</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d69996d4.png" alt="d69996d4.png" width="286px" height="233px"/></td>

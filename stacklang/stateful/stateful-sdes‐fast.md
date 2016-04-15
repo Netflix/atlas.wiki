@@ -15,7 +15,9 @@ Helper for computing sliding DES using settings to quickly adjust to the input l
 
 ## Examples
 
-### `42,:sdes-fast`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `42,:sdes-fast`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c843570f.png" alt="c843570f.png" width="286px" height="233px"/></td>

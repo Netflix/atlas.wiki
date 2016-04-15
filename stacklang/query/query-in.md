@@ -20,7 +20,9 @@ The query `nf.app,(,foo,bar,),:in` would match:
 
 ## Examples
 
-### `name,(,sps,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,sps,),:in`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(sps)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
@@ -31,7 +33,9 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <s/tr></tbody></table>
 
 
-### `name,(,requestsPerSecond,sps,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,requestsPerSecond,sps,),:in`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(requestsPerSecond, sps)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/96c978ae.png" alt="96c978ae.png" width="286px" height="233px"/></td>
@@ -42,7 +46,9 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <s/tr></tbody></table>
 
 
-### `name,(,),:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,(,),:in`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List()</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0f71807e.png" alt="0f71807e.png" width="286px" height="233px"/></td>
@@ -53,7 +59,9 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <s/tr></tbody></table>
 
 
-### `ERROR:name,sps,:in`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,sps,:in`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>sps</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]</td>

@@ -21,7 +21,9 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 
 ## Examples
 
-### `a,b,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:eq`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fb6c0e2a.png" alt="fb6c0e2a.png" width="286px" height="233px"/></td>
@@ -32,7 +34,9 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <s/tr></tbody></table>
 
 
-### `nf.node,silverlight-003e,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `nf.node,silverlight-003e,:eq`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/dcd2cb2c.png" alt="dcd2cb2c.png" width="286px" height="233px"/></td>
@@ -43,7 +47,9 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <s/tr></tbody></table>
 
 
-### `ERROR:name,:eq`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,:eq`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]</td>

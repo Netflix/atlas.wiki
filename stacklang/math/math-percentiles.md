@@ -13,7 +13,9 @@ PercentileDistributionSummary helper classes.
 
 ## Examples
 
-### `name,requestLatency,:eq,(,25,50,90,),:percentiles`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,requestLatency,:eq,(,25,50,90,),:percentiles`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(25, 50, 90)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/027d6a70.png" alt="027d6a70.png" width="286px" height="177px"/></td>

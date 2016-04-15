@@ -25,7 +25,9 @@ for example 100 would be less than 2.
 
 ## Examples
 
-### `a,b,:le`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:le`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1f9977b3.png" alt="1f9977b3.png" width="286px" height="233px"/></td>
@@ -36,7 +38,9 @@ for example 100 would be less than 2.
 <s/tr></tbody></table>
 
 
-### `nf.node,silverlight-003e,:le`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `nf.node,silverlight-003e,:le`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/33592104.png" alt="33592104.png" width="286px" height="233px"/></td>
@@ -47,7 +51,9 @@ for example 100 would be less than 2.
 <s/tr></tbody></table>
 
 
-### `ERROR:name,:le`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,:le`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':le' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>

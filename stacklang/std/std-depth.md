@@ -12,14 +12,18 @@ Since: 1.5.0
 
 ## Examples
 
-### `,:depth`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `,:depth`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td></td>
 <td>0</td>
 <s/tr></tbody></table>
 
 
-### `a,:depth`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,:depth`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>a</td>
 <td>1</td>
@@ -30,7 +34,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `a,b,:depth`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:depth`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
 <td>2</td>

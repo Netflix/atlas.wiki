@@ -38,7 +38,9 @@ call to `stat` on the first expression passed to `filter`.
 
 ## Examples
 
-### `name,sps,:eq,:sum,max,:stat`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,max,:stat`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>max</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c740063f.png" alt="c740063f.png" width="286px" height="233px"/></td>
@@ -49,7 +51,9 @@ call to `stat` on the first expression passed to `filter`.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,min,:stat`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,min,:stat`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>min</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7f5631a4.png" alt="7f5631a4.png" width="286px" height="233px"/></td>
@@ -60,7 +64,9 @@ call to `stat` on the first expression passed to `filter`.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,avg,:stat`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,avg,:stat`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>avg</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d2587790.png" alt="d2587790.png" width="286px" height="233px"/></td>
@@ -71,7 +77,9 @@ call to `stat` on the first expression passed to `filter`.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,total,:stat`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,total,:stat`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>total</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a6a7d121.png" alt="a6a7d121.png" width="286px" height="233px"/></td>

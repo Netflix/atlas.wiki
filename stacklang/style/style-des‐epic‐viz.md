@@ -21,7 +21,9 @@ information see the [epic macros](DES#epic-macros) section of the DES page.
 
 ## Examples
 
-### `name,sps,:eq,:sum,10,0.1,0.5,0.2,0.2,4,:des-epic-viz`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,10,0.1,0.5,0.2,0.2,4,:des-epic-viz`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ee7c8ea8.png" alt="ee7c8ea8.png" width="286px" height="233px"/></td>

@@ -18,7 +18,9 @@ Use the [fsub](math-fsub) operator to get strict floating point behavior.
 
 ## Examples
 
-### `name,sps,:eq,42,:sub`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,42,:sub`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/81589701.png" alt="81589701.png" width="286px" height="233px"/></td>
@@ -29,7 +31,9 @@ Use the [fsub](math-fsub) operator to get strict floating point behavior.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:sub`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:sub`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cfa74f11.png" alt="cfa74f11.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8457f526.png" alt="8457f526.png" width="286px" height="233px"/></td>

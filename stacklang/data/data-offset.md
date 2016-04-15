@@ -11,7 +11,9 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 
 ## Examples
 
-### `name,sps,:eq,(,name,),:by,1w,:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,(,name,),:by,1w,:offset`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>1w</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ef4b28b3.png" alt="ef4b28b3.png" width="286px" height="233px"/></td>
@@ -22,7 +24,9 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:max,PT1H,:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:max,PT1H,:offset`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>PT1H</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2307c044.png" alt="2307c044.png" width="286px" height="233px"/></td>

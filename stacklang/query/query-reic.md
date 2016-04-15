@@ -27,7 +27,9 @@ The query `name,http.numrequests,:reic` would match:
 
 ## Examples
 
-### `name,DiscoveryStatus_(UP|DOWN),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,DiscoveryStatus_(UP|DOWN),:reic`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/55e2660e.png" alt="55e2660e.png" width="286px" height="233px"/></td>
@@ -38,7 +40,9 @@ The query `name,http.numrequests,:reic` would match:
 <s/tr></tbody></table>
 
 
-### `name,discoverystatus_(Up|Down),:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,discoverystatus_(Up|Down),:reic`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>discoverystatus_(Up|Down)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e5fc112e.png" alt="e5fc112e.png" width="286px" height="233px"/></td>
@@ -49,7 +53,9 @@ The query `name,http.numrequests,:reic` would match:
 <s/tr></tbody></table>
 
 
-### `ERROR:name,:reic`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,:reic`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]</td>

@@ -23,7 +23,9 @@ for example 2 would be greater than 100.
 
 ## Examples
 
-### `a,b,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:ge`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/85ebc10b.png" alt="85ebc10b.png" width="286px" height="233px"/></td>
@@ -34,7 +36,9 @@ for example 2 would be greater than 100.
 <s/tr></tbody></table>
 
 
-### `nf.node,silverlight-003e,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `nf.node,silverlight-003e,:ge`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/58fd11f8.png" alt="58fd11f8.png" width="286px" height="233px"/></td>
@@ -45,7 +49,9 @@ for example 2 would be greater than 100.
 <s/tr></tbody></table>
 
 
-### `ERROR:name,:ge`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:name,:ge`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':ge' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>

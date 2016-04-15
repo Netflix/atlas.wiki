@@ -10,7 +10,9 @@ For each item in a list push it on the stack and apply a function.
 
 ## Examples
 
-### `(,a,b,),(,:dup,),:each`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `(,a,b,),(,:dup,),:each`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(:dup)</td>
 <td>a</td>

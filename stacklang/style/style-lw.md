@@ -10,7 +10,9 @@ The width of the stroke used when drawing the line.
 
 ## Examples
 
-### `name,sps,:eq,:sum,(,name,),:by,2,:lw`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,(,name,),:by,2,:lw`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5b4158a2.png" alt="5b4158a2.png" width="286px" height="233px"/></td>

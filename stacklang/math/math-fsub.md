@@ -23,7 +23,9 @@ series.
 
 ## Examples
 
-### `name,sps,:eq,42,:fsub`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,42,:fsub`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/83d4f096.png" alt="83d4f096.png" width="286px" height="233px"/></td>
@@ -34,7 +36,9 @@ series.
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fsub`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fsub`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cfa74f11.png" alt="cfa74f11.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cb2789c0.png" alt="cb2789c0.png" width="286px" height="233px"/></td>

@@ -49,7 +49,9 @@ Since: 1.5.0
 
 ## Examples
 
-### `name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:sdes`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,requestsPerSecond,:eq,:sum,5,0.1,0.5,:sdes`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>0.5</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0b3c4c3a.png" alt="0b3c4c3a.png" width="286px" height="233px"/></td>

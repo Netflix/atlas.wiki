@@ -12,7 +12,9 @@ Since: 1.5.0
 
 ## Examples
 
-### `a,0,:nlist`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,0,:nlist`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>0</td>
 <td>List()</td>
@@ -23,7 +25,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `a,b,c,2,:nlist`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,c,2,:nlist`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>2</td>
 <td>List(b, c)</td>
@@ -42,7 +46,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `a,b,c,4,:nlist`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,c,4,:nlist`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
 <td>List(a, b, c)</td>
@@ -61,7 +67,9 @@ Since: 1.5.0
 <s/tr></tbody></table>
 
 
-### `ERROR:,:nlist`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `ERROR:,:nlist`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td></td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':nlist' with stack [], candidates: [aN ... a0 N -- aN List(aN-1 ... a0)]</td>

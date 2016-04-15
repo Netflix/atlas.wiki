@@ -10,7 +10,9 @@ Swap the top two items on the stack.
 
 ## Examples
 
-### `a,b,:swap`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `a,b,:swap`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
 <td>a</td>

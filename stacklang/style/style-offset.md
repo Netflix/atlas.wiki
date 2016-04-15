@@ -14,7 +14,9 @@ each shift value in the list.
 
 ## Examples
 
-### `name,sps,:eq,:sum,(,0h,1d,1w,),:offset`<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+### `name,sps,:eq,:sum,(,0h,1d,1w,),:offset`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(0h, 1d, 1w)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5390474e.png" alt="5390474e.png" width="286px" height="345px"/></td>
