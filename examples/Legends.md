@@ -138,7 +138,8 @@ expressions on the stack. If an expression results in multple lines, i.e. a
 
 ### Overall
 
-To apply a different sorting order for all lines on a given axis use the `sort` URL parameter.
+To sort all lines on a given axis using a different [mode](#sorting-mode) use the `sort` URL
+parameter.
 
 <pre>
 /api/v1/graph?
@@ -148,9 +149,26 @@ To apply a different sorting order for all lines on a given axis use the `sort` 
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
   &s=e-12h
+  &sort=max
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/82fb10d5.png" alt="82fb10d5.png" width="786px" height="757px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5de8cb2f.png" alt="5de8cb2f.png" width="786px" height="757px"/>
+
+
+To change it to descending order use the `order` parameter, e.g.:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T00:00
+  &order=desc
+  &q=
+    120e3,threshold,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
+  &s=e-12h
+</pre>
+
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6ddced2d.png" alt="6ddced2d.png" width="786px" height="757px"/>
 
 
 ### Group By Expression
