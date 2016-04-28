@@ -16,5 +16,7 @@
     * [ls](style-ls)
     * [lw](style-lw)
     * [offset](style-offset)
+    * [order](style-order)
+    * [sort](style-sort)
     * [stack](style-stack)
     * [vspan](style-vspan)

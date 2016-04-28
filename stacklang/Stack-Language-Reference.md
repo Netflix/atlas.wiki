@@ -364,6 +364,10 @@ are unsure of the category.
 * [Query Query -- Query](query-or)
 * [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-or)
 
+#### order
+
+* [TimeSeriesExpr String -- StyleExpr](style-order)
+
 #### over
 
 * [a b -- a b a](std-over)
@@ -431,6 +435,10 @@ are unsure of the category.
 #### set
 
 * [k v -- ](std-set)
+
+#### sort
+
+* [TimeSeriesExpr String -- StyleExpr](style-sort)
 
 #### sqrt
 
