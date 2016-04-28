@@ -7,6 +7,7 @@ Options for adjusting legend:
 * [Variables](#variables)
 * [Disable](#disable)
 * [Disable Stats](#disable-stats)
+* [Sorting](#sorting)
 
 ## Automatic
 
@@ -122,7 +123,6 @@ By default the legend for an [axis](Multi-Y) will be ordered based on the order 
 expressions on the stack. If an expression results in multple lines, i.e. a
 [group by](Basics#group-by), then they will be sorted by the label.
 
-```
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
@@ -135,13 +135,11 @@ expressions on the stack. If an expression results in multple lines, i.e. a
 
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/82fb10d5.png" alt="82fb10d5.png" width="786px" height="757px"/>
 
-```
 
 ### Overall
 
 To apply a different sorting order for all lines on a given axis use the `sort` URL parameter.
 
-```
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
@@ -154,7 +152,6 @@ To apply a different sorting order for all lines on a given axis use the `sort` 
 
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/82fb10d5.png" alt="82fb10d5.png" width="786px" height="757px"/>
 
-```
 
 ### Group By Expression
 
@@ -163,7 +160,6 @@ can be useful for things like alerting visualizations where some common lines li
 and trigger indicator should be pinned to the top, but it is desirable to sort other results
 based on a stat like `max`. For example:
 
-```
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
@@ -186,7 +182,6 @@ based on a stat like `max`. For example:
 
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/67cf0b0e.png" alt="67cf0b0e.png" width="786px" height="813px"/>
 
-```
 
 ### Sorting Modes
 
