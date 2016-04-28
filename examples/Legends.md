@@ -166,9 +166,10 @@ To change it to descending order use the `order` parameter, e.g.:
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>
   &s=e-12h
+  &sort=max
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/6ddced2d.png" alt="6ddced2d.png" width="786px" height="757px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/eb3d245b.png" alt="eb3d245b.png" width="786px" height="757px"/>
 
 
 ### Group By Expression
