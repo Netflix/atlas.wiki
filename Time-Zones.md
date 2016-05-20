@@ -174,7 +174,7 @@ At Netflix the most common ids in use are:
  America/Mendoza | ART |
  America/Menominee | CT |
  America/Merida | CT |
- America/Metlakatla | PT |
+ America/Metlakatla | AKT |
  America/Mexico_City | CT |
  America/Miquelon | PMT |
  America/Moncton | AT |
@@ -263,7 +263,7 @@ At Netflix the most common ids in use are:
  Asia/Bishkek | KGT |
  Asia/Brunei | BNT |
  Asia/Calcutta | IT |
- Asia/Chita | IRKT |
+ Asia/Chita | YAKT |
  Asia/Choibalsan | CHOT |
  Asia/Chongqing | CT |
  Asia/Chungking | CT |
@@ -618,7 +618,7 @@ provides a reference of the display name to the id.
  ACWT | Australia/Eucla |
  AET | Australia/Hobart, Australia/Tasmania, Australia/ACT, Australia/Victoria, Australia/Queensland, Australia/Canberra, Australia/Currie, Australia/NSW, Australia/Sydney, Australia/Brisbane, Australia/Melbourne, Australia/Lindeman |
  AFT | Asia/Kabul |
- AKT | US/Alaska, America/Juneau, America/Yakutat, America/Sitka, SystemV/YST9, America/Anchorage, America/Nome, SystemV/YST9YDT |
+ AKT | US/Alaska, America/Juneau, America/Metlakatla, America/Yakutat, America/Sitka, SystemV/YST9, America/Anchorage, America/Nome, SystemV/YST9YDT |
  ALMT | Asia/Almaty |
  AMT | America/Cuiaba, Asia/Yerevan, America/Manaus, Brazil/West, America/Porto_Velho, America/Campo_Grande, America/Boa_Vista |
  ANAT | Asia/Anadyr |
@@ -698,7 +698,7 @@ provides a reference of the display name to the id.
  HT | Pacific/Honolulu, Pacific/Johnston, America/Atka, US/Hawaii, SystemV/HST10, America/Adak, US/Aleutian |
  ICT | Asia/Phnom_Penh, Asia/Ho_Chi_Minh, Asia/Bangkok, Asia/Vientiane, Asia/Saigon |
  IOT | Indian/Chagos |
- IRKT | Asia/Chita, Asia/Irkutsk |
+ IRKT | Asia/Irkutsk |
  IRT | Iran, Asia/Tehran |
  IT | Israel, Asia/Tel_Aviv, Asia/Kolkata, Eire, Europe/Dublin, Asia/Jerusalem, Asia/Colombo, Asia/Calcutta |
  JT | Japan, Asia/Tokyo |
@@ -737,7 +737,7 @@ provides a reference of the display name to the id.
  PKT | Asia/Karachi |
  PMT | America/Miquelon |
  PONT | Pacific/Ponape, Pacific/Pohnpei |
- PT | Canada/Yukon, US/Pacific-New, America/Metlakatla, Canada/Pacific, PST8PDT, Pacific/Pitcairn, America/Dawson, Mexico/BajaNorte, America/Tijuana, SystemV/PST8, America/Santa_Isabel, America/Vancouver, America/Ensenada, America/Whitehorse, SystemV/PST8PDT, America/Los_Angeles, US/Pacific |
+ PT | Canada/Yukon, US/Pacific-New, Canada/Pacific, PST8PDT, Pacific/Pitcairn, America/Dawson, Mexico/BajaNorte, America/Tijuana, SystemV/PST8, America/Santa_Isabel, America/Vancouver, America/Ensenada, America/Whitehorse, SystemV/PST8PDT, America/Los_Angeles, US/Pacific |
  PWT | Pacific/Palau |
  PYT | America/Asuncion |
  QYZT | Asia/Qyzylorda |
@@ -779,6 +779,6 @@ provides a reference of the display name to the id.
  WITA | Asia/Ujung_Pandang, Asia/Makassar |
  WST | Pacific/Apia |
  XJT | Asia/Kashgar, Asia/Urumqi |
- YAKT | Asia/Yakutsk, Asia/Khandyga |
+ YAKT | Asia/Chita, Asia/Yakutsk, Asia/Khandyga |
  YEKT | Asia/Yekaterinburg |
     
