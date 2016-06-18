@@ -6,15 +6,15 @@
 
 ## Summary
 
-:warning: It is recommended to avoid using special symbols or trying to
-encode structural information into tag values. This feature should be used
-sparingly and with great care to ensure it will not result in a combinatorial
-explosion.
+> :warning: It is recommended to avoid using special symbols or trying to
+> encode structural information into tag values. This feature should be used
+> sparingly and with great care to ensure it will not result in a combinatorial
+> explosion.
 
 Perform decoding of the legend strings. Generally data going into Atlas
 is restricted to simple ascii characters that are easy to use as part of
 a URI. Most commonly the clients will convert unsupported characters to
-an '_'. In some case it is desirable to be able to reverse that for the
+an `_`. In some case it is desirable to be able to reverse that for the
 purposes of presentation.
 
 * `none`: this is the default. It will not modify the legend string.
