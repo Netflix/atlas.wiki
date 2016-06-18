@@ -41,7 +41,7 @@ using the `ylabel` parameter.
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>
   &s=e-2d
-  &title=Starts Per Second
+  &title=Starts+Per+Second
   &ylabel=sps
 </pre>
 

@@ -41,7 +41,7 @@ The legend for a line can be explicitly set using the [:legend](style-legend) op
     100,<a href="https://github.com/Netflix/atlas/wiki/math-mul">:mul</a>,
     minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
     <a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
-    time value,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+    time+value,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
   &s=e-1w
 </pre>
 
@@ -75,7 +75,7 @@ Or as `$(` the tag key and a closing `)` if combined with other text:
   &q=
     name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
     (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
-    cluster $(nf.cluster) sps,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
+    cluster+$(nf.cluster)+sps,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>
   &s=e-1w
 </pre>
 

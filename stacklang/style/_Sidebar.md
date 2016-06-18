@@ -9,6 +9,7 @@
     * [area](style-area)
     * [axis](style-axis)
     * [color](style-color)
+    * [decode](style-decode)
     * [des-epic-viz](style-des‐epic‐viz)
     * [filter](style-filter)
     * [legend](style-legend)

@@ -151,6 +151,10 @@ are unsure of the category.
 
 * [Expr Query -- Expr](math-cq)
 
+#### decode
+
+* [TimeSeriesExpr String -- StyleExpr](style-decode)
+
 #### depth
 
 * [ -- N](std-depth)

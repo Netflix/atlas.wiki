@@ -30,7 +30,7 @@ The `$(atlas.offset)` variable can be used to show the offset in a custom legend
     <a href="https://github.com/Netflix/atlas/wiki/std-dup">:dup</a>,
     1w,<a href="https://github.com/Netflix/atlas/wiki/data-offset">:offset</a>,
     <a href="https://github.com/Netflix/atlas/wiki/std-list">:list</a>,
-    (,$nf.cluster (offset=$atlas.offset),<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#legend">:legend</a>,
+    (,$nf.cluster+(offset=$atlas.offset),<a href="https://github.com/Netflix/atlas/wiki/Stack-Language-Reference#legend">:legend</a>,
     ),<a href="https://github.com/Netflix/atlas/wiki/std-each">:each</a>
 </pre>
 
