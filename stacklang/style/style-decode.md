@@ -25,6 +25,8 @@ purposes of presentation.
   the `_` are not valid hexadecimal digits then it will just copy those
   characters without modification.
 
+Since: 1.5
+
 ## Examples
 
 ### `1,one_21_25_26_3F,:legend,hex,:decode`
