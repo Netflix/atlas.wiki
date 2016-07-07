@@ -2,11 +2,18 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- StyleExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `stack,:ls`
+Change the line style to be stack. In this mode the line will be filled to the
+previous stacked line on the same axis.
+
+See the [line style examples](Line-Styles) page for more information.
 
 ## Examples
 

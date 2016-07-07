@@ -2,11 +2,18 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- StyleExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `line,:ls`
+Change the line style to be line. This is the default mode and usually
+does not need to be set explicitly.
+
+See the [line style examples](Line-Styles) page for more information.
 
 ## Examples
 

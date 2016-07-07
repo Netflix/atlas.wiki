@@ -2,11 +2,18 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- StyleExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `area,:ls`
+Change the line style to be area. In this mode the line will be filled to 0 on the
+Y-axis.
+
+See the [line style examples](Line-Styles) page for more information.
 
 ## Examples
 
