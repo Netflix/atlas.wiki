@@ -2,11 +2,19 @@
 
 ## Signature
 
-`? -- ?`
+
+```
+TimeSeriesExpr -- StyleExpr
+```
+     
 
 ## Summary
 
-Shorthand equivalent to writing: `vspan,:ls`
+Change the line style to be a vertical span. In this mode any non-zero datapoints on the
+line will be shown as a span. This is frequently used to visualize when an alert would
+have fired.
+
+See the [line style examples](Line-Styles) page for more information.
 
 ## Examples
 
