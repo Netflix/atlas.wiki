@@ -88,10 +88,10 @@ If there are too many lines and it would be over the max Y-axis limit, then a wa
 
 ## Palettes
 
-By default, all lines on a given axis will get the same color. That color will also get used to
-render the axis. The intention is to make it easy to understand which axis a line is associated
-with and in an image dynamic clues like hover cannot be used. Generally it is recommended to
-only have one line per axis when using multi-Y. Example:
+The color of the first line on an axis will get used as the color of the axis. The intention is
+to make it easy to understand which axis a line is associated with and in an image dynamic clues
+like hover cannot be used. Generally it is recommended to only have one line per axis when using
+multi-Y. Example:
 
 <pre>
 /api/v1/graph?
@@ -107,9 +107,10 @@ only have one line per axis when using multi-Y. Example:
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/09a98cd9.png" alt="09a98cd9.png" width="824px" height="790px"/>
 
 
-Though it should be avoided, a [color palette](Color-Palettes) can be specified for a specific axis so lines will
-get different colors, e.g., the graph below sets the palette for each axis to use shades of
-red/blue:
+Though we recommend not using more than one line per axis with multi-Y, a
+[color palette](Color-Palettes) can be specified for a specific axis. This can be used to
+select shades of a color for an axis so it is still easy to visually associate which axis a line
+belongs to:
 
 <pre>
 /api/v1/graph?
