@@ -14,8 +14,8 @@ Compute the count of all the time series that result from the previous expressio
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fa243c96.png" alt="fa243c96.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/39a10070.png" alt="39a10070.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -23,6 +23,6 @@ Compute the count of all the time series that result from the previous expressio
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/50cb124b.png" alt="50cb124b.png" width="286px" height="513px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/05787760.png" alt="05787760.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/714ec7af.png" alt="714ec7af.png" width="286px" height="513px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/80feb478.png" alt="80feb478.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>

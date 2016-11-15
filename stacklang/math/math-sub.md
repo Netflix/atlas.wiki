@@ -23,10 +23,10 @@ Use the [fsub](math-fsub) operator to get strict floating point behavior.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>42</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/81589701.png" alt="81589701.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a2b171d9.png" alt="a2b171d9.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -35,10 +35,10 @@ Use the [fsub](math-fsub) operator to get strict floating point behavior.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cfa74f11.png" alt="cfa74f11.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8457f526.png" alt="8457f526.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a4338981.png" alt="a4338981.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4c080ed3.png" alt="4c080ed3.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>

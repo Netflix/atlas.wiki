@@ -338,6 +338,10 @@ are unsure of the category.
 
 * [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-mul)
 
+#### named-rewrite
+
+* [original:TimeSeriesExpr rewritten:TimeSeriesExpr name:String -- TimeSeriesExpr](math-named‐rewrite)
+
 #### ndrop
 
 * [aN ... a0 N -- aN](std-ndrop)

@@ -46,9 +46,9 @@ causes consolidation.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>5</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/462d3d70.png" alt="462d3d70.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4bf94bf5.png" alt="4bf94bf5.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6095677f.png" alt="6095677f.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/29538066.png" alt="29538066.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>

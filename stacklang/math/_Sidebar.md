@@ -26,6 +26,7 @@
     * [median](math-median)
     * [min](math-min)
     * [mul](math-mul)
+    * [named-rewrite](math-named‐rewrite)
     * [neg](math-neg)
     * [or](math-or)
     * [pct](math-pct)

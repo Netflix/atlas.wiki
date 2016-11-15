@@ -18,10 +18,10 @@ Since: 1.5.0
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -31,10 +31,10 @@ Since: 1.5.0
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -44,10 +44,10 @@ Since: 1.5.0
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c5c17917.png" alt="c5c17917.png" width="286px" height="289px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5fa440f6.png" alt="5fa440f6.png" width="286px" height="289px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/23aa357a.png" alt="23aa357a.png" width="286px" height="2993px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/953908c3.png" alt="953908c3.png" width="286px" height="2993px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -57,10 +57,10 @@ Since: 1.5.0
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>2</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/bea5db6b.png" alt="bea5db6b.png" width="286px" height="177px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8762a58c.png" alt="8762a58c.png" width="286px" height="177px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a0d18680.png" alt="a0d18680.png" width="286px" height="177px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8ae7ab61.png" alt="8ae7ab61.png" width="286px" height="177px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -73,7 +73,7 @@ Since: 1.5.0
 <td>:bangbang: <b>IllegalArgumentException:</b> requirement failed: number of matches must be > 0</td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a0d18680.png" alt="a0d18680.png" width="286px" height="177px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8ae7ab61.png" alt="8ae7ab61.png" width="286px" height="177px"/></td>
 <td></td>
 <s/tr></tbody></table>
 
@@ -86,7 +86,7 @@ Since: 1.5.0
 <td>:bangbang: <b>IllegalArgumentException:</b> requirement failed: number of matches must be > 0</td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a0d18680.png" alt="a0d18680.png" width="286px" height="177px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8ae7ab61.png" alt="8ae7ab61.png" width="286px" height="177px"/></td>
 <td></td>
 <s/tr></tbody></table>
 

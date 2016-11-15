@@ -26,7 +26,7 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fb6c0e2a.png" alt="fb6c0e2a.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/767781d8.png" alt="767781d8.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>a</td>
@@ -39,7 +39,7 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/dcd2cb2c.png" alt="dcd2cb2c.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/08930be8.png" alt="08930be8.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>nf.node</td>

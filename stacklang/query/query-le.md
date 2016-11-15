@@ -30,7 +30,7 @@ for example 100 would be less than 2.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>b</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1f9977b3.png" alt="1f9977b3.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1e9436ef.png" alt="1e9436ef.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>a</td>
@@ -43,7 +43,7 @@ for example 100 would be less than 2.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>silverlight-003e</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/33592104.png" alt="33592104.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/af80f935.png" alt="af80f935.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>nf.node</td>

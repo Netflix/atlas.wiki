@@ -14,8 +14,8 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/008d183b.png" alt="008d183b.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5ef45a55.png" alt="5ef45a55.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0447d58d.png" alt="0447d58d.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -23,8 +23,8 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1c30998a.png" alt="1c30998a.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1c30998a.png" alt="1c30998a.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/31bd2475.png" alt="31bd2475.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/31bd2475.png" alt="31bd2475.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -32,8 +32,8 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5db985f2.png" alt="5db985f2.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d9e133e5.png" alt="d9e133e5.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a477ec42.png" alt="a477ec42.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cc59c10a.png" alt="cc59c10a.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -41,8 +41,8 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/008d183b.png" alt="008d183b.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5ef45a55.png" alt="5ef45a55.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0447d58d.png" alt="0447d58d.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -50,6 +50,6 @@ Consolidate using the minimum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/195d0eb6.png" alt="195d0eb6.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8fc10605.png" alt="8fc10605.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/16ac1859.png" alt="16ac1859.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f4d3eed3.png" alt="f4d3eed3.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>

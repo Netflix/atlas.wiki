@@ -25,7 +25,7 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(sps)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>
@@ -38,7 +38,7 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List(requestsPerSecond, sps)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/96c978ae.png" alt="96c978ae.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/660e6e2d.png" alt="660e6e2d.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>
@@ -51,7 +51,7 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>List()</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0f71807e.png" alt="0f71807e.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d9823cbb.png" alt="d9823cbb.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>

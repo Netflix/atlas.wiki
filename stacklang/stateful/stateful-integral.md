@@ -37,7 +37,7 @@ This conversion can be performed using the [:per-step](math-per‐step) operatio
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/839bc7d9.png" alt="839bc7d9.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5ba3763a.png" alt="5ba3763a.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -45,6 +45,6 @@ This conversion can be performed using the [:per-step](math-per‐step) operatio
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/abab77ef.png" alt="abab77ef.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2cdee2a0.png" alt="2cdee2a0.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0007fa76.png" alt="0007fa76.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/06888537.png" alt="06888537.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>

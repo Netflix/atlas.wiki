@@ -29,7 +29,7 @@ The query `type,:has` would match:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>a</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/92e58882.png" alt="92e58882.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fa852f93.png" alt="fa852f93.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -38,7 +38,7 @@ The query `type,:has` would match:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>name</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/383d1474.png" alt="383d1474.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c8374e22.png" alt="c8374e22.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 

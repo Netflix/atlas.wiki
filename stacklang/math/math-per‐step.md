@@ -17,7 +17,7 @@ interval.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c7d054c1.png" alt="c7d054c1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/47a4dd1e.png" alt="47a4dd1e.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -26,7 +26,7 @@ interval.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>64</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/51ab845f.png" alt="51ab845f.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/99238c17.png" alt="99238c17.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -35,5 +35,5 @@ interval.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>-64</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/49dfc037.png" alt="49dfc037.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/dcca0eb7.png" alt="dcca0eb7.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>

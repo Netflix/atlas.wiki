@@ -34,7 +34,7 @@ The query `status,4(?!04),:re` would match 4xx status codes other than 404:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8f39f750.png" alt="8f39f750.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/16557e19.png" alt="16557e19.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>
@@ -47,7 +47,7 @@ The query `status,4(?!04),:re` would match 4xx status codes other than 404:
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>discoverystatus_(Up|Down)</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/696941fe.png" alt="696941fe.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/eb947e7f.png" alt="eb947e7f.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>name</td>

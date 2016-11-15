@@ -34,6 +34,6 @@ Since: 1.5
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/426d8ee5.png" alt="426d8ee5.png" width="286px" height="513px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3fb7203b.png" alt="3fb7203b.png" width="286px" height="513px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td></td>
 <s/tr></tbody></table>

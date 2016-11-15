@@ -26,7 +26,7 @@ information see the [epic macros](DES#epic-macros) section of the DES page.
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
 <td>4</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9ad2a6b.png" alt="f9ad2a6b.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/437526fe.png" alt="437526fe.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>0.2</td>
@@ -49,6 +49,6 @@ information see the [epic macros](DES#epic-macros) section of the DES page.
 <td></td>
 <s/tr><tr>
 <td>6</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c02ecbe1.png" alt="c02ecbe1.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
 <s/tr></tbody></table>

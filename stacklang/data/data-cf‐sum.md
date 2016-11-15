@@ -14,8 +14,8 @@ Consolidate using the sum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/008d183b.png" alt="008d183b.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a1229d3e.png" alt="a1229d3e.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3e517f72.png" alt="3e517f72.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -23,8 +23,8 @@ Consolidate using the sum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1c30998a.png" alt="1c30998a.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/72f9c98f.png" alt="72f9c98f.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/31bd2475.png" alt="31bd2475.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e3a0948e.png" alt="e3a0948e.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -32,8 +32,8 @@ Consolidate using the sum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5db985f2.png" alt="5db985f2.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d3ff5e40.png" alt="d3ff5e40.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a477ec42.png" alt="a477ec42.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/648cee54.png" alt="648cee54.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -41,8 +41,8 @@ Consolidate using the sum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/008d183b.png" alt="008d183b.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a1229d3e.png" alt="a1229d3e.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3e517f72.png" alt="3e517f72.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
 
 
@@ -50,6 +50,6 @@ Consolidate using the sum of the primary datapoints.
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/195d0eb6.png" alt="195d0eb6.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/279df507.png" alt="279df507.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/16ac1859.png" alt="16ac1859.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d81a6720.png" alt="d81a6720.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
