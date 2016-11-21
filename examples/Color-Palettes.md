@@ -188,12 +188,12 @@ for the second row:
 </thead>
 <tbody>
 <tr>
-  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f5d87d27.png" alt="f5d87d27.png" width="280px" height="120px"/></td>
-  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3026a75c.png" alt="3026a75c.png" width="280px" height="120px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c4a4c36e.png" alt="c4a4c36e.png" width="350px" height="150px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/ada8096a.png" alt="ada8096a.png" width="350px" height="150px"/></td>
 </tr>
 <tr>
-  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/362e90a0.png" alt="362e90a0.png" width="280px" height="120px"/></td>
-  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/08c8a370.png" alt="08c8a370.png" width="280px" height="120px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/e972e3f5.png" alt="e972e3f5.png" width="350px" height="150px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/51f3fcca.png" alt="51f3fcca.png" width="350px" height="150px"/></td>
 </tr>
 </tbody>
 </table>
