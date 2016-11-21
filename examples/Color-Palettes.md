@@ -11,6 +11,9 @@ The following color palettes are supported:
 * [reds](#reds)
 * [custom](#custom)
 
+There is also a [hashed selection](#hashed-selection) mode that can be used so that a line
+with a given label will always get the same color.
+
 ## Armytage
 
 This is the default color palette, it comes from the paper
