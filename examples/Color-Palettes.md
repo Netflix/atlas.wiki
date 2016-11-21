@@ -161,3 +161,56 @@ colors for the result of a group by where you cannot set the color for each line
 </pre>
 
 <img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/2db4c35c.png" alt="2db4c35c.png" width="786px" height="328px"/>
+
+
+## Hashed Selection
+
+Any of the palettes above can be prefixed with `hash:` to select the color using a hashing
+function on the label rather than picking the next color from the list. The primary advantage
+is that the selected color will always be the same for a given label using a particular
+palette. However, some nice properties of the default mode are lost:
+
+* Colors can be duplicated even with a small number of lines. Hash collisions will result
+  in the same color.
+* The palettes are ordered to try and make the stacked appearance and legends easier to
+  read. For the [armytage](#armytage) palette it is ordered so adjacent colors are easy
+  to distinguish. For the palettes that are shades of a color they are ordered from dark
+  to light shades to create a gradient effect. Hashing causes an arbitrary ordering of
+  the colors from the palette.
+  
+The table below illustrates the difference by adding some additional lines to a chart
+for the second row:
+
+<table>
+<thead>
+  <th width="50%">armytage</th>
+  <th width="50%">hash:armytage</th>
+</thead>
+<tbody>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f5d87d27.png" alt="f5d87d27.png" width="280px" height="120px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3026a75c.png" alt="3026a75c.png" width="280px" height="120px"/></td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/362e90a0.png" alt="362e90a0.png" width="280px" height="120px"/></td>
+  <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/08c8a370.png" alt="08c8a370.png" width="280px" height="120px"/></td>
+</tr>
+</tbody>
+</table>
+  
+Example:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T09:00
+  &no_legend=1
+  &palette=hash:armytage
+  &q=
+    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    (,nf.cluster,),<a href="https://github.com/Netflix/atlas/wiki/data-by">:by</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-stack">:stack</a>
+  &stack=1
+  &tz=UTC
+</pre>
+
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/f1c77b56.png" alt="f1c77b56.png" width="786px" height="328px"/>
