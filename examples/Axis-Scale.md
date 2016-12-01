@@ -2,10 +2,20 @@
 
 There are currently four scales that can be used for an axis:
 
-* [Linear](#linear)
-* [Logarithmic](#logarithmic)
-* [Power of 2](#powerof2)
-* [Square Root](#squareroot)
+<table>
+<tr>
+<td>Linear</td>
+<td>Logarithmic</td>
+<td>Power of 2</td>
+<td>Square Root</td>
+</tr>
+<tr>
+<td><a href="#linear"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/44ad3deb.png" alt="44ad3deb.png" width="140px" height="60px"/></a></td>
+<td><a href="#logarithmic"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/3fac40e9.png" alt="3fac40e9.png" width="140px" height="60px"/></a></td>
+<td><a href="#power-of-2"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/4c13805c.png" alt="4c13805c.png" width="140px" height="60px"/></a></td>
+<td><a href="#square-root"><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5a71e8cd.png" alt="5a71e8cd.png" width="140px" height="60px"/></a></td>
+</tr>
+</table>
 
 ## Linear
 
@@ -15,11 +25,12 @@ Linear is the default scale for an axis.
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    42
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/d51f86fe.png" alt="d51f86fe.png" width="786px" height="477px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5384bac2.png" alt="5384bac2.png" width="786px" height="477px"/>
 
 
 It can also be used explicitly since version 1.6:
@@ -28,12 +39,13 @@ It can also be used explicitly since version 1.6:
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    42
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
   &scale=linear
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/a3109ddf.png" alt="a3109ddf.png" width="786px" height="477px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/43959e14.png" alt="43959e14.png" width="786px" height="477px"/>
 
 
 ## Logarithmic
@@ -46,43 +58,48 @@ a separate [Y-axis](Multi-Y) can be a better option that doesn't distort the lin
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    42
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
   &scale=log
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/fc33324b.png" alt="fc33324b.png" width="786px" height="477px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c9d5ea69.png" alt="c9d5ea69.png" width="786px" height="477px"/>
 
 
 ## Power of 2
 
-To use a power scale with exponent of two, add `scale=pow2`.
+To use a power scale with exponent of two, add `scale=pow2`. This scale will emphasize
+larger values
 
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    42
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
   &scale=pow2
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/bd01c287.png" alt="bd01c287.png" width="786px" height="477px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/91a99a88.png" alt="91a99a88.png" width="786px" height="477px"/>
 
 
 ## Square Root
 
-To use a power scale with exponent of 0.5, add `scale=sqrt`.
+To use a power scale with exponent of 0.5, add `scale=sqrt`. This scale will emphasize
+smaller values
 
 <pre>
 /api/v1/graph?
   e=2012-01-01T00:00
   &q=
-    name,sps,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
-    42
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
+    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
+    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
   &scale=sqrt
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/c5d56a4b.png" alt="c5d56a4b.png" width="786px" height="477px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/65d173f6.png" alt="65d173f6.png" width="786px" height="477px"/>
 
 
