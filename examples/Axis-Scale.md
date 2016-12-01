@@ -48,9 +48,7 @@ are on the same axis. If _v_ is datapoint in a time series, then _y=m*log(v)+b_ 
 and _b_ are automatically chosen based on the domain and range. In many cases, using a separate
 [Y-axis](Multi-Y) can be a better option that doesn't distort the line as much.
 
-Add `scale=log` to set axis to logarithmic (prior to 1.6 use `o=1`). This is often used if
-two lines with significantly different magnitudes are on the same axis. In many cases, using
-a separate [Y-axis](Multi-Y) can be a better option that doesn't distort the line as much.
+To use this mode, add `scale=log` (prior to 1.6 use `o=1`). 
 
 <pre>
 /api/v1/graph?
@@ -66,6 +64,8 @@ a separate [Y-axis](Multi-Y) can be a better option that doesn't distort the lin
 
 
 ## Power of 2
+
+Since 1.6.
 
 A power scale that emphasizes larger values when mapping the input values (domain) to the
 Y-axis location (range). If _v_ is datapoint in a time series, then _y=m*v<sup>2</sup>+b_
@@ -88,6 +88,8 @@ To use this mode, add `scale=pow2`.
 
 
 ## Square Root
+
+Since 1.6.
 
 A power scale that emphasizes smaller values when mapping the input values (domain) to the
 Y-axis location (range). If _v_ is datapoint in a time series, then _y=m*v<sup>0.5</sup>+b_
