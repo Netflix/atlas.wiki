@@ -180,7 +180,7 @@ palette. However, some nice properties of the default mode are lost:
   to distinguish. For the palettes that are shades of a color they are ordered from dark
   to light shades to create a gradient effect. Hashing causes an arbitrary ordering of
   the colors from the palette.
-  
+
 The table below illustrates the difference by adding some additional lines to a chart
 for the second row:
 
@@ -200,7 +200,7 @@ for the second row:
 </tr>
 </tbody>
 </table>
-  
+
 Example:
 
 <pre>
