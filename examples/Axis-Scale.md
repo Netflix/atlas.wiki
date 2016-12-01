@@ -1,5 +1,6 @@
 > [[Home]] ▸ Examples
 
+Scales determine how the data value for a line will get mapped to the Y-Axis.
 There are currently four scales that can be used for an axis:
 
 <table>
@@ -19,21 +20,12 @@ There are currently four scales that can be used for an axis:
 
 ## Linear
 
-Linear is the default scale for an axis.
+A linear scale uniformly maps the input values (domain) to the Y-axis location (range).
+If _v_ is datapoint in a time series, then _y=m*v+b_ where _m_ and _b_ are automatically
+chosen based on the domain and range.
 
-<pre>
-/api/v1/graph?
-  e=2012-01-01T00:00
-  &q=
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>,
-    1e3,<a href="https://github.com/Netflix/atlas/wiki/math-add">:add</a>,
-    minuteOfHour,<a href="https://github.com/Netflix/atlas/wiki/math-time">:time</a>
-</pre>
-
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/examples/gen-images/5384bac2.png" alt="5384bac2.png" width="786px" height="477px"/>
-
-
-It can also be used explicitly since version 1.6:
+This is the default scale for an axis and will get used if no explicit scale is set. Since
+1.6, it can also be used explicitly:
 
 <pre>
 /api/v1/graph?
@@ -49,6 +41,12 @@ It can also be used explicitly since version 1.6:
 
 
 ## Logarithmic
+
+A logarithmic scale emphasizes smaller values when mapping the input values (domain) to the
+Y-axis location (range). This is often used if two lines with significantly different magnitudes
+are on the same axis. If _v_ is datapoint in a time series, then _y=m*log(v)+b_ where _m_
+and _b_ are automatically chosen based on the domain and range. In many cases, using a separate
+[Y-axis](Multi-Y) can be a better option that doesn't distort the line as much.
 
 Add `scale=log` to set axis to logarithmic (prior to 1.6 use `o=1`). This is often used if
 two lines with significantly different magnitudes are on the same axis. In many cases, using
@@ -69,8 +67,12 @@ a separate [Y-axis](Multi-Y) can be a better option that doesn't distort the lin
 
 ## Power of 2
 
-To use a power scale with exponent of two, add `scale=pow2`. This scale will emphasize
-larger values
+A power scale that emphasizes larger values when mapping the input values (domain) to the
+Y-axis location (range). If _v_ is datapoint in a time series, then _y=m*v<sup>2</sup>+b_
+where _m_ and _b_ are automatically chosen based on the domain and range. To emphasize smaller
+values see the [square root scale](#square-root).
+
+To use this mode, add `scale=pow2`.
 
 <pre>
 /api/v1/graph?
@@ -87,8 +89,12 @@ larger values
 
 ## Square Root
 
-To use a power scale with exponent of 0.5, add `scale=sqrt`. This scale will emphasize
-smaller values
+A power scale that emphasizes smaller values when mapping the input values (domain) to the
+Y-axis location (range). If _v_ is datapoint in a time series, then _y=m*v<sup>0.5</sup>+b_
+where _m_ and _b_ are automatically chosen based on the domain and range. To emphasize larger
+values see the [power of 2 scale](#power-of-2).
+
+To use this mode, add `scale=sqrt`.
 
 <pre>
 /api/v1/graph?
