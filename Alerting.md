@@ -95,67 +95,46 @@ name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
 </tr>
 </table>
 
-## Example Application
+## Visualization
 
-All of the sample alerts in this document will be based off a simple example application. The application consists of two clusters:
+A signal line is useful to tell whether or not something is in a triggered state, but can
+be difficult for a person to follow. Alert expressions can be visualized by showing the
+input, threshold, and triggering state on the same graph.
 
-1. `www`: a stateless web server cluster that processes HTTP requests.
-2. `database`: a stateful cluster used by the `www` cluster.
+<pre>
+/api/v1/graph?
+  e=2012-01-01T07:00
+  &h=100
+  &l=0
+  &q=
+    nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    80,<a href="https://github.com/Netflix/atlas/wiki/std-2over">:2over</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/style-vspan">:vspan</a>,
+    40,<a href="https://github.com/Netflix/atlas/wiki/style-alpha">:alpha</a>,
+    triggered,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
+    input,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>,
+    threshold,<a href="https://github.com/Netflix/atlas/wiki/style-legend">:legend</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/std-rot">:rot</a>
+  &s=e-3h
+  &tz=UTC
+</pre>
 
-For this example, `server.requests` is the number of requests per second hitting the `www` server. It has a `status` dimension which can be used to break down the requests by the HTTP status code.
-
-## Threshold Alerts
-
-### Single line
-
-A simple alert consists of comparing an input signal with a threshold and in some cases checking for a certain number of occurrences before triggering. Suppose that our base query is:
-
-```
-nf.cluster,www,:eq,
-name,server.requests,:eq,:and,
-status,(,4xx,5xx,),:in,:and,
-:sum,
-errors,:swap,:set
-```
-
-TODO: sample chart
-
-This query creates a line showing the number of errors, 4xx or 5xx status code, per second across all instances of cluster `www`. To convert this into a signal line that indicates a problem has occurred we can use one of the comparison operators like [[:gt|Stack-Language-Reference#gt-1]].
-
-```
-errors,:get,4,:gt
-```
-
-This expression creates a line that is 1 for intervals where the number of errors per second is greater than 4 and 0 for intervals where it is less than or equal to 4. 
-
-TODO: sample chart
-
-### Signal and Visualization
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/22d1edb2.png" alt="22d1edb2.png" width="786px" height="333px"/>
 
 
+## Summary
 
-### Multiple line
+You should now know the basics of crafting an alert expression using the stack language. Other
+topics that may be of interest:
 
-### Number of Occurrences
-
-## Trend Deviation Alerts
-
-### Trend
-
-### DES
-
-The values of alpha and beta that i have settled on are categorized by "smoothed signal response time", from fast to slow. fast response will adapt to changing levels in the underlying signal quickly, slow will adapt ... slowly. 
-fast:  alpha=0.1, beta=0.02
-slower: alpha=0.05, beta=0.03
-slow: alpha=0.03, beta=0.04
-These values for alpha and beta reduce the oscillations in the smoothed signal.
-
-### Week over Week
-
-## Outlier Alerts
-
-## Examples
-
-* Request errors (client, server, regular noise)
-* Cache age, ignore OOS nodes
-* Stale cache getting updated 
+* [Alerting Philosophy](Alerting-Philosophy): overview of best practices associated with alerts.
+* [Stack Language Reference](Stack-Language-Reference): comprehensive list of avialable operators.
+* [DES](DES): double exponential smoothing. A technique for detecting anomalies in normally clean
+  input signals where a precise threshold is unknown. For example, the requests per second hitting
+  a service.
