@@ -1,4 +1,73 @@
-The stack language provides some basic techniques to convert an input line into a set of signals that can be used to trigger and visualize alert conditions. This section assumes a familiarity with the stack language and the [alerting philosophy](Alerting-Philosophy)
+The stack language provides some basic techniques to convert an input line into a set of signals
+that can be used to trigger and visualize alert conditions. This section assumes a familiarity
+with the stack language and the [alerting philosophy](Alerting-Philosophy)
+
+## Threshold Alerts
+
+To start we need an input metric. For this example the input will be a sample metric showing
+high CPU usage for a period:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T07:00
+  &h=100
+  &l=0
+  &q=
+    nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>
+  &s=e-3h
+  &tz=UTC
+</pre>
+
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/0131554b.png" alt="0131554b.png" width="786px" height="221px"/>
+
+
+Lets say we want to trigger an alert when the CPU usage goes above 80%. To do that simply use the
+[:gt](math-gt) operator and append `80,:gt` to the query:
+
+<pre>
+/api/v1/graph?
+  e=2012-01-01T07:00
+  &h=100
+  &l=0
+  &q=
+    nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+    <a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+    80,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>
+  &s=e-3h
+  &tz=UTC
+</pre>
+
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9148c236.png" alt="9148c236.png" width="786px" height="221px"/>
+
+
+The result is a _signal line_ that is non-zero, typically 1, when in a triggering state and zero
+when everything is fine.
+
+## Dampening
+
+Our threshold alert above will trigger if the CPU usage is ever recorded to be above the
+threshold. Alert conditions are often combined with a check for the number of occurences. This
+is done by using the [:rolling-count](stateful-rolling-count) operator to get a line showing
+how many times the input signal has been true withing a specified window and then applying a
+second threshold to the rolling count.
+
+<table>
+<tr>
+<td>Input</td>
+<td>Rolling count</td>
+<td>Dampened signal</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ed013e2d.png" alt="ed013e2d.png" width="150px" height="205px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/e03b6eee.png" alt="e03b6eee.png" width="150px" height="205px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ed013e2d.png" alt="ed013e2d.png" width="150px" height="205px"/></td>
+</tr>
+</table>
 
 ## Example Application
 
