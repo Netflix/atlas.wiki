@@ -63,9 +63,9 @@ second threshold to the rolling count.
 <td>Dampened signal</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ed013e2d.png" alt="ed013e2d.png" width="150px" height="205px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/e03b6eee.png" alt="e03b6eee.png" width="150px" height="205px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ed013e2d.png" alt="ed013e2d.png" width="150px" height="205px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9bd73693.png" alt="9bd73693.png" width="240px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ae26364b.png" alt="ae26364b.png" width="240px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9bd73693.png" alt="9bd73693.png" width="240px" height="100px"/></td>
 </tr>
 </table>
 
