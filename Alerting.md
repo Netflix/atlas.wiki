@@ -67,6 +67,32 @@ second threshold to the rolling count.
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/58f2bc81.png" alt="58f2bc81.png" width="210px" height="100px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2e9c047c.png" alt="2e9c047c.png" width="210px" height="100px"/></td>
 </tr>
+<tr>
+<td><pre>
+nf.app,alerttest,:eq,
+name,ssCpuUser,:eq,
+:and,
+:sum,
+80,:gt
+</pre></td>
+<td><pre>
+nf.app,alerttest,:eq,
+name,ssCpuUser,:eq,
+:and,
+:sum,
+80,:gt,
+<b>5,:rolling-count</b>
+</pre></td>
+<td><pre>
+nf.app,alerttest,:eq,
+name,ssCpuUser,:eq,
+:and,
+:sum,
+80,:gt,
+5,:rolling-count,
+<b>4,:gt</b>
+</pre></td>
+</tr>
 </table>
 
 ## Example Application
