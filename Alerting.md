@@ -69,28 +69,28 @@ second threshold to the rolling count.
 </tr>
 <tr>
 <td><pre>
-nf.app,alerttest,:eq,
-name,ssCpuUser,:eq,
-:and,
-:sum,
-80,:gt
+nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+<a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+<a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+80,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>
 </pre></td>
 <td><pre>
-nf.app,alerttest,:eq,
-name,ssCpuUser,:eq,
-:and,
-:sum,
-80,:gt,
-<b>5,:rolling-count</b>
+nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+<a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+<a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+80,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
+<b>5,<a href="https://github.com/Netflix/atlas/wiki/stateful-rolling-count">:rolling-count</a></b>
 </pre></td>
 <td><pre>
-nf.app,alerttest,:eq,
-name,ssCpuUser,:eq,
-:and,
-:sum,
-80,:gt,
-5,:rolling-count,
-<b>4,:gt</b>
+nf.app,alerttest,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+name,ssCpuUser,<a href="https://github.com/Netflix/atlas/wiki/query-eq">:eq</a>,
+<a href="https://github.com/Netflix/atlas/wiki/query-and">:and</a>,
+<a href="https://github.com/Netflix/atlas/wiki/data-sum">:sum</a>,
+80,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a>,
+5,<a href="https://github.com/Netflix/atlas/wiki/stateful-rolling-count">:rolling-count</a>,
+<b>4,<a href="https://github.com/Netflix/atlas/wiki/math-gt">:gt</a></b>
 </pre></td>
 </tr>
 </table>
