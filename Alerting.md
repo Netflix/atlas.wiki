@@ -21,7 +21,7 @@ high CPU usage for a period:
   &tz=UTC
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/0131554b.png" alt="0131554b.png" width="786px" height="221px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/0131554b.png" alt="0131554b.png" width="786px" height="221px"/>
 
 
 Lets say we want to trigger an alert when the CPU usage goes above 80%. To do that simply use the
@@ -42,7 +42,7 @@ Lets say we want to trigger an alert when the CPU usage goes above 80%. To do th
   &tz=UTC
 </pre>
 
-<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9148c236.png" alt="9148c236.png" width="786px" height="221px"/>
+<img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/9148c236.png" alt="9148c236.png" width="786px" height="221px"/>
 
 
 The result is a _signal line_ that is non-zero, typically 1, when in a triggering state and zero
@@ -63,9 +63,9 @@ second threshold to the rolling count.
 <td>Dampened signal</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9bd73693.png" alt="9bd73693.png" width="240px" height="100px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/ae26364b.png" alt="ae26364b.png" width="240px" height="100px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/atlas.wiki/gen-images/9bd73693.png" alt="9bd73693.png" width="240px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e5b60bdc.png" alt="e5b60bdc.png" width="210px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/58f2bc81.png" alt="58f2bc81.png" width="210px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e5b60bdc.png" alt="e5b60bdc.png" width="210px" height="100px"/></td>
 </tr>
 </table>
 
