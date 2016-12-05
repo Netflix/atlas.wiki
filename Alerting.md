@@ -65,7 +65,7 @@ second threshold to the rolling count.
 <tr>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e5b60bdc.png" alt="e5b60bdc.png" width="210px" height="100px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/58f2bc81.png" alt="58f2bc81.png" width="210px" height="100px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/e5b60bdc.png" alt="e5b60bdc.png" width="210px" height="100px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/gen-images/2e9c047c.png" alt="2e9c047c.png" width="210px" height="100px"/></td>
 </tr>
 </table>
 
