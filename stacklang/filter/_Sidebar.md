@@ -8,6 +8,7 @@
     * [stat](filter-stat)
     * [stat-avg](filter-stat‐avg)
     * [stat-avg-mf](filter-stat‐avg‐mf)
+    * [stat-last](filter-stat‐last)
     * [stat-max](filter-stat‐max)
     * [stat-max-mf](filter-stat‐max‐mf)
     * [stat-min](filter-stat‐min)

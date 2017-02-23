@@ -472,6 +472,10 @@ are unsure of the category.
 
 * [? -- ?](filter-stat‐avg‐mf)
 
+#### stat-last
+
+* [ -- FilterExpr](filter-stat‐last)
+
 #### stat-max
 
 * [ -- FilterExpr](filter-stat‐max)
