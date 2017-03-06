@@ -6,9 +6,11 @@
 
 ## Summary
 
-Compute the standard deviation for the results of a [group by](math-by). If the
+Compute the standard deviation for the results of a [group by](data-by). If the
 underlying data is for a timer or distribution summary, then [dist-stddev](math-dist‐stddev)
 is likely a better choice.
+
+Since: 1.6
 
 ## Examples
 
