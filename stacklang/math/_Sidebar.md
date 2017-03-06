@@ -34,6 +34,7 @@
     * [percentiles](math-percentiles)
     * [random](math-random)
     * [sqrt](math-sqrt)
+    * [stddev](math-stddev)
     * [sub](math-sub)
     * [sum](math-sum)
     * [time](math-time)

@@ -496,6 +496,10 @@ are unsure of the category.
 
 * [ -- FilterExpr](filter-stat‐total)
 
+#### stddev
+
+* [? -- ?](math-stddev)
+
 #### sub
 
 * [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-sub)
