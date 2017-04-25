@@ -17,3 +17,12 @@ Shorthand equivalent to writing: `:dup,:dup,:sum,:swap,:count,:div,avg,:named-re
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5f0a7148.png" alt="5f0a7148.png" width="286px" height="233px"/></td>
 <s/tr></tbody></table>
+
+
+### `name,sps,:eq,1h,:offset,:avg`
+
+<table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
+<td>0</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5a082642.png" alt="5a082642.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/89c1714f.png" alt="89c1714f.png" width="286px" height="233px"/></td>
+<s/tr></tbody></table>

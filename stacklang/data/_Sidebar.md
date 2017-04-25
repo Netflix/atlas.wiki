@@ -8,7 +8,6 @@
     * [cf-min](data-cf‐min)
     * [cf-sum](data-cf‐sum)
     * [count](data-count)
-    * [head](data-head)
     * [max](data-max)
     * [min](data-min)
     * [offset](data-offset)

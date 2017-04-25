@@ -276,7 +276,7 @@ are unsure of the category.
 
 #### head
 
-* [DataExpr Int -- DataExpr](data-head)
+* [? -- ?](style-head)
 
 #### in
 
@@ -294,6 +294,10 @@ are unsure of the category.
 #### legend
 
 * [TimeSeriesExpr String -- StyleExpr](style-legend)
+
+#### limit
+
+* [TimeSeriesExpr String -- StyleExpr](style-limit)
 
 #### line
 

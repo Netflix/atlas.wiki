@@ -138,7 +138,7 @@ expressions on the stack. If an expression results in multple lines, i.e. a
 
 ### Overall
 
-To sort all lines on a given axis using a different [mode](#sorting-mode) use the `sort` URL
+To sort all lines on a given axis using a different [mode](#sorting-modes) use the `sort` URL
 parameter.
 
 <pre>
