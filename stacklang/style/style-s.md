@@ -8,7 +8,7 @@
 
 Perform a search and replace on the legend strings. This command is similar
 to the global search and replace (`s/regexp/replace/g`) operation from tools
-like [vim](vim) or [sed](sed).
+like [vim][vim] or [sed][sed].
 
 [vim]: http://vim.wikia.com/wiki/Search_and_replace
 [sed]: https://linux.die.net/man/1/sed
