@@ -71,12 +71,12 @@ Since: 1.6
 <s/tr></tbody></table>
 
 
-### `name,sps,:eq,(,nf.cluster,),:by,$nf.cluster,:legend,([a-z]), $1,:s`
+### `name,sps,:eq,(,nf.cluster,),:by,$nf.cluster,:legend,([a-z]),_$1,:s`
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td>$1</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d023f7ff.png" alt="d023f7ff.png" width="286px" height="513px"/></td>
+<td>_$1</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/296bab29.png" alt="296bab29.png" width="286px" height="513px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td>([a-z])</td>
