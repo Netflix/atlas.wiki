@@ -424,6 +424,10 @@ are unsure of the category.
 
 * [a ... b -- ... b a](std-rot)
 
+#### s
+
+* [TimeSeriesExpr s:String r:String -- StyleExpr](style-s)
+
 #### sdes
 
 * [TimeSeriesExpr training:Int alpha:Double beta:Double -- TimeSeriesExpr](stateful-sdes)

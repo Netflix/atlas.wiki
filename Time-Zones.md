@@ -200,6 +200,7 @@ At Netflix the most common ids in use are:
  America/Porto_Acre | ACT |
  America/Porto_Velho | AMT |
  America/Puerto_Rico | AT |
+ America/Punta_Arenas | America/Punta_Arenas |
  America/Rainy_River | CT |
  America/Rankin_Inlet | CT |
  America/Recife | BRT |
@@ -255,10 +256,12 @@ At Netflix the most common ids in use are:
  Asia/Aqtobe | AQTT |
  Asia/Ashgabat | TMT |
  Asia/Ashkhabad | TMT |
+ Asia/Atyrau | Asia/Atyrau |
  Asia/Baghdad | AT |
  Asia/Bahrain | AT |
  Asia/Baku | AZT |
  Asia/Bangkok | ICT |
+ Asia/Barnaul | Asia/Barnaul |
  Asia/Beirut | EET |
  Asia/Bishkek | KGT |
  Asia/Brunei | BNT |
@@ -274,6 +277,7 @@ At Netflix the most common ids in use are:
  Asia/Dili | TLT |
  Asia/Dubai | GT |
  Asia/Dushanbe | TJT |
+ Asia/Famagusta | Asia/Famagusta |
  Asia/Gaza | EET |
  Asia/Harbin | CT |
  Asia/Hebron | EET |
@@ -330,6 +334,7 @@ At Netflix the most common ids in use are:
  Asia/Thimbu | BTT |
  Asia/Thimphu | BTT |
  Asia/Tokyo | JT |
+ Asia/Tomsk | Asia/Tomsk |
  Asia/Ujung_Pandang | WITA |
  Asia/Ulaanbaatar | ULAT |
  Asia/Ulan_Bator | ULAT |
@@ -338,6 +343,7 @@ At Netflix the most common ids in use are:
  Asia/Vientiane | ICT |
  Asia/Vladivostok | VLAT |
  Asia/Yakutsk | YAKT |
+ Asia/Yangon | MMT |
  Asia/Yekaterinburg | YEKT |
  Asia/Yerevan | AMT |
  Atlantic/Azores | AZOT |
@@ -434,6 +440,7 @@ At Netflix the most common ids in use are:
  Etc/Zulu | UTC |
  Europe/Amsterdam | CET |
  Europe/Andorra | CET |
+ Europe/Astrakhan | Europe/Astrakhan |
  Europe/Athens | EET |
  Europe/Belfast | BT |
  Europe/Belgrade | CET |
@@ -454,6 +461,7 @@ At Netflix the most common ids in use are:
  Europe/Jersey | BT |
  Europe/Kaliningrad | EET |
  Europe/Kiev | EET |
+ Europe/Kirov | Europe/Kirov |
  Europe/Lisbon | WET |
  Europe/Ljubljana | CET |
  Europe/London | BT |
@@ -474,6 +482,7 @@ At Netflix the most common ids in use are:
  Europe/Samara | SAMT |
  Europe/San_Marino | CET |
  Europe/Sarajevo | CET |
+ Europe/Saratov | Europe/Saratov |
  Europe/Simferopol | MT |
  Europe/Skopje | CET |
  Europe/Sofia | EET |
@@ -481,6 +490,7 @@ At Netflix the most common ids in use are:
  Europe/Tallinn | EET |
  Europe/Tirane | CET |
  Europe/Tiraspol | EET |
+ Europe/Ulyanovsk | Europe/Ulyanovsk |
  Europe/Uzhgorod | EET |
  Europe/Vaduz | CET |
  Europe/Vatican | CET |
@@ -629,6 +639,11 @@ provides a reference of the display name to the id.
  AWT | Australia/Perth, Antarctica/Casey, Australia/West |
  AZOT | Atlantic/Azores |
  AZT | Asia/Baku |
+ America/Punta_Arenas | America/Punta_Arenas |
+ Asia/Atyrau | Asia/Atyrau |
+ Asia/Barnaul | Asia/Barnaul |
+ Asia/Famagusta | Asia/Famagusta |
+ Asia/Tomsk | Asia/Tomsk |
  BDT | Asia/Dacca, Asia/Dhaka |
  BNT | Asia/Brunei |
  BOT | America/La_Paz |
@@ -682,6 +697,10 @@ provides a reference of the display name to the id.
  Etc/GMT-7 | Etc/GMT-7 |
  Etc/GMT-8 | Etc/GMT-8 |
  Etc/GMT-9 | Etc/GMT-9 |
+ Europe/Astrakhan | Europe/Astrakhan |
+ Europe/Kirov | Europe/Kirov |
+ Europe/Saratov | Europe/Saratov |
+ Europe/Ulyanovsk | Europe/Ulyanovsk |
  FJT | Pacific/Fiji |
  FKT | Atlantic/Stanley |
  FNT | America/Noronha, Brazil/DeNoronha |
@@ -714,7 +733,7 @@ provides a reference of the display name to the id.
  MET | MET |
  MHT | Pacific/Kwajalein, Kwajalein, Pacific/Majuro |
  MIST | Antarctica/Macquarie |
- MMT | Asia/Rangoon |
+ MMT | Asia/Yangon, Asia/Rangoon |
  MT | US/Arizona, Mexico/BajaSur, America/Dawson_Creek, America/Denver, Europe/Moscow, America/Yellowknife, Europe/Simferopol, America/Inuvik, America/Mazatlan, SystemV/MST7, America/Boise, MST7MDT, America/Chihuahua, America/Ojinaga, US/Mountain, America/Creston, America/Edmonton, Europe/Minsk, America/Hermosillo, Canada/Mountain, America/Cambridge_Bay, Europe/Volgograd, Navajo, America/Phoenix, SystemV/MST7MDT, W-SU, America/Fort_Nelson, America/Shiprock |
  MUT | Indian/Mauritius |
  MVT | Indian/Maldives |
