@@ -60,7 +60,7 @@ $ curl -Lo graph.png 'http://localhost:7101/api/v1/graph?q=name,ssCpuUser,:eq,:a
 Run an instance with a configuration to use the memory storage:
 
 ```
-$ curl -Lo memory.conf https://raw.githubusercontent.com/Netflix/atlas/master/conf/memory.conf
+$ curl -Lo memory.conf https://raw.githubusercontent.com/Netflix/atlas/v1.5.x/conf/memory.conf
 $ java -jar atlas-1.5.2-standalone.jar memory.conf
 ```
 
@@ -68,7 +68,7 @@ Now we can send some data to it. To quickly get started there is a sample script
 some data:
 
 ```
-$ curl -Lo publish-test.sh https://raw.githubusercontent.com/Netflix/atlas/master/scripts/publish-test.sh
+$ curl -Lo publish-test.sh https://raw.githubusercontent.com/Netflix/atlas/v1.5.x/scripts/publish-test.sh
 $ chmod 755 publish-test.sh
 $ ./publish-test.sh
 ```
