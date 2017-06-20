@@ -7,6 +7,8 @@
     * [and](math-and)
     * [avg](math-avg)
     * [by](math-by)
+    * [clamp-max](math-clamp‐max)
+    * [clamp-min](math-clamp‐min)
     * [const](math-const)
     * [count](math-count)
     * [cq](math-cq)

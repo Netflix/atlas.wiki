@@ -130,6 +130,14 @@ are unsure of the category.
 
 * [AggregateFunction -- DataExpr](data-cf‐sum)
 
+#### clamp-max
+
+* [TimeSeriesExpr Double -- TimeSeriesExpr](math-clamp‐max)
+
+#### clamp-min
+
+* [TimeSeriesExpr Double -- TimeSeriesExpr](math-clamp‐min)
+
 #### clear
 
 * [* -- <empty>](std-clear)
