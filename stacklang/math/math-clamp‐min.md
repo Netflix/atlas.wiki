@@ -12,12 +12,12 @@ changed. A common use-case is to allow for auto-scaled axis up to a specified bo
 
 ## Examples
 
-### `name,sps,:eq,:sum,500e3,:clamp-min`
+### `name,sps,:eq,:sum,200e3,:clamp-min`
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td>500e3</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1a7c9c90.png" alt="1a7c9c90.png" width="286px" height="233px"/></td>
+<td>200e3</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d1d6f6cf.png" alt="d1d6f6cf.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
