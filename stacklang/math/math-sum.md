@@ -7,6 +7,8 @@
 ## Summary
 
 Compute the sum of all the time series that result from the previous expression.
+To compute sum of all the time series that match a query, refer to
+[data/:sum](data-sum) instead.
 
 ## Examples
 

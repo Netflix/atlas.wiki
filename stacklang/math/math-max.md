@@ -7,6 +7,8 @@
 ## Summary
 
 Compute the max of all the time series that result from the previous expression.
+To compute max of all the time series that match a query, refer to
+[data/:max](data-max) instead.
 
 ## Examples
 

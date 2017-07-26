@@ -14,6 +14,9 @@ used if a query is specified with no explicit aggregate function.
  Input 1 | 2.0 | 4.0 | NaN |
  Input 2 | 1.0 | NaN | NaN |
 
+To compute sum of multiple time series that result from a [group by](data-by) expression,
+refer to [math/:sum](math-sum) instead.
+
 ## Examples
 
 ### `name,sps,:eq,:sum`

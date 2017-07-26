@@ -7,6 +7,8 @@
 ## Summary
 
 Compute the count of all the time series that result from the previous expression.
+To compute count of all the time series that match a query, refer to
+[data/:count](data-count) instead.
 
 ## Examples
 

@@ -7,6 +7,8 @@
 ## Summary
 
 Compute the min of all the time series that result from the previous expression.
+To compute min of all the time series that match a query, refer to
+[data/:min](data-min) instead.
 
 ## Examples
 
