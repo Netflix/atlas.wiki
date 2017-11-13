@@ -9,6 +9,7 @@
     * [each](std-each)
     * [fcall](std-fcall)
     * [format](std-format)
+    * [freeze](std-freeze)
     * [get](std-get)
     * [list](std-list)
     * [map](std-map)

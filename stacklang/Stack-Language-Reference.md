@@ -260,6 +260,10 @@ are unsure of the category.
 
 * [pattern:String args:List -- str:String](std-format)
 
+#### freeze
+
+* [* -- <empty>](std-freeze)
+
 #### fsub
 
 * [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-fsub)

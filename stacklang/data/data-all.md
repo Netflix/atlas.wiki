@@ -13,10 +13,10 @@ behaviour when used with rollups. Most users should use [:by](data-by) instead.
 
 ## Examples
 
-### `name,sps,:eq,:all`
+### `name,sps,:eq,nf.cluster,nccp-ps3,:eq,:and,:all`
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/953908c3.png" alt="953908c3.png" width="286px" height="2993px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/27afcc62.png" alt="27afcc62.png" width="286px" height="233px"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3802edae.png" alt="3802edae.png" width="286px" height="2993px"/></td>
 <s/tr></tbody></table>
