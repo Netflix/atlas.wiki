@@ -28,15 +28,15 @@ Since: 1.6
 
 ## Examples
 
-### `e-5m,now,:time-span`
+### `e-30m,ge,:time-span`
 
 <table><thead><th>Pos</th><th>Input</th><th>Output</th></thead><tbody><tr>
 <td>0</td>
-<td>now</td>
-<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0cd768d6.png" alt="0cd768d6.png" width="286px" height="233px"/></td>
+<td>ge</td>
+<td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/edecfea4.png" alt="edecfea4.png" width="286px" height="233px"/></td>
 <s/tr><tr>
 <td>1</td>
-<td>e-5m</td>
+<td>e-30m</td>
 <td></td>
 <s/tr></tbody></table>
 
