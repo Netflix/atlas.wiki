@@ -40,6 +40,7 @@
     * [sub](math-sub)
     * [sum](math-sum)
     * [time](math-time)
+    * [time-span](math-time‐span)
 * [stateful](Reference-stateful)
 * [filter](Reference-filter)
 * [style](Reference-style)

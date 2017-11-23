@@ -537,6 +537,10 @@ are unsure of the category.
 
 * [String -- TimeSeriesExpr](math-time)
 
+#### time-span
+
+* [s:String e:String -- TimeSeriesExpr](math-time‐span)
+
 #### trend
 
 * [TimeSeriesExpr window:Duration -- TimeSeriesExpr](stateful-trend)
