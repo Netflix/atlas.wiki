@@ -2,11 +2,15 @@
 
 ## Signature
 
-`? -- ?`
+`Query -- TimeSeriesExpr`
 
 ## Summary
 
-Shorthand equivalent to writing: `:dup,statistic,(,totalTime,totalAmount,),:in,:sum,statistic,count,:eq,:sum,:div,:swap,:cq,dist-avg,:named-rewrite`
+Compute the average recorded value for [timers] and [distribution summaries]. This
+is calculated by dividing the total amount recorded by the number of recorded values.
+
+[timers]: http://netflix.github.io/spectator/en/latest/intro/timer/
+[distribution summaries]: http://netflix.github.io/spectator/en/latest/intro/dist-summary/
 
 ## Examples
 

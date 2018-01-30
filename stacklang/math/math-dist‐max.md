@@ -2,11 +2,15 @@
 
 ## Signature
 
-`? -- ?`
+`Query -- TimeSeriesExpr`
 
 ## Summary
 
-Shorthand equivalent to writing: `:dup,statistic,max,:eq,:max,:swap,:cq,dist-max,:named-rewrite`
+Compute the maximum recorded value for [timers] and [distribution summaries]. This
+is a helper for aggregating by the max of the max statistic for the meter.
+
+[timers]: http://netflix.github.io/spectator/en/latest/intro/timer/
+[distribution summaries]: http://netflix.github.io/spectator/en/latest/intro/dist-summary/
 
 ## Examples
 
