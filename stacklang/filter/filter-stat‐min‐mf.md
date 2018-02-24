@@ -16,4 +16,4 @@ Shorthand equivalent to writing: `min,:stat`
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/aac0125e.png" alt="aac0125e.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

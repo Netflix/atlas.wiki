@@ -16,8 +16,8 @@ Create a new list by applying a function to all elements of a list.
 <td>0</td>
 <td>List((, .netflix.com, ), :format)</td>
 <td>List(a.netflix.com, b.netflix.com)</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>List(a%s, b%s)</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

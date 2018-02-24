@@ -17,7 +17,7 @@ series.
 <td>0</td>
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cd986472.png" alt="cd986472.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `64,:neg`
@@ -26,7 +26,7 @@ series.
 <td>0</td>
 <td>64</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1b06ad33.png" alt="1b06ad33.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `-64,:neg`
@@ -35,4 +35,4 @@ series.
 <td>0</td>
 <td>-64</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/32d125a5.png" alt="32d125a5.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -16,4 +16,4 @@ Shorthand equivalent to writing: `max,:stat`
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0ab0dcf3.png" alt="0ab0dcf3.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -36,11 +36,11 @@ per average. A step size larger than the window will result in the trend being a
 <td>0</td>
 <td>PT5M</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/71beddb4.png" alt="71beddb4.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f511ef74.png" alt="f511ef74.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `:random,20m,:trend`
@@ -49,8 +49,8 @@ per average. A step size larger than the window will result in the trend being a
 <td>0</td>
 <td>20m</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ba7511a6.png" alt="ba7511a6.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f511ef74.png" alt="f511ef74.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

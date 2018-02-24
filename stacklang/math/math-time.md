@@ -20,7 +20,7 @@ mode can also be a value of the enum
 <td>0</td>
 <td>hourOfDay</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0df31519.png" alt="0df31519.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `HOUR_OF_DAY,:time`
@@ -29,4 +29,4 @@ mode can also be a value of the enum
 <td>0</td>
 <td>HOUR_OF_DAY</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/28eb59a7.png" alt="28eb59a7.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

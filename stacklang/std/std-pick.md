@@ -18,11 +18,11 @@ Since: 1.5.0
 <td>0</td>
 <td>0</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `a,b,0,:pick`
@@ -31,15 +31,15 @@ Since: 1.5.0
 <td>0</td>
 <td>0</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>b</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td>a</td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `a,b,1,:pick`
@@ -48,15 +48,15 @@ Since: 1.5.0
 <td>0</td>
 <td>1</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>b</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td>a</td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:a,:pick`
@@ -65,4 +65,4 @@ Since: 1.5.0
 <td>0</td>
 <td>a</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':pick' with stack [String], candidates: [aN ... a0 N -- aN ... a0 aN]</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

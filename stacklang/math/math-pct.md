@@ -16,4 +16,4 @@ Shorthand equivalent to writing: `:dup,:dup,:sum,:div,100,:mul,pct,:named-rewrit
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0145409c.png" alt="0145409c.png" width="286px" height="513px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

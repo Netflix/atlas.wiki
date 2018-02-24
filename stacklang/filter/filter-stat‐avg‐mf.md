@@ -16,4 +16,4 @@ Shorthand equivalent to writing: `avg,:stat`
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/cc6bdfa4.png" alt="cc6bdfa4.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

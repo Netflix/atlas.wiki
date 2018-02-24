@@ -20,4 +20,4 @@ Since: 1.6
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/4d3f192a.png" alt="4d3f192a.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

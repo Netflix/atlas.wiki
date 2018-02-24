@@ -27,11 +27,11 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <td>0</td>
 <td>b</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/767781d8.png" alt="767781d8.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `nf.node,silverlight-003e,:eq`
@@ -40,11 +40,11 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <td>0</td>
 <td>silverlight-003e</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/08930be8.png" alt="08930be8.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>nf.node</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:name,:eq`
@@ -53,4 +53,4 @@ The query `name,http.requests,:eq` would be equivalent to an infix query like
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':eq' with stack [String], candidates: [k:String v:String -- Query]</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

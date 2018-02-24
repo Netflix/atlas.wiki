@@ -16,7 +16,7 @@ Consolidate using the maximum of the primary datapoints.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b4cf39de.png" alt="b4cf39de.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:min,:cf-max`
@@ -25,7 +25,7 @@ Consolidate using the maximum of the primary datapoints.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/31bd2475.png" alt="31bd2475.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/44d9989b.png" alt="44d9989b.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:max,:cf-max`
@@ -34,7 +34,7 @@ Consolidate using the maximum of the primary datapoints.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a477ec42.png" alt="a477ec42.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a477ec42.png" alt="a477ec42.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:sum,:cf-max`
@@ -43,7 +43,7 @@ Consolidate using the maximum of the primary datapoints.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f52f7153.png" alt="f52f7153.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b4cf39de.png" alt="b4cf39de.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:count,:cf-max`
@@ -52,4 +52,4 @@ Consolidate using the maximum of the primary datapoints.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/16ac1859.png" alt="16ac1859.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8a283a3d.png" alt="8a283a3d.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -16,8 +16,8 @@ Swap the top two items on the stack.
 <td>0</td>
 <td>b</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td>b</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -21,4 +21,4 @@ Helper for computing sliding DES using settings to slowly adjust to the input li
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/55b5287d.png" alt="55b5287d.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

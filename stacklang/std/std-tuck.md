@@ -16,12 +16,12 @@ Shorthand equivalent to writing: `:swap,:over`
 <td>0</td>
 <td>b</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td></td>
 <td>b</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

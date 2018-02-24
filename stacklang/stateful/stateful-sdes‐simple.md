@@ -16,4 +16,4 @@ Shorthand equivalent to writing: `:dup,10,0.1,0.5,:sdes,sdes-simple,:named-rewri
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/faf8d2d0.png" alt="faf8d2d0.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

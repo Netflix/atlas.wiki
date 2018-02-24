@@ -17,11 +17,11 @@ Compute a new time series where each interval has the value `(a * b)` where `a`
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/edca6522.png" alt="edca6522.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:sum,name,requestsPerSecond,:eq,:max,(,name,),:by,:fmul`
@@ -30,8 +30,8 @@ Compute a new time series where each interval has the value `(a * b)` where `a`
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a4338981.png" alt="a4338981.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c0d43fc5.png" alt="c0d43fc5.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -16,11 +16,11 @@ Pop all items off the stack and push them as a list.
 <td>0</td>
 <td>b</td>
 <td>List(b, a)</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `,:list`
@@ -29,4 +29,4 @@ Pop all items off the stack and push them as a list.
 <td>0</td>
 <td></td>
 <td>List()</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

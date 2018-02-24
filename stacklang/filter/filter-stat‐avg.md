@@ -16,7 +16,7 @@ Represents the `avg,:stat` line when used with the filter operation.
 <td>0</td>
 <td></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d1f4917c.png" alt="d1f4917c.png" width="286px" height="177px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:sum,:stat-avg`
@@ -25,8 +25,8 @@ Represents the `avg,:stat` line when used with the filter operation.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d1f4917c.png" alt="d1f4917c.png" width="286px" height="177px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

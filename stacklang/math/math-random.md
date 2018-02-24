@@ -16,4 +16,4 @@ Generates a line where each datapoint is a random value between 0.0 and 1.0.
 <td>0</td>
 <td></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f511ef74.png" alt="f511ef74.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

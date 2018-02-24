@@ -52,12 +52,12 @@ Since: 1.6
 <td>0</td>
 <td>c</td>
 <td>c</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>b</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td>a</td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

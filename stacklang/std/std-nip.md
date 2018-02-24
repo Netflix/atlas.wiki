@@ -16,8 +16,8 @@ Shorthand equivalent to writing: `:swap,:drop`
 <td>0</td>
 <td>b</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

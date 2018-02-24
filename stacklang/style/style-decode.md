@@ -35,8 +35,8 @@ Since: 1.5
 <td>0</td>
 <td>hex</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/b9209f6e.png" alt="b9209f6e.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/04a718d9.png" alt="04a718d9.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

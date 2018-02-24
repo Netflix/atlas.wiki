@@ -30,7 +30,7 @@ The query `type,:has` would match:
 <td>0</td>
 <td>a</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/fa852f93.png" alt="fa852f93.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,:has`
@@ -39,7 +39,7 @@ The query `type,:has` would match:
 <td>0</td>
 <td>name</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/c8374e22.png" alt="c8374e22.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:,:has`
@@ -48,4 +48,4 @@ The query `type,:has` would match:
 <td>0</td>
 <td></td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':has' with stack [], candidates: [k:String -- Query]</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

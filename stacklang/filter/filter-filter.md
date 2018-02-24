@@ -17,8 +17,8 @@ a value greater than 50.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e9c3b40e.png" alt="e9c3b40e.png" width="286px" height="177px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1020c20c.png" alt="1020c20c.png" width="286px" height="418px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

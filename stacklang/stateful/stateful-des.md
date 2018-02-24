@@ -17,16 +17,16 @@ should be used instead to ensure a deterministic prediction.
 <td>0</td>
 <td>0.5</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6fb6a4cf.png" alt="6fb6a4cf.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>0.1</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td>5</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>3</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/7a8b8418.png" alt="7a8b8418.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

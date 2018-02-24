@@ -24,8 +24,8 @@ Since: 1.5.0 (first in 1.5.0-rc.4)
 <td>0</td>
 <td>List(25, 50, 90)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/de509efb.png" alt="de509efb.png" width="286px" height="177px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/101a0f31.png" alt="101a0f31.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

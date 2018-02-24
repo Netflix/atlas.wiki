@@ -16,8 +16,8 @@ The width of the stroke used when drawing the line.
 <td>0</td>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5b4158a2.png" alt="5b4158a2.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5c85d12b.png" alt="5c85d12b.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

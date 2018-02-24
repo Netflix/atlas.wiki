@@ -16,4 +16,4 @@ Query expression that matches all input time series.
 <td>0</td>
 <td></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e22cea5d.png" alt="e22cea5d.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

@@ -38,7 +38,7 @@ This conversion can be performed using the [:per-step](math-per‐step) operatio
 <td>0</td>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5ba3763a.png" alt="5ba3763a.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,requestsPerSecond,:eq,:sum,:per-step,:integral`
@@ -47,4 +47,4 @@ This conversion can be performed using the [:per-step](math-per‐step) operatio
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0007fa76.png" alt="0007fa76.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/06888537.png" alt="06888537.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

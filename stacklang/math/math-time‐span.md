@@ -34,11 +34,11 @@ Since: 1.6
 <td>0</td>
 <td>ge</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/edecfea4.png" alt="edecfea4.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>e-30m</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `2014-02-20T13:00,s%2B30m,:time-span`
@@ -47,8 +47,8 @@ Since: 1.6
 <td>0</td>
 <td>s%2B30m</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/e394de2d.png" alt="e394de2d.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>2014-02-20T13:00</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

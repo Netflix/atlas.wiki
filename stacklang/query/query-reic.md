@@ -33,11 +33,11 @@ The query `name,http.numrequests,:reic` would match:
 <td>0</td>
 <td>DiscoveryStatus_(UP|DOWN)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/82b7bf5e.png" alt="82b7bf5e.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,discoverystatus_(Up|Down),:reic`
@@ -46,11 +46,11 @@ The query `name,http.numrequests,:reic` would match:
 <td>0</td>
 <td>discoverystatus_(Up|Down)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/58fccd29.png" alt="58fccd29.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:name,:reic`
@@ -59,4 +59,4 @@ The query `name,http.numrequests,:reic` would match:
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':reic' with stack [String], candidates: [k:String v:String -- Query]</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

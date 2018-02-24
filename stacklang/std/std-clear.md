@@ -16,12 +16,12 @@ Remove all items from the stack.
 <td>0</td>
 <td>c</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>b</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td>a</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

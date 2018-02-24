@@ -16,4 +16,4 @@ Query expression that will not match any input time series.
 <td>0</td>
 <td></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d9823cbb.png" alt="d9823cbb.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

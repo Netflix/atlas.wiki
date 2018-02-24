@@ -26,15 +26,15 @@ Since: 1.6
 <td>0</td>
 <td>$1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/23a31fdd.png" alt="23a31fdd.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>^nccp-(.*)$</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0d30d0b2.png" alt="0d30d0b2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,(,nf.cluster,),:by,$nf.cluster,:legend,^nccp-(?<stack>.*)$,$stack,:s`
@@ -43,15 +43,15 @@ Since: 1.6
 <td>0</td>
 <td>$stack</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/2ade5b04.png" alt="2ade5b04.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>^nccp-(?<stack>.*)$</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0d30d0b2.png" alt="0d30d0b2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,(,nf.cluster,),:by,$nf.cluster,:legend,nccp-,_,:s`
@@ -60,15 +60,15 @@ Since: 1.6
 <td>0</td>
 <td>_</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/ce2dc30f.png" alt="ce2dc30f.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>nccp-</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0d30d0b2.png" alt="0d30d0b2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,(,nf.cluster,),:by,$nf.cluster,:legend,([a-z]),_$1,:s`
@@ -77,12 +77,12 @@ Since: 1.6
 <td>0</td>
 <td>_$1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/296bab29.png" alt="296bab29.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>([a-z])</td>
 <td></td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0d30d0b2.png" alt="0d30d0b2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

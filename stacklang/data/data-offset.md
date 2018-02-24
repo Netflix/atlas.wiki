@@ -17,11 +17,11 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 <td>0</td>
 <td>1w</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/6018fd85.png" alt="6018fd85.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/5c85d12b.png" alt="5c85d12b.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:max,PT1H,:offset`
@@ -30,8 +30,8 @@ interval as a point of reference, e.g., day-over-day or week-over-week.
 <td>0</td>
 <td>PT1H</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/356cc4a3.png" alt="356cc4a3.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/eaac4c17.png" alt="eaac4c17.png" width="286px" height="233px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

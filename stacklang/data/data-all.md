@@ -19,4 +19,4 @@ behaviour when used with rollups. Most users should use [:by](data-by) instead.
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/27afcc62.png" alt="27afcc62.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3802edae.png" alt="3802edae.png" width="286px" height="2993px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

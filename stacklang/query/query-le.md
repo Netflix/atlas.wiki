@@ -31,11 +31,11 @@ for example 100 would be less than 2.
 <td>0</td>
 <td>b</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/1e9436ef.png" alt="1e9436ef.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `nf.node,silverlight-003e,:le`
@@ -44,11 +44,11 @@ for example 100 would be less than 2.
 <td>0</td>
 <td>silverlight-003e</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/af80f935.png" alt="af80f935.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>nf.node</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:name,:le`
@@ -57,4 +57,4 @@ for example 100 would be less than 2.
 <td>0</td>
 <td>name</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':le' with stack [String], candidates: [k:String v:String -- Query], [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr]</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

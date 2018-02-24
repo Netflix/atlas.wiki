@@ -18,7 +18,7 @@ Since: 1.5.0
 <td>0</td>
 <td></td>
 <td>0</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `a,:depth`
@@ -27,11 +27,11 @@ Since: 1.5.0
 <td>0</td>
 <td>a</td>
 <td>1</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td></td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `a,b,:depth`
@@ -40,12 +40,12 @@ Since: 1.5.0
 <td>0</td>
 <td>b</td>
 <td>2</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>a</td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td></td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

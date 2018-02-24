@@ -26,11 +26,11 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <td>0</td>
 <td>List(sps)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/f9a00c86.png" alt="f9a00c86.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,(,requestsPerSecond,sps,),:in`
@@ -39,11 +39,11 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <td>0</td>
 <td>List(requestsPerSecond, sps)</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/660e6e2d.png" alt="660e6e2d.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,(,),:in`
@@ -52,11 +52,11 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <td>0</td>
 <td>List()</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/d9823cbb.png" alt="d9823cbb.png" width="286px" height="233px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `ERROR:name,sps,:in`
@@ -65,8 +65,8 @@ The query `nf.app,(,foo,bar,),:in` would match:
 <td>0</td>
 <td>sps</td>
 <td>:bangbang: <b>IllegalStateException:</b> no matches for word ':in' with stack [String,String], candidates: [k:String vs:List -- Query]</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>name</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

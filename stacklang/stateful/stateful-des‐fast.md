@@ -22,4 +22,4 @@ the sliding DES variant [:sdes-fast](stateful-sdes‐fast) should be used instea
 <td>0</td>
 <td>42</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/19444bcd.png" alt="19444bcd.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

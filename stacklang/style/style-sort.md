@@ -21,11 +21,11 @@ Since: 1.5
 <td>0</td>
 <td>max</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/0f575e83.png" alt="0f575e83.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>
 
 
 ### `name,sps,:eq,:sum,(,nf.cluster,),:by,legend,:sort`
@@ -34,8 +34,8 @@ Since: 1.5
 <td>0</td>
 <td>legend</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/3c87fa55.png" alt="3c87fa55.png" width="286px" height="513px"/></td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/8165b9c2.png" alt="8165b9c2.png" width="286px" height="513px"/></td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

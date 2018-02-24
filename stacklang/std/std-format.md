@@ -18,8 +18,8 @@ Format a string using a printf [style pattern][formatter].
 <td>0</td>
 <td>List(bar)</td>
 <td>foobar</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>foo%s</td>
 <td></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

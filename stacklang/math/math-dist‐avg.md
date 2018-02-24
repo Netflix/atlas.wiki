@@ -20,4 +20,4 @@ is calculated by dividing the total amount recorded by the number of recorded va
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/38448178.png" alt="38448178.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/777756bc.png" alt="777756bc.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

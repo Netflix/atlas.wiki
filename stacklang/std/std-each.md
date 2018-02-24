@@ -16,16 +16,16 @@ For each item in a list push it on the stack and apply a function.
 <td>0</td>
 <td>List(:dup)</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>1</td>
 <td>List(a, b)</td>
 <td>a</td>
-<s/tr><tr>
+</tr><tr>
 <td>2</td>
 <td></td>
 <td>b</td>
-<s/tr><tr>
+</tr><tr>
 <td>3</td>
 <td></td>
 <td>b</td>
-<s/tr></tbody></table>
+</tr></tbody></table>

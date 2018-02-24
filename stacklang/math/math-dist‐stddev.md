@@ -17,4 +17,4 @@ and [distribution summaries](http://netflix.github.io/spectator/en/latest/intro/
 <td>0</td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/38448178.png" alt="38448178.png" width="286px" height="233px"/></td>
 <td><img src="https://raw.githubusercontent.com/wiki/Netflix/atlas/stacklang/gen-images/a941b80a.png" alt="a941b80a.png" width="286px" height="233px"/></td>
-<s/tr></tbody></table>
+</tr></tbody></table>

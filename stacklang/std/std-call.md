@@ -16,4 +16,4 @@ Pop a list off the stack and execute it as a program.
 <td>0</td>
 <td>List(a)</td>
 <td>a</td>
-<s/tr></tbody></table>
+</tr></tbody></table>
