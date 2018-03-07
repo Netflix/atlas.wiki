@@ -396,6 +396,10 @@ are unsure of the category.
 
 * [a b -- a b a](std-over)
 
+#### palette
+
+* [TimeSeriesExpr String -- StyleExpr](style-palette)
+
 #### pct
 
 * [? -- ?](math-pct)

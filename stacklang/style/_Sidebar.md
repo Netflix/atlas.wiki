@@ -20,6 +20,7 @@
     * [lw](style-lw)
     * [offset](style-offset)
     * [order](style-order)
+    * [palette](style-palette)
     * [s](style-s)
     * [sort](style-sort)
     * [stack](style-stack)
