@@ -20,7 +20,7 @@ limitations:
 
 Consider the following graph:
 
-/api/v1/graph?q=:random,10,:random,:mul,ge-30m,ge,:time-span,:mul,:add,1e6,ge-15m,ge-14m,:time-span,:mul,:add&e=2018-03-15T00:00&no_legend=1&h=200
+![Spike](images/clamp-max-spike.png)
 
 The spike makes it difficult to make out any detail for other times. One option
 to handle this is to use an alternate [axis scale](Axis-Scale) such as
@@ -31,7 +31,7 @@ max reasonable value, then the `:clamp-max` operator can be used to restrict the
 if and only if it exceeds the designated max. For example, if we limit the graph above
 to 25:
 
-/api/v1/graph?q=:random,10,:random,:mul,ge-30m,ge,:time-span,:mul,:add,1e6,ge-15m,ge-14m,:time-span,:mul,:add,25,:clamp-max&e=2018-03-15T00:00&no_legend=1&h=200
+![Spike with 25,:clamp-max](images/clamp-max-25.png)
 
 ## Examples
 
