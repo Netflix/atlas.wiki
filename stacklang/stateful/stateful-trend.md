@@ -6,6 +6,8 @@
 
 ## Summary
 
+> :warning: **Deprecated:** Use [:rolling-mean](stateful-rolling‐mean) instead.
+
 Computes a moving average over the input window. Until there is at least one sample
 for the whole window it will emit `NaN`. If the input line has `NaN` values, then they
 will be treated as zeros. Example:

@@ -6,7 +6,10 @@
 
 ## Summary
 
-Generates a line where each datapoint is a random value between 0.0 and 1.0.
+Generate a time series that appears to be random noise for the purposes of
+experimentation and generating sample data. To ensure that the line is deterministic
+and reproducible it actually is based on a hash of the timestamp. Each datapoint is a
+value between 0.0 and 1.0.
 
 ## Examples
 

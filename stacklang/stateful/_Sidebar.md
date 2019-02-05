@@ -3,6 +3,7 @@
 * [data](Reference-data)
 * [math](Reference-math)
 * __stateful__
+    * [delay](stateful-delay)
     * [derivative](stateful-derivative)
     * [des](stateful-des)
     * [des-epic-signal](stateful-des‐epic‐signal)
@@ -12,6 +13,9 @@
     * [des-slower](stateful-des‐slower)
     * [integral](stateful-integral)
     * [rolling-count](stateful-rolling‐count)
+    * [rolling-max](stateful-rolling‐max)
+    * [rolling-mean](stateful-rolling‐mean)
+    * [rolling-min](stateful-rolling‐min)
     * [sdes](stateful-sdes)
     * [sdes-fast](stateful-sdes‐fast)
     * [sdes-simple](stateful-sdes‐simple)

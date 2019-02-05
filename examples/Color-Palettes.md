@@ -16,7 +16,7 @@ with a given label will always get the same color.
 
 ## Armytage
 
-This is the default color palette. It comes from the paper
+This is the default color palette, it comes from the paper
 [A Colour Alphabet and the Limits of Colour Coding](http://www.aic-color.org/journal/previous_archivos/v5/jaic_v5_06.pdf)
 by Paul Green-Armytage. Two colors, Xanthin and Yellow, are excluded because users found them hard
 to distinguish from a white background when used for a single pixel line. So overall there are

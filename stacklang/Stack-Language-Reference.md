@@ -163,6 +163,10 @@ are unsure of the category.
 
 * [TimeSeriesExpr String -- StyleExpr](style-decode)
 
+#### delay
+
+* [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-delay)
+
 #### depth
 
 * [ -- N](std-depth)
@@ -416,6 +420,10 @@ are unsure of the category.
 
 * [aN ... a0 N -- aN ... a0 aN](std-pick)
 
+#### pow
+
+* [TimeSeriesExpr TimeSeriesExpr -- TimeSeriesExpr](math-pow)
+
 #### random
 
 * [ -- TimeSeriesExpr](math-random)
@@ -435,6 +443,18 @@ are unsure of the category.
 #### rolling-count
 
 * [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-rolling‐count)
+
+#### rolling-max
+
+* [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-rolling‐max)
+
+#### rolling-mean
+
+* [TimeSeriesExpr n:Int minNumValues:Int -- TimeSeriesExpr](stateful-rolling‐mean)
+
+#### rolling-min
+
+* [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-rolling‐min)
 
 #### rot
 
@@ -475,6 +495,10 @@ are unsure of the category.
 #### sqrt
 
 * [TimeSeriesExpr -- TimeSeriesExpr](math-sqrt)
+
+#### srandom
+
+* [seed:Int -- TimeSeriesExpr](math-srandom)
 
 #### sset
 
