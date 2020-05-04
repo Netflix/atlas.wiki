@@ -16,6 +16,7 @@
     * [rolling-max](stateful-rolling‐max)
     * [rolling-mean](stateful-rolling‐mean)
     * [rolling-min](stateful-rolling‐min)
+    * [rolling-sum](stateful-rolling‐sum)
     * [sdes](stateful-sdes)
     * [sdes-fast](stateful-sdes‐fast)
     * [sdes-simple](stateful-sdes‐simple)

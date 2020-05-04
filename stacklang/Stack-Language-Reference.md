@@ -456,6 +456,10 @@ are unsure of the category.
 
 * [TimeSeriesExpr n:Int -- TimeSeriesExpr](stateful-rolling‐min)
 
+#### rolling-sum
+
+* [TimeSeriesExpr n:Int minNumValues:Int -- TimeSeriesExpr](stateful-rolling‐sum)
+
 #### rot
 
 * [a ... b -- ... b a](std-rot)

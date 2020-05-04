@@ -43,7 +43,7 @@ At Netflix the most common ids in use are:
  Africa/Johannesburg | SAT |
  Africa/Juba | EAT |
  Africa/Kampala | EAT |
- Africa/Khartoum | EAT |
+ Africa/Khartoum | CAT |
  Africa/Kigali | CAT |
  Africa/Kinshasa | WAT |
  Africa/Lagos | WAT |
@@ -64,12 +64,12 @@ At Netflix the most common ids in use are:
  Africa/Nouakchott | GMT |
  Africa/Ouagadougou | GMT |
  Africa/Porto-Novo | WAT |
- Africa/Sao_Tome | GMT |
+ Africa/Sao_Tome | WAT |
  Africa/Timbuktu | GMT |
  Africa/Tripoli | EET |
  Africa/Tunis | CET |
- Africa/Windhoek | WAT |
- America/Adak | HT |
+ Africa/Windhoek | CAT |
+ America/Adak | HAT |
  America/Anchorage | AKT |
  America/Anguilla | AT |
  America/Antigua | AT |
@@ -90,7 +90,7 @@ At Netflix the most common ids in use are:
  America/Aruba | AT |
  America/Asuncion | PYT |
  America/Atikokan | ET |
- America/Atka | HT |
+ America/Atka | HAT |
  America/Bahia | BRT |
  America/Bahia_Banderas | CT |
  America/Barbados | AT |
@@ -132,7 +132,7 @@ At Netflix the most common ids in use are:
  America/Glace_Bay | AT |
  America/Godthab | WGT |
  America/Goose_Bay | AT |
- America/Grand_Turk | AT |
+ America/Grand_Turk | ET |
  America/Grenada | AT |
  America/Guadeloupe | AT |
  America/Guatemala | CT |
@@ -200,7 +200,7 @@ At Netflix the most common ids in use are:
  America/Porto_Acre | ACT |
  America/Porto_Velho | AMT |
  America/Puerto_Rico | AT |
- America/Punta_Arenas | America/Punta_Arenas |
+ America/Punta_Arenas | GMT-03:00 |
  America/Rainy_River | CT |
  America/Rankin_Inlet | CT |
  America/Recife | BRT |
@@ -245,7 +245,7 @@ At Netflix the most common ids in use are:
  Antarctica/Rothera | ROTT |
  Antarctica/South_Pole | NZT |
  Antarctica/Syowa | SYOT |
- Antarctica/Troll | ATT |
+ Antarctica/Troll | GMT |
  Antarctica/Vostok | VOST |
  Arctic/Longyearbyen | CET |
  Asia/Aden | AT |
@@ -256,12 +256,12 @@ At Netflix the most common ids in use are:
  Asia/Aqtobe | AQTT |
  Asia/Ashgabat | TMT |
  Asia/Ashkhabad | TMT |
- Asia/Atyrau | Asia/Atyrau |
+ Asia/Atyrau | AQTT |
  Asia/Baghdad | AT |
  Asia/Bahrain | AT |
  Asia/Baku | AZT |
  Asia/Bangkok | ICT |
- Asia/Barnaul | Asia/Barnaul |
+ Asia/Barnaul | GMT+07:00 |
  Asia/Beirut | EET |
  Asia/Bishkek | KGT |
  Asia/Brunei | BNT |
@@ -277,7 +277,7 @@ At Netflix the most common ids in use are:
  Asia/Dili | TLT |
  Asia/Dubai | GT |
  Asia/Dushanbe | TJT |
- Asia/Famagusta | Asia/Famagusta |
+ Asia/Famagusta | EET |
  Asia/Gaza | EET |
  Asia/Harbin | CT |
  Asia/Hebron | EET |
@@ -305,18 +305,18 @@ At Netflix the most common ids in use are:
  Asia/Macau | CT |
  Asia/Magadan | MAGT |
  Asia/Makassar | WITA |
- Asia/Manila | PHT |
+ Asia/Manila | PT |
  Asia/Muscat | GT |
  Asia/Nicosia | EET |
  Asia/Novokuznetsk | KRAT |
  Asia/Novosibirsk | NOVT |
  Asia/Omsk | OMST |
- Asia/Oral | ORAT |
+ Asia/Oral | AQTT |
  Asia/Phnom_Penh | ICT |
  Asia/Pontianak | WIB |
  Asia/Pyongyang | KT |
  Asia/Qatar | AT |
- Asia/Qyzylorda | QYZT |
+ Asia/Qyzylorda | ALMT |
  Asia/Rangoon | MMT |
  Asia/Riyadh | AT |
  Asia/Saigon | ICT |
@@ -334,7 +334,7 @@ At Netflix the most common ids in use are:
  Asia/Thimbu | BTT |
  Asia/Thimphu | BTT |
  Asia/Tokyo | JT |
- Asia/Tomsk | Asia/Tomsk |
+ Asia/Tomsk | GMT+07:00 |
  Asia/Ujung_Pandang | WITA |
  Asia/Ulaanbaatar | ULAT |
  Asia/Ulan_Bator | ULAT |
@@ -389,7 +389,6 @@ At Netflix the most common ids in use are:
  CST6CDT | CT |
  Canada/Atlantic | AT |
  Canada/Central | CT |
- Canada/East-Saskatchewan | CT |
  Canada/Eastern | ET |
  Canada/Mountain | MT |
  Canada/Newfoundland | NT |
@@ -405,33 +404,33 @@ At Netflix the most common ids in use are:
  Eire | IT |
  Etc/GMT | GMT |
  Etc/GMT+0 | GMT |
- Etc/GMT+1 | Etc/GMT+1 |
- Etc/GMT+10 | Etc/GMT+10 |
- Etc/GMT+11 | Etc/GMT+11 |
- Etc/GMT+12 | Etc/GMT+12 |
- Etc/GMT+2 | Etc/GMT+2 |
- Etc/GMT+3 | Etc/GMT+3 |
- Etc/GMT+4 | Etc/GMT+4 |
- Etc/GMT+5 | Etc/GMT+5 |
- Etc/GMT+6 | Etc/GMT+6 |
- Etc/GMT+7 | Etc/GMT+7 |
- Etc/GMT+8 | Etc/GMT+8 |
- Etc/GMT+9 | Etc/GMT+9 |
+ Etc/GMT+1 | GMT-01:00 |
+ Etc/GMT+10 | GMT-10:00 |
+ Etc/GMT+11 | GMT-11:00 |
+ Etc/GMT+12 | GMT-12:00 |
+ Etc/GMT+2 | GMT-02:00 |
+ Etc/GMT+3 | GMT-03:00 |
+ Etc/GMT+4 | GMT-04:00 |
+ Etc/GMT+5 | GMT-05:00 |
+ Etc/GMT+6 | GMT-06:00 |
+ Etc/GMT+7 | GMT-07:00 |
+ Etc/GMT+8 | GMT-08:00 |
+ Etc/GMT+9 | GMT-09:00 |
  Etc/GMT-0 | GMT |
- Etc/GMT-1 | Etc/GMT-1 |
- Etc/GMT-10 | Etc/GMT-10 |
- Etc/GMT-11 | Etc/GMT-11 |
- Etc/GMT-12 | Etc/GMT-12 |
- Etc/GMT-13 | Etc/GMT-13 |
- Etc/GMT-14 | Etc/GMT-14 |
- Etc/GMT-2 | Etc/GMT-2 |
- Etc/GMT-3 | Etc/GMT-3 |
- Etc/GMT-4 | Etc/GMT-4 |
- Etc/GMT-5 | Etc/GMT-5 |
- Etc/GMT-6 | Etc/GMT-6 |
- Etc/GMT-7 | Etc/GMT-7 |
- Etc/GMT-8 | Etc/GMT-8 |
- Etc/GMT-9 | Etc/GMT-9 |
+ Etc/GMT-1 | GMT+01:00 |
+ Etc/GMT-10 | GMT+10:00 |
+ Etc/GMT-11 | GMT+11:00 |
+ Etc/GMT-12 | GMT+12:00 |
+ Etc/GMT-13 | GMT+13:00 |
+ Etc/GMT-14 | GMT+14:00 |
+ Etc/GMT-2 | GMT+02:00 |
+ Etc/GMT-3 | GMT+03:00 |
+ Etc/GMT-4 | GMT+04:00 |
+ Etc/GMT-5 | GMT+05:00 |
+ Etc/GMT-6 | GMT+06:00 |
+ Etc/GMT-7 | GMT+07:00 |
+ Etc/GMT-8 | GMT+08:00 |
+ Etc/GMT-9 | GMT+09:00 |
  Etc/GMT0 | GMT |
  Etc/Greenwich | GMT |
  Etc/UCT | UTC |
@@ -440,7 +439,7 @@ At Netflix the most common ids in use are:
  Etc/Zulu | UTC |
  Europe/Amsterdam | CET |
  Europe/Andorra | CET |
- Europe/Astrakhan | Europe/Astrakhan |
+ Europe/Astrakhan | GMT+04:00 |
  Europe/Athens | EET |
  Europe/Belfast | BT |
  Europe/Belgrade | CET |
@@ -454,14 +453,14 @@ At Netflix the most common ids in use are:
  Europe/Copenhagen | CET |
  Europe/Dublin | IT |
  Europe/Gibraltar | CET |
- Europe/Guernsey | BT |
+ Europe/Guernsey | GMT |
  Europe/Helsinki | EET |
- Europe/Isle_of_Man | BT |
+ Europe/Isle_of_Man | GMT |
  Europe/Istanbul | EET |
- Europe/Jersey | BT |
+ Europe/Jersey | GMT |
  Europe/Kaliningrad | EET |
  Europe/Kiev | EET |
- Europe/Kirov | Europe/Kirov |
+ Europe/Kirov | GMT+03:00 |
  Europe/Lisbon | WET |
  Europe/Ljubljana | CET |
  Europe/London | BT |
@@ -482,7 +481,7 @@ At Netflix the most common ids in use are:
  Europe/Samara | SAMT |
  Europe/San_Marino | CET |
  Europe/Sarajevo | CET |
- Europe/Saratov | Europe/Saratov |
+ Europe/Saratov | GMT+04:00 |
  Europe/Simferopol | MT |
  Europe/Skopje | CET |
  Europe/Sofia | EET |
@@ -490,7 +489,7 @@ At Netflix the most common ids in use are:
  Europe/Tallinn | EET |
  Europe/Tirane | CET |
  Europe/Tiraspol | EET |
- Europe/Ulyanovsk | Europe/Ulyanovsk |
+ Europe/Ulyanovsk | GMT+04:00 |
  Europe/Uzhgorod | EET |
  Europe/Vaduz | CET |
  Europe/Vatican | CET |
@@ -550,8 +549,8 @@ At Netflix the most common ids in use are:
  Pacific/Gambier | GAMT |
  Pacific/Guadalcanal | SBT |
  Pacific/Guam | ChT |
- Pacific/Honolulu | HT |
- Pacific/Johnston | HT |
+ Pacific/Honolulu | HST |
+ Pacific/Johnston | HAT |
  Pacific/Kiritimati | LINT |
  Pacific/Kosrae | KOST |
  Pacific/Kwajalein | MHT |
@@ -588,22 +587,22 @@ At Netflix the most common ids in use are:
  SystemV/CST6CDT | CT |
  SystemV/EST5 | ET |
  SystemV/EST5EDT | ET |
- SystemV/HST10 | HT |
+ SystemV/HST10 | HST |
  SystemV/MST7 | MT |
  SystemV/MST7MDT | MT |
  SystemV/PST8 | PT |
  SystemV/PST8PDT | PT |
- SystemV/YST9 | AKT |
+ SystemV/YST9 | GAMT |
  SystemV/YST9YDT | AKT |
  Turkey | EET |
  UCT | UTC |
  US/Alaska | AKT |
- US/Aleutian | HT |
+ US/Aleutian | HAT |
  US/Arizona | MT |
  US/Central | CT |
  US/East-Indiana | ET |
  US/Eastern | ET |
- US/Hawaii | HT |
+ US/Hawaii | HST |
  US/Indiana-Starke | CT |
  US/Michigan | ET |
  US/Mountain | MT |
@@ -628,29 +627,23 @@ provides a reference of the display name to the id.
  ACWT | Australia/Eucla |
  AET | Australia/Hobart, Australia/Tasmania, Australia/ACT, Australia/Victoria, Australia/Queensland, Australia/Canberra, Australia/Currie, Australia/NSW, Australia/Sydney, Australia/Brisbane, Australia/Melbourne, Australia/Lindeman |
  AFT | Asia/Kabul |
- AKT | US/Alaska, America/Juneau, America/Metlakatla, America/Yakutat, America/Sitka, SystemV/YST9, America/Anchorage, America/Nome, SystemV/YST9YDT |
- ALMT | Asia/Almaty |
+ AKT | US/Alaska, America/Juneau, America/Metlakatla, America/Yakutat, America/Sitka, America/Anchorage, America/Nome, SystemV/YST9YDT |
+ ALMT | Asia/Almaty, Asia/Qyzylorda |
  AMT | America/Cuiaba, Asia/Yerevan, America/Manaus, Brazil/West, America/Porto_Velho, America/Campo_Grande, America/Boa_Vista |
  ANAT | Asia/Anadyr |
- AQTT | Asia/Aqtau, Asia/Aqtobe |
+ AQTT | Asia/Aqtau, Asia/Oral, Asia/Aqtobe, Asia/Atyrau |
  ART | America/Argentina/Catamarca, America/Argentina/Cordoba, America/Argentina/Salta, America/Argentina/Mendoza, America/Argentina/Rio_Gallegos, America/Catamarca, America/Cordoba, America/Argentina/Jujuy, America/Buenos_Aires, America/Mendoza, America/Argentina/San_Luis, America/Argentina/Ushuaia, America/Argentina/La_Rioja, America/Jujuy, America/Argentina/San_Juan, America/Argentina/ComodRivadavia, America/Argentina/Tucuman, America/Rosario, America/Argentina/Buenos_Aires |
- AT | Asia/Aden, America/Marigot, Canada/Atlantic, America/Grand_Turk, America/St_Thomas, America/Anguilla, America/Barbados, America/Curacao, America/Martinique, America/Puerto_Rico, America/Port_of_Spain, SystemV/AST4, America/Kralendijk, America/Antigua, America/Moncton, America/St_Vincent, America/Dominica, Atlantic/Bermuda, America/Aruba, Asia/Baghdad, America/Halifax, America/Blanc-Sablon, Asia/Riyadh, Asia/Kuwait, America/Santo_Domingo, America/Glace_Bay, Asia/Qatar, America/St_Barthelemy, Asia/Bahrain, America/St_Lucia, America/Montserrat, America/Lower_Princes, America/Thule, America/Tortola, America/Goose_Bay, America/Virgin, America/Grenada, America/St_Kitts, America/Guadeloupe, SystemV/AST4ADT |
- ATT | Antarctica/Troll |
+ AT | Asia/Aden, America/Marigot, Canada/Atlantic, America/St_Thomas, America/Anguilla, America/Barbados, America/Curacao, America/Martinique, America/Puerto_Rico, America/Port_of_Spain, SystemV/AST4, America/Kralendijk, America/Antigua, America/Moncton, America/St_Vincent, America/Dominica, Atlantic/Bermuda, America/Aruba, Asia/Baghdad, America/Halifax, America/Blanc-Sablon, Asia/Riyadh, Asia/Kuwait, America/Santo_Domingo, America/Glace_Bay, Asia/Qatar, America/St_Barthelemy, Asia/Bahrain, America/St_Lucia, America/Montserrat, America/Lower_Princes, America/Thule, America/Tortola, America/Goose_Bay, America/Virgin, America/Grenada, America/St_Kitts, America/Guadeloupe, SystemV/AST4ADT |
  AWT | Australia/Perth, Antarctica/Casey, Australia/West |
  AZOT | Atlantic/Azores |
  AZT | Asia/Baku |
- America/Punta_Arenas | America/Punta_Arenas |
- Asia/Atyrau | Asia/Atyrau |
- Asia/Barnaul | Asia/Barnaul |
- Asia/Famagusta | Asia/Famagusta |
- Asia/Tomsk | Asia/Tomsk |
  BDT | Asia/Dacca, Asia/Dhaka |
  BNT | Asia/Brunei |
  BOT | America/La_Paz |
  BRT | America/Araguaina, Brazil/East, America/Sao_Paulo, America/Recife, America/Santarem, America/Maceio, America/Fortaleza, America/Belem, America/Bahia |
- BT | Europe/London, Europe/Jersey, Europe/Guernsey, Europe/Isle_of_Man, GB-Eire, GB, Pacific/Bougainville, Europe/Belfast |
+ BT | Europe/London, GB-Eire, GB, Pacific/Bougainville, Europe/Belfast |
  BTT | Asia/Thimbu, Asia/Thimphu |
- CAT | Africa/Kigali, Africa/Lubumbashi, Africa/Gaborone, Africa/Maputo, Africa/Bujumbura, Africa/Blantyre, Africa/Lusaka, Africa/Harare |
+ CAT | Africa/Kigali, Africa/Windhoek, Africa/Lubumbashi, Africa/Gaborone, Africa/Maputo, Africa/Bujumbura, Africa/Blantyre, Africa/Lusaka, Africa/Harare, Africa/Khartoum |
  CCT | Indian/Cocos |
  CET | Europe/Brussels, Europe/Warsaw, CET, Europe/Luxembourg, Africa/Tunis, Europe/Malta, Europe/Busingen, Europe/Skopje, Europe/Sarajevo, Europe/Rome, Africa/Algiers, Europe/Zurich, Europe/Gibraltar, Europe/Vaduz, Europe/Ljubljana, Europe/Berlin, Europe/Stockholm, Europe/Budapest, Europe/Zagreb, Europe/Paris, Africa/Ceuta, Europe/Prague, Europe/Copenhagen, Europe/Vienna, Europe/Tirane, Europe/Amsterdam, Europe/San_Marino, Poland, Europe/Andorra, Europe/Oslo, Europe/Podgorica, Atlantic/Jan_Mayen, Europe/Madrid, Europe/Belgrade, Europe/Bratislava, Arctic/Longyearbyen, Europe/Vatican, Europe/Monaco |
  CHAT | NZ-CHAT, Pacific/Chatham |
@@ -660,61 +653,58 @@ provides a reference of the display name to the id.
  CKT | Pacific/Rarotonga |
  CLT | Chile/Continental, America/Santiago, Antarctica/Palmer |
  COT | America/Bogota |
- CT | America/El_Salvador, America/Guatemala, America/Belize, Asia/Chungking, America/Managua, America/Chicago, America/Tegucigalpa, Cuba, Asia/Macao, Asia/Macau, America/Regina, Mexico/General, America/Havana, America/Rankin_Inlet, Asia/Shanghai, US/Central, America/Rainy_River, America/Swift_Current, America/Costa_Rica, Asia/Chongqing, America/Indiana/Knox, America/North_Dakota/Beulah, Canada/East-Saskatchewan, America/Monterrey, SystemV/CST6, America/North_Dakota/Center, America/Indiana/Tell_City, Asia/Taipei, America/Mexico_City, PRC, America/Matamoros, Asia/Harbin, CST6CDT, America/Knox_IN, America/Menominee, America/Resolute, Canada/Central, America/Bahia_Banderas, US/Indiana-Starke, SystemV/CST6CDT, America/Merida, Canada/Saskatchewan, America/North_Dakota/New_Salem, America/Winnipeg |
+ CT | America/El_Salvador, America/Guatemala, America/Belize, Asia/Chungking, America/Managua, America/Chicago, America/Tegucigalpa, Cuba, Asia/Macao, Asia/Macau, America/Regina, Mexico/General, America/Havana, America/Rankin_Inlet, Asia/Shanghai, US/Central, America/Rainy_River, America/Swift_Current, America/Costa_Rica, Asia/Chongqing, America/Indiana/Knox, America/North_Dakota/Beulah, America/Monterrey, SystemV/CST6, America/North_Dakota/Center, America/Indiana/Tell_City, Asia/Taipei, America/Mexico_City, PRC, America/Matamoros, Asia/Harbin, CST6CDT, America/Knox_IN, America/Menominee, America/Resolute, Canada/Central, America/Bahia_Banderas, US/Indiana-Starke, SystemV/CST6CDT, America/Merida, Canada/Saskatchewan, America/North_Dakota/New_Salem, America/Winnipeg |
  CVT | Atlantic/Cape_Verde |
  ChT | Pacific/Guam, Pacific/Saipan |
  DAVT | Antarctica/Davis |
  DDUT | Antarctica/DumontDUrville |
  EAST | Pacific/Easter, Chile/EasterIsland |
- EAT | Africa/Nairobi, Indian/Comoro, Africa/Mogadishu, Africa/Asmera, Africa/Djibouti, Africa/Asmara, Africa/Dar_es_Salaam, Africa/Addis_Ababa, Africa/Kampala, Indian/Antananarivo, Indian/Mayotte, Africa/Khartoum, Africa/Juba |
+ EAT | Africa/Nairobi, Indian/Comoro, Africa/Mogadishu, Africa/Asmera, Africa/Djibouti, Africa/Asmara, Africa/Dar_es_Salaam, Africa/Addis_Ababa, Africa/Kampala, Indian/Antananarivo, Indian/Mayotte, Africa/Juba |
  ECT | America/Guayaquil |
- EET | Africa/Cairo, Europe/Istanbul, Europe/Zaporozhye, Libya, Africa/Tripoli, Europe/Kaliningrad, Europe/Bucharest, Europe/Mariehamn, Asia/Istanbul, Europe/Tiraspol, Europe/Chisinau, Europe/Helsinki, Asia/Beirut, Europe/Sofia, Asia/Gaza, Europe/Riga, Asia/Damascus, Europe/Uzhgorod, Europe/Kiev, Europe/Vilnius, Europe/Tallinn, Turkey, Asia/Nicosia, EET, Asia/Hebron, Egypt, Asia/Amman, Europe/Nicosia, Europe/Athens |
+ EET | Africa/Cairo, Europe/Istanbul, Europe/Zaporozhye, Libya, Africa/Tripoli, Europe/Kaliningrad, Europe/Bucharest, Europe/Mariehamn, Asia/Istanbul, Europe/Tiraspol, Europe/Chisinau, Europe/Helsinki, Asia/Beirut, Europe/Sofia, Asia/Gaza, Europe/Riga, Asia/Damascus, Europe/Uzhgorod, Europe/Kiev, Europe/Vilnius, Europe/Tallinn, Turkey, Asia/Nicosia, Asia/Famagusta, EET, Asia/Hebron, Egypt, Asia/Amman, Europe/Nicosia, Europe/Athens |
  EGT | America/Scoresbysund |
- ET | America/Panama, America/Indiana/Petersburg, America/Fort_Wayne, US/Michigan, America/Louisville, America/Indiana/Vevay, America/Indiana/Vincennes, America/Indianapolis, America/Iqaluit, America/Kentucky/Louisville, EST5EDT, America/Nassau, America/Jamaica, America/Atikokan, America/Kentucky/Monticello, America/Coral_Harbour, America/Cayman, America/Indiana/Indianapolis, America/Thunder_Bay, America/Indiana/Marengo, SystemV/EST5, US/Eastern, Canada/Eastern, America/Port-au-Prince, America/Nipigon, US/East-Indiana, America/Cancun, America/Detroit, Jamaica, America/Pangnirtung, America/Montreal, America/Indiana/Winamac, America/New_York, America/Toronto, SystemV/EST5EDT |
- Etc/GMT+1 | Etc/GMT+1 |
- Etc/GMT+10 | Etc/GMT+10 |
- Etc/GMT+11 | Etc/GMT+11 |
- Etc/GMT+12 | Etc/GMT+12 |
- Etc/GMT+2 | Etc/GMT+2 |
- Etc/GMT+3 | Etc/GMT+3 |
- Etc/GMT+4 | Etc/GMT+4 |
- Etc/GMT+5 | Etc/GMT+5 |
- Etc/GMT+6 | Etc/GMT+6 |
- Etc/GMT+7 | Etc/GMT+7 |
- Etc/GMT+8 | Etc/GMT+8 |
- Etc/GMT+9 | Etc/GMT+9 |
- Etc/GMT-1 | Etc/GMT-1 |
- Etc/GMT-10 | Etc/GMT-10 |
- Etc/GMT-11 | Etc/GMT-11 |
- Etc/GMT-12 | Etc/GMT-12 |
- Etc/GMT-13 | Etc/GMT-13 |
- Etc/GMT-14 | Etc/GMT-14 |
- Etc/GMT-2 | Etc/GMT-2 |
- Etc/GMT-3 | Etc/GMT-3 |
- Etc/GMT-4 | Etc/GMT-4 |
- Etc/GMT-5 | Etc/GMT-5 |
- Etc/GMT-6 | Etc/GMT-6 |
- Etc/GMT-7 | Etc/GMT-7 |
- Etc/GMT-8 | Etc/GMT-8 |
- Etc/GMT-9 | Etc/GMT-9 |
- Europe/Astrakhan | Europe/Astrakhan |
- Europe/Kirov | Europe/Kirov |
- Europe/Saratov | Europe/Saratov |
- Europe/Ulyanovsk | Europe/Ulyanovsk |
+ ET | America/Panama, America/Indiana/Petersburg, America/Grand_Turk, America/Fort_Wayne, US/Michigan, America/Louisville, America/Indiana/Vevay, America/Indiana/Vincennes, America/Indianapolis, America/Iqaluit, America/Kentucky/Louisville, EST5EDT, America/Nassau, America/Jamaica, America/Atikokan, America/Kentucky/Monticello, America/Coral_Harbour, America/Cayman, America/Indiana/Indianapolis, America/Thunder_Bay, America/Indiana/Marengo, SystemV/EST5, US/Eastern, Canada/Eastern, America/Port-au-Prince, America/Nipigon, US/East-Indiana, America/Cancun, America/Detroit, Jamaica, America/Pangnirtung, America/Montreal, America/Indiana/Winamac, America/New_York, America/Toronto, SystemV/EST5EDT |
  FJT | Pacific/Fiji |
  FKT | Atlantic/Stanley |
  FNT | America/Noronha, Brazil/DeNoronha |
  GALT | Pacific/Galapagos |
- GAMT | Pacific/Gambier |
+ GAMT | Pacific/Gambier, SystemV/YST9 |
  GET | Asia/Tbilisi |
  GFT | America/Cayenne |
  GILT | Pacific/Tarawa |
- GMT | GMT, Etc/GMT-0, Atlantic/St_Helena, Etc/GMT+0, Africa/Banjul, Etc/GMT, Africa/Freetown, Africa/Bamako, Africa/Conakry, Africa/Sao_Tome, Africa/Nouakchott, Africa/Abidjan, Africa/Accra, GMT0, Africa/Ouagadougou, Atlantic/Reykjavik, Iceland, Africa/Lome, Greenwich, Etc/GMT0, America/Danmarkshavn, Africa/Dakar, Africa/Bissau, Etc/Greenwich, Africa/Timbuktu, Africa/Monrovia |
+ GMT | GMT, Etc/GMT-0, Europe/Jersey, Atlantic/St_Helena, Europe/Guernsey, Europe/Isle_of_Man, Etc/GMT+0, Africa/Banjul, Etc/GMT, Africa/Freetown, Africa/Bamako, Africa/Conakry, Africa/Nouakchott, Antarctica/Troll, Africa/Abidjan, Africa/Accra, GMT0, Africa/Ouagadougou, Atlantic/Reykjavik, Iceland, Africa/Lome, Greenwich, Etc/GMT0, America/Danmarkshavn, Africa/Dakar, Africa/Bissau, Etc/Greenwich, Africa/Timbuktu, Africa/Monrovia |
+ GMT+01:00 | Etc/GMT-1 |
+ GMT+02:00 | Etc/GMT-2 |
+ GMT+03:00 | Etc/GMT-3, Europe/Kirov |
+ GMT+04:00 | Etc/GMT-4, Europe/Saratov, Europe/Astrakhan, Europe/Ulyanovsk |
+ GMT+05:00 | Etc/GMT-5 |
+ GMT+06:00 | Etc/GMT-6 |
+ GMT+07:00 | Etc/GMT-7, Asia/Tomsk, Asia/Barnaul |
+ GMT+08:00 | Etc/GMT-8 |
+ GMT+09:00 | Etc/GMT-9 |
+ GMT+10:00 | Etc/GMT-10 |
+ GMT+11:00 | Etc/GMT-11 |
+ GMT+12:00 | Etc/GMT-12 |
+ GMT+13:00 | Etc/GMT-13 |
+ GMT+14:00 | Etc/GMT-14 |
+ GMT-01:00 | Etc/GMT+1 |
+ GMT-02:00 | Etc/GMT+2 |
+ GMT-03:00 | Etc/GMT+3, America/Punta_Arenas |
+ GMT-04:00 | Etc/GMT+4 |
+ GMT-05:00 | Etc/GMT+5 |
+ GMT-06:00 | Etc/GMT+6 |
+ GMT-07:00 | Etc/GMT+7 |
+ GMT-08:00 | Etc/GMT+8 |
+ GMT-09:00 | Etc/GMT+9 |
+ GMT-10:00 | Etc/GMT+10 |
+ GMT-11:00 | Etc/GMT+11 |
+ GMT-12:00 | Etc/GMT+12 |
  GT | Asia/Dubai, Atlantic/South_Georgia, Asia/Muscat |
  GYT | America/Guyana |
+ HAT | Pacific/Johnston, America/Atka, America/Adak, US/Aleutian |
  HKT | Asia/Hong_Kong, Hongkong |
  HOVT | Asia/Hovd |
- HT | Pacific/Honolulu, Pacific/Johnston, America/Atka, US/Hawaii, SystemV/HST10, America/Adak, US/Aleutian |
+ HST | Pacific/Honolulu, US/Hawaii, SystemV/HST10 |
  ICT | Asia/Phnom_Penh, Asia/Ho_Chi_Minh, Asia/Bangkok, Asia/Vientiane, Asia/Saigon |
  IOT | Indian/Chagos |
  IRKT | Asia/Irkutsk |
@@ -747,19 +737,16 @@ provides a reference of the display name to the id.
  NUT | Pacific/Niue |
  NZT | Antarctica/McMurdo, NZ, Antarctica/South_Pole, Pacific/Auckland |
  OMST | Asia/Omsk |
- ORAT | Asia/Oral |
  PET | America/Lima |
  PETT | Asia/Kamchatka |
  PGT | Pacific/Port_Moresby |
  PHOT | Pacific/Enderbury |
- PHT | Asia/Manila |
  PKT | Asia/Karachi |
  PMT | America/Miquelon |
  PONT | Pacific/Ponape, Pacific/Pohnpei |
- PT | Canada/Yukon, US/Pacific-New, Canada/Pacific, PST8PDT, Pacific/Pitcairn, America/Dawson, Mexico/BajaNorte, America/Tijuana, SystemV/PST8, America/Santa_Isabel, America/Vancouver, America/Ensenada, America/Whitehorse, SystemV/PST8PDT, America/Los_Angeles, US/Pacific |
+ PT | Canada/Yukon, US/Pacific-New, Canada/Pacific, PST8PDT, Pacific/Pitcairn, America/Dawson, Mexico/BajaNorte, America/Tijuana, Asia/Manila, SystemV/PST8, America/Santa_Isabel, America/Vancouver, America/Ensenada, America/Whitehorse, SystemV/PST8PDT, America/Los_Angeles, US/Pacific |
  PWT | Pacific/Palau |
  PYT | America/Asuncion |
- QYZT | Asia/Qyzylorda |
  RET | Indian/Reunion |
  ROTT | Antarctica/Rothera |
  SAKT | Asia/Sakhalin |
@@ -789,7 +776,7 @@ provides a reference of the display name to the id.
  VOST | Antarctica/Vostok |
  VUT | Pacific/Efate |
  WAKT | Pacific/Wake |
- WAT | Africa/Windhoek, Africa/Malabo, Africa/Lagos, Africa/Ndjamena, Africa/Libreville, Africa/Douala, Africa/Brazzaville, Africa/Porto-Novo, Africa/Luanda, Africa/Kinshasa, Africa/Bangui, Africa/Niamey |
+ WAT | Africa/Malabo, Africa/Lagos, Africa/Sao_Tome, Africa/Ndjamena, Africa/Libreville, Africa/Douala, Africa/Brazzaville, Africa/Porto-Novo, Africa/Luanda, Africa/Kinshasa, Africa/Bangui, Africa/Niamey |
  WET | Portugal, Atlantic/Faeroe, Atlantic/Faroe, Africa/El_Aaiun, Atlantic/Madeira, Europe/Lisbon, Atlantic/Canary, Africa/Casablanca, WET |
  WFT | Pacific/Wallis |
  WGT | America/Godthab |

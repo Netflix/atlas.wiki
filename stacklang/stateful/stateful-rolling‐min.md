@@ -6,7 +6,7 @@
 
 ## Summary
 
-Minimum value within a specified window. This operation is can be used in
+Minimum value within a specified window. This operation can be used in
 alerting expressions to find a lower bound for noisy data based on recent
 samples. For example:
 
