@@ -103,7 +103,7 @@ that, client libraries like [spectator](http://netflix.github.io/spectator/en/la
 automatically handle tagging based on the data source type.
 
 It is recommended to at least skim through the normalization for [gauges](#gauge) and
-[rates](#rates) to better understand how the values you see actually relate to measured
+[rates](#rate) to better understand how the values you see actually relate to measured
 data.
 
 #### Gauge
