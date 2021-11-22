@@ -573,6 +573,9 @@ are unsure of the category.
 
 * [s:String e:String -- TimeSeriesExpr](math-time‐span)
 
+#### topk
+* [TimeSeriesExpr String Integer -- TimeSeriesExpr](topk)
+
 #### trend
 
 * [TimeSeriesExpr window:Duration -- TimeSeriesExpr](stateful-trend)
