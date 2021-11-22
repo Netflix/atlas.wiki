@@ -19,5 +19,5 @@ avg,2,:topk
 ,desc,:order
 ```
 
-will return the top 2 `nf.node`s based on the _average_ of the `sps` metric over the 
+will return the top 2 `nf.node`s based on the highest _average_ of the `sps` metric over the 
 query time range.
