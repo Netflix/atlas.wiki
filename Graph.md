@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 This page is a reference for the graph API provided by
 Atlas. For a quick overview by example see the [examples](Examples) page.
 

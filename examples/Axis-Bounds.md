@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 > [[Home]] ▸ Examples
 
 The upper and lower bounds for an axis can be set to an explicit floating point value or:

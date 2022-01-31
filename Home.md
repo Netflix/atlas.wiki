@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 <img src="https://github.com/Netflix/atlas/wiki/images/atlas_logo.png" width="230" height="230" align="left"></img>
 
 Atlas was developed by Netflix to manage dimensional time series data for near real-time

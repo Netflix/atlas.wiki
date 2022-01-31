@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 
 [Double exponential smoothing](http://www.itl.nist.gov/div898/handbook/pmc/section4/pmc433.htm)
 (DES) is a simple technique for generating a smooth trend line from another time series. This

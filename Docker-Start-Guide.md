@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 ## Introduction
 
 The [Zero to Docker](https://github.com/Netflix-Skunkworks/zerotodocker) project tracks the Dockerfiles used to create official Netflix OSS containers on [Docker Hub](https://registry.hub.docker.com/repos/netflixoss/).

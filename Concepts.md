@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 This page is meant to provide a basic overview of some of the key concepts and terminology that is
 used for Atlas. If you have experience with other monitoring systems, then much of this should
 be familiar though we might be using different terms.

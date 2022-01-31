@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 It is recommended for all alerts to adhere to the follow guidelines:
 
 1. [Keep conditions simple](#keep-it-simple).

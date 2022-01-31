@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 > [[Home]] ▸ Examples
 
 Scales determine how the data value for a line will get mapped to the Y-Axis.

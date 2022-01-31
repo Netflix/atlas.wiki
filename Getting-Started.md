@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 
 The instructions on this page are for quickly getting a sample backend server running on a local
 machine. For other common tasks see:

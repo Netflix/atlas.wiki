@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 > [[Home]] ▸ Examples
 
 A common use-case is to compare a given line with a shifted line to compare week-over-week or day-over-day. 

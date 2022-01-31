@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 The stack language provides some basic techniques to convert an input line into a set of signals
 that can be used to trigger and visualize alert conditions. This section assumes a familiarity
 with the stack language and the [alerting philosophy](Alerting-Philosophy)

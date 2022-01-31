@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 > [[Home]] ▸ Examples
 
 Occasionally it is useful to show a graph, but the exact values need to be suppressed. This can

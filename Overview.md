@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 Atlas is the system Netflix uses to manage dimensional time-series data for near real-time
 operational insight. It was primarily created to address issues with scale and query capability
 in the previous system.

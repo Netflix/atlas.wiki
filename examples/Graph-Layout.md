@@ -1,3 +1,8 @@
+> :warning: Docs have been moved to the [atlas-docs] site. This page is no longer
+> maintained.
+
+[atlas-docs]: https://netflix.github.io/atlas-docs/
+
 > [[Home]] ▸ Examples
 
 The diagram below shows the parts of an Atlas graph and will be used when describing
