@@ -1,7 +1,0 @@
-* [std](Reference-std)
-* [query](Reference-query)
-* [data](Reference-data)
-* [math](Reference-math)
-* [stateful](Reference-stateful)
-* [filter](Reference-filter)
-* [style](Reference-style)
